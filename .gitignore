@@ -179,3 +179,10 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# YouTube Music transfer utility
+ytmusic_transfer/auth/
+ytmusic_transfer/reports/
+ytmusic_transfer/*.headers
+ytmusic_transfer/*.headers.txt
+ytmusic_transfer/*.curl

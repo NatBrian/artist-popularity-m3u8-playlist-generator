@@ -181,6 +181,35 @@ Validation checks:
 - overlap count between primary and secondary
 - minimum coverage by artist based on manifest and available tracks
 
+## Transfer M3U8 to YouTube Music
+
+This repo now includes an optional importer utility:
+
+- `ytmusic_transfer/setup_ytmusic_auth.py`
+- `ytmusic_transfer/transfer_m3u8_to_ytmusic.py`
+
+Quick start:
+
+```bash
+python3 -m pip install -r ytmusic_transfer/requirements.txt
+python3 ytmusic_transfer/setup_ytmusic_auth.py
+python3 ytmusic_transfer/transfer_m3u8_to_ytmusic.py \
+  --m3u8 playlists/primary_hits_priority_1500.updated.m3u8 \
+  --playlist-name "Primary Hits 1500"
+```
+
+Single-command option (auto auth bootstrap if missing):
+
+```bash
+python ytmusic_transfer/transfer_m3u8_to_ytmusic.py \
+  --m3u8 playlists/primary_hits_priority_1500.updated.m3u8 \
+  --playlist-name "Primary Hits 1500" \
+  --setup-auth-if-missing \
+  --auth-method oauth
+```
+
+See full usage in `ytmusic_transfer/README.md`, including a non-OAuth step-by-step flow (Cookie-Editor + cURL bash -> headers auth).
+
 ## Data/Ranking Notes
 
 - Popularity is primarily from Deezer track rank where available.
