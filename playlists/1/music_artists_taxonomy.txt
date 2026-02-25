@@ -1,0 +1,166 @@
+# **Music Artist Taxonomy: Frequency Filtered**
+
+## **Primary Categories (High Frequency: Tracks)**
+
+### **Pop Punk, Emo, and Alternative**
+
+1. Simple Plan  
+2. Green Day  
+3. My Chemical Romance  
+4. Avril Lavigne   
+5. Paramore  
+6. Panic\! At The Disco   
+7. The Offspring  
+8. We the Kings  
+9. Hoobastank  
+10. Nirvana  
+11. blink-182  
+12. Boys Like Girls  
+13. All Time Low  
+14. Fall Out Boy  
+15. Sum 41
+
+### **Hard Rock, Arena Rock, and Post-Grunge**
+
+1. Linkin Park  
+2. STARSET  
+3. Skillet  
+4. Thousand Foot Krutch  
+5. Queen  
+6. 3 Doors Down  
+7. Evanescence  
+8. Bon Jovi  
+9. System Of A Down  
+10. Papa Roach  
+11. Three Days Grace  
+12. Aerosmith  
+13. Avenged Sevenfold  
+14. All Good Things  
+15. Creed  
+16. The Calling  
+17. Hinder  
+18. Nickelback  
+19. Thirty Seconds to Mars
+
+### **Pop, Pop Rock, and Singer-Songwriter**
+
+1. Taylor Swift  
+2. OneRepublic  
+3. Coldplay  
+4. Imagine Dragons  
+5. Maroon 5  
+6. Backstreet Boys  
+7. Bruno Mars  
+8. The Script  
+9. Ed Sheeran  
+10. Westlife  
+11. Charlie Puth  
+12. Carly Rae Jepsen  
+13. One Direction  
+14. James Blunt  
+15. Passenger
+
+### **Electronic, Dance, and EDM**
+
+1. The Chainsmokers  
+2. Alan Walker  
+3. Avicii
+
+### **J-Pop / J-Rock**
+
+1. Kana Nishino  
+2. YOASOBI  
+3. Kenshi Yonezu  
+4. Aimer  
+5. LiSA  
+6. あいみょん (Aimyon)  
+7. ONE OK ROCK  
+8. OFFICIAL HIGE DANDISM  
+9. Hiroyuki SAWANO  
+10. Lilas Ikuta  
+11. Uru  
+12. RADWIMPS  
+13. ReoNa  
+14. King Gnu  
+15. milet  
+16. Yorushika  
+17. back number  
+18. kobasolo  
+19. Mrs. GREEN APPLE  
+20. Shiro SAGISU  
+21. Ikimonogakari  
+22. Masaki Suda
+
+### **K-Pop**
+
+1. BTS
+
+## **Subcategories (Low Frequency: 1 to 5 Tracks)**
+
+### **Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)**
+
+1. Breaking Benjamin  
+2. Ashes Remain  
+3. AC/DC  
+4. Guns N' Roses  
+5. Led Zeppelin  
+6. Red Hot Chili Peppers  
+7. Pink Floyd  
+8. The Police
+
+### **Pop Punk, Emo, and Alternative Rock (Subcategory)**
+
+1. Escape The Fate  
+2. Muse  
+3. twenty one pilots  
+4. 5 Seconds of Summer  
+5. The Cab  
+6. The Cranberries 
+
+### **Pop, Pop Rock, and Singer-Songwriter (Subcategory)**
+
+1. Rixton  
+2. Robbie Williams  
+3. The Vamp  
+4. Train  
+5. Christina Aguilera  
+6. John Legend  
+7. Michael Learns To Rock  
+8. Owl City   
+9. Bryan Adams  
+10. The Beatles  
+11. The Black Eyed Peas
+
+### **Hip Hop and Rap (Subcategory)**
+
+1. Eminem
+
+### **J-Pop / J-Rock (Subcategory)**
+
+1. Eve  
+2. yama  
+3. Ayaka  
+4. Galileo Galilei  
+5. KANA-BOON  
+6. miwa   
+7. Mr.Children  
+8. Novelbright  
+9. Rokudenashi  
+10. Ryokuoushoku Shakai   
+11. Shihoko Hirata   
+12. Tani Yuuki  
+13. Yoshihisa Hirano  
+14. Azumi Takahashi  
+15. BUMP OF CHICKEN  
+16. Daoko  
+17. Gen Hoshino  
+18. KOBUKURO  
+19. Little Glee Monster  
+20. Mika Nakashima  
+21. SEKAI NO OWARI  
+22. Vaundy  
+23. Inhwa  
+24. Aqua Timez  
+25. GReeeeN  
+26. ASIAN KUNG-FU GENERATION  
+27. BURNOUT SYNDROMES

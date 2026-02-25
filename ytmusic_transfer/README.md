@@ -64,6 +64,23 @@ python ytmusic_transfer/transfer_m3u8_to_ytmusic.py \
   --dry-run
 ```
 
+Faster matching profile (recommended for very large playlists):
+
+```bash
+python ytmusic_transfer/transfer_m3u8_to_ytmusic.py \
+  --m3u8 playlists/primary_hits_priority_1500.updated.m3u8 \
+  --playlist-name "Primary Hits 1500" \
+  --privacy-status PRIVATE \
+  --search-filters songs \
+  --max-queries-per-track 1 \
+  --search-limit 3 \
+  --early-exit-score 0.9 \
+  --workers 0
+```
+
+`--workers 0` (default) auto-picks a resource-safe thread count from CPU and available memory.
+Use `--workers N` to cap workers manually (for example, `--workers 4`).
+
 Auto-setup auth inside transfer command (if auth JSON is missing):
 
 ```bash

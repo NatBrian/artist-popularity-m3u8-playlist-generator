@@ -4,9 +4,12 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import ctypes
 import json
 import os
 import re
+import threading
 import unicodedata
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -123,6 +126,23 @@ def parse_args() -> argparse.Namespace:
         help="Max search results per query/filter attempt.",
     )
     parser.add_argument(
+        "--search-filters",
+        default="songs,videos",
+        help="Comma-separated ytmusic search filters in priority order (for example: songs,videos or songs).",
+    )
+    parser.add_argument(
+        "--max-queries-per-track",
+        type=int,
+        default=4,
+        help="Max query variants to try per track (1-4). Lower is faster.",
+    )
+    parser.add_argument(
+        "--early-exit-score",
+        type=float,
+        default=0.94,
+        help="Stop searching a track early when score reaches this value (0 disables). Lower is faster.",
+    )
+    parser.add_argument(
         "--min-score",
         type=float,
         default=0.62,
@@ -165,6 +185,12 @@ def parse_args() -> argparse.Namespace:
         type=int,
         default=50,
         help="Print progress every N tracks.",
+    )
+    parser.add_argument(
+        "--workers",
+        type=int,
+        default=0,
+        help="Match worker threads. 0 = auto resource-safe value.",
     )
     parser.add_argument(
         "--dry-run",
@@ -308,7 +334,7 @@ def candidate_artist_name(result: Dict[str, Any]) -> str:
     return ""
 
 
-def build_queries(track: M3U8Track) -> List[str]:
+def build_queries(track: M3U8Track, max_queries: int = 4) -> List[str]:
     raw = [
         f"{track.artist} {track.title}",
         f"{track.title} {track.artist}",
@@ -323,6 +349,8 @@ def build_queries(track: M3U8Track) -> List[str]:
             continue
         seen.add(compact)
         out.append(compact)
+        if len(out) >= max(1, min(max_queries, 4)):
+            break
     return out
 
 
@@ -366,12 +394,15 @@ def find_best_candidate(
     search_limit: int,
     min_score: float,
     strict_match: bool,
+    search_filters: Sequence[str],
+    max_queries_per_track: int,
+    early_exit_score: float,
 ) -> Tuple[Optional[MatchCandidate], str]:
     best: Optional[MatchCandidate] = None
-    filters = ("songs", "videos")
+    filters = tuple(search_filters) if search_filters else ("songs", "videos")
     seen_video_ids: Set[str] = set()
 
-    for query in build_queries(track):
+    for query in build_queries(track, max_queries=max_queries_per_track):
         for source_filter in filters:
             try:
                 results = ytmusic.search(query, filter=source_filter, limit=search_limit)
@@ -402,6 +433,8 @@ def find_best_candidate(
 
                 if best is None or candidate.score > best.score:
                     best = candidate
+                    if early_exit_score > 0 and best.score >= early_exit_score:
+                        return best, "matched"
 
     if best is None:
         return None, "not_found"
@@ -654,6 +687,111 @@ def build_default_report_path(m3u8_path: Path) -> Path:
     return Path("ytmusic_transfer/reports") / filename
 
 
+def get_available_memory_bytes() -> Optional[int]:
+    if os.name == "posix":
+        try:
+            with Path("/proc/meminfo").open("r", encoding="utf-8") as f:
+                for line in f:
+                    if line.startswith("MemAvailable:"):
+                        parts = line.split()
+                        if len(parts) >= 2 and parts[1].isdigit():
+                            return int(parts[1]) * 1024
+        except Exception:
+            pass
+
+    if os.name == "nt":
+        try:
+            class MEMORYSTATUSEX(ctypes.Structure):
+                _fields_ = [
+                    ("dwLength", ctypes.c_ulong),
+                    ("dwMemoryLoad", ctypes.c_ulong),
+                    ("ullTotalPhys", ctypes.c_ulonglong),
+                    ("ullAvailPhys", ctypes.c_ulonglong),
+                    ("ullTotalPageFile", ctypes.c_ulonglong),
+                    ("ullAvailPageFile", ctypes.c_ulonglong),
+                    ("ullTotalVirtual", ctypes.c_ulonglong),
+                    ("ullAvailVirtual", ctypes.c_ulonglong),
+                    ("ullAvailExtendedVirtual", ctypes.c_ulonglong),
+                ]
+
+            status = MEMORYSTATUSEX()
+            status.dwLength = ctypes.sizeof(MEMORYSTATUSEX)
+            if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(status)):  # type: ignore[attr-defined]
+                return int(status.ullAvailPhys)
+        except Exception:
+            pass
+
+    return None
+
+
+def format_memory_mb(value_bytes: Optional[int]) -> str:
+    if value_bytes is None or value_bytes <= 0:
+        return "unknown"
+    return f"{value_bytes // (1024 * 1024)} MB"
+
+
+def resolve_worker_count(requested_workers: int, total_tracks: int) -> Dict[str, int]:
+    cpu_count = max(1, os.cpu_count() or 1)
+    available_memory_bytes = get_available_memory_bytes()
+    reserved_bytes = 512 * 1024 * 1024
+    per_worker_bytes = 300 * 1024 * 1024
+
+    if available_memory_bytes is None:
+        memory_cap = max(1, min(cpu_count, 8))
+    else:
+        usable_bytes = max(0, int(available_memory_bytes) - reserved_bytes)
+        memory_cap = max(1, usable_bytes // per_worker_bytes)
+
+    hard_cap = max(1, min(32, cpu_count * 2))
+    requested = int(requested_workers)
+    if requested <= 0:
+        target = cpu_count
+    else:
+        target = requested
+
+    resolved = max(1, min(target, hard_cap, memory_cap, max(1, total_tracks)))
+
+    return {
+        "requested": requested,
+        "resolved": int(resolved),
+        "cpu_count": int(cpu_count),
+        "memory_cap": int(memory_cap),
+        "hard_cap": int(hard_cap),
+        "available_memory_bytes": int(available_memory_bytes) if available_memory_bytes else -1,
+    }
+
+
+def build_match_record(
+    track: M3U8Track, candidate: Optional[MatchCandidate], match_status: str
+) -> Dict[str, Any]:
+    record: Dict[str, Any] = {
+        "index": track.index,
+        "artist": track.artist,
+        "title": track.title,
+        "duration_seconds": track.duration_seconds,
+        "match_status": match_status,
+        "score": None,
+        "query": "",
+        "search_filter": "",
+        "video_id": "",
+        "matched_title": "",
+        "matched_artist": "",
+        "matched_duration_seconds": None,
+        "add_status": "not_queued",
+    }
+    if candidate is None:
+        return record
+
+    record["score"] = round(candidate.score, 4)
+    record["query"] = candidate.query
+    record["search_filter"] = candidate.source_filter
+    record["video_id"] = candidate.video_id
+    record["matched_title"] = candidate.title
+    record["matched_artist"] = candidate.artist
+    record["matched_duration_seconds"] = candidate.duration_seconds
+    return record
+
+
 def main() -> None:
     args = parse_args()
 
@@ -681,6 +819,34 @@ def main() -> None:
         tracks = tracks[: args.max_tracks]
     if not tracks:
         raise SystemExit("No tracks to process after dedupe/max-tracks filters.")
+
+    search_filters = [
+        part.strip().lower()
+        for part in str(args.search_filters or "").split(",")
+        if part.strip()
+    ]
+    if not search_filters:
+        raise SystemExit("--search-filters cannot be empty.")
+    allowed_filters = {
+        "songs",
+        "videos",
+        "albums",
+        "artists",
+        "playlists",
+        "community_playlists",
+        "featured_playlists",
+        "uploads",
+    }
+    invalid_filters = [value for value in search_filters if value not in allowed_filters]
+    if invalid_filters:
+        raise SystemExit(
+            "Invalid --search-filters value(s): "
+            + ", ".join(invalid_filters)
+            + ". Allowed: "
+            + ", ".join(sorted(allowed_filters))
+        )
+    max_queries_per_track = max(1, min(4, int(args.max_queries_per_track)))
+    early_exit_score = max(0.0, min(1.0, float(args.early_exit_score)))
 
     ytmusic = build_ytmusic_client(
         auth_json=auth_json,
@@ -727,60 +893,158 @@ def main() -> None:
     seen_new_video_ids: Set[str] = set()
 
     total = len(tracks)
+    worker_info = resolve_worker_count(args.workers, total)
+    workers = worker_info["resolved"]
+    oauth_client_id_for_workers = args.oauth_client_id or os.getenv(
+        "YTMUSIC_OAUTH_CLIENT_ID", ""
+    )
+    oauth_client_secret_for_workers = os.getenv("YTMUSIC_OAUTH_CLIENT_SECRET", "")
+    if workers > 1 and auth_file_is_oauth(auth_json):
+        if not (oauth_client_id_for_workers and oauth_client_secret_for_workers):
+            print(
+                "[warn] OAuth auth file detected, but OAuth credentials were not found in env/CLI. "
+                "Parallel workers disabled; using serial matcher."
+            )
+            workers = 1
+
     print(f"[info] processing {total} tracks from {m3u8_path}")
+    print(
+        "[info] search settings: "
+        f"filters={search_filters} max_queries_per_track={max_queries_per_track} "
+        f"search_limit={max(1, args.search_limit)} early_exit_score={early_exit_score}"
+    )
+    print(
+        "[info] workers: "
+        f"requested={'auto' if worker_info['requested'] <= 0 else worker_info['requested']} "
+        f"resolved={workers} cpu={worker_info['cpu_count']} "
+        f"memory_available={format_memory_mb(worker_info['available_memory_bytes'])} "
+        f"memory_cap={worker_info['memory_cap']}"
+    )
     if duplicates_removed:
         print(f"[info] removed {duplicates_removed} duplicate artist/title tracks before matching")
 
-    for i, track in enumerate(tracks, start=1):
-        candidate, match_status = find_best_candidate(
-            ytmusic=ytmusic,
-            track=track,
-            search_limit=max(1, args.search_limit),
-            min_score=max(0.0, min(args.min_score, 1.0)),
-            strict_match=args.strict_match,
-        )
+    search_limit = max(1, args.search_limit)
+    min_score = max(0.0, min(args.min_score, 1.0))
+    progress_every = max(1, args.progress_every)
 
-        record: Dict[str, Any] = {
-            "index": track.index,
-            "artist": track.artist,
-            "title": track.title,
-            "duration_seconds": track.duration_seconds,
-            "match_status": match_status,
-            "score": None,
-            "query": "",
-            "search_filter": "",
-            "video_id": "",
-            "matched_title": "",
-            "matched_artist": "",
-            "matched_duration_seconds": None,
-            "add_status": "not_queued",
-        }
+    if workers <= 1:
+        for i, track in enumerate(tracks, start=1):
+            candidate, match_status = find_best_candidate(
+                ytmusic=ytmusic,
+                track=track,
+                search_limit=search_limit,
+                min_score=min_score,
+                strict_match=args.strict_match,
+                search_filters=search_filters,
+                max_queries_per_track=max_queries_per_track,
+                early_exit_score=early_exit_score,
+            )
+            records.append(build_match_record(track, candidate, match_status))
 
-        if candidate is not None:
-            record["score"] = round(candidate.score, 4)
-            record["query"] = candidate.query
-            record["search_filter"] = candidate.source_filter
-            record["video_id"] = candidate.video_id
-            record["matched_title"] = candidate.title
-            record["matched_artist"] = candidate.artist
-            record["matched_duration_seconds"] = candidate.duration_seconds
+            if i % progress_every == 0 or i == total:
+                print(f"[progress] matched {i}/{total}")
+    else:
+        preflight_error: Optional[BaseException] = None
+        try:
+            _ = build_ytmusic_client(
+                auth_json=auth_json,
+                setup_auth_if_missing=False,
+                auth_method=args.auth_method,
+                auth_open_browser=False,
+                auth_headers_file="",
+                auth_from_clipboard=False,
+                keep_clipboard=False,
+                allow_insecure_headers_auth=args.allow_insecure_headers_auth,
+                oauth_client_id=oauth_client_id_for_workers,
+                prompt_oauth_credentials=False,
+            )
+        except (Exception, SystemExit) as exc:
+            preflight_error = exc
 
-            if (
-                not args.allow_existing_playlist_duplicates
-                and candidate.video_id in existing_video_ids
-            ):
-                record["add_status"] = "already_in_playlist"
-            elif not args.allow_duplicate_video_ids and candidate.video_id in seen_new_video_ids:
-                record["add_status"] = "skipped_duplicate_video_id"
-            else:
-                queued_video_ids.append(candidate.video_id)
-                seen_new_video_ids.add(candidate.video_id)
-                record["add_status"] = "queued"
+        if preflight_error is not None:
+            print(
+                "[warn] failed to initialize parallel search client, using serial matcher: "
+                f"{preflight_error}"
+            )
+            workers = 1
+            for i, track in enumerate(tracks, start=1):
+                candidate, match_status = find_best_candidate(
+                    ytmusic=ytmusic,
+                    track=track,
+                    search_limit=search_limit,
+                    min_score=min_score,
+                    strict_match=args.strict_match,
+                    search_filters=search_filters,
+                    max_queries_per_track=max_queries_per_track,
+                    early_exit_score=early_exit_score,
+                )
+                records.append(build_match_record(track, candidate, match_status))
+                if i % progress_every == 0 or i == total:
+                    print(f"[progress] matched {i}/{total}")
+        else:
+            records_by_pos: List[Optional[Dict[str, Any]]] = [None] * total
+            thread_local = threading.local()
 
-        records.append(record)
+            def get_worker_client() -> Any:
+                client = getattr(thread_local, "ytmusic_client", None)
+                if client is None:
+                    client = build_ytmusic_client(
+                        auth_json=auth_json,
+                        setup_auth_if_missing=False,
+                        auth_method=args.auth_method,
+                        auth_open_browser=False,
+                        auth_headers_file="",
+                        auth_from_clipboard=False,
+                        keep_clipboard=False,
+                        allow_insecure_headers_auth=args.allow_insecure_headers_auth,
+                        oauth_client_id=oauth_client_id_for_workers,
+                        prompt_oauth_credentials=False,
+                    )
+                    thread_local.ytmusic_client = client
+                return client
 
-        if i % max(1, args.progress_every) == 0 or i == total:
-            print(f"[progress] matched {i}/{total}")
+            def run_match(position: int, track: M3U8Track) -> Tuple[int, Dict[str, Any]]:
+                client = get_worker_client()
+                candidate, match_status = find_best_candidate(
+                    ytmusic=client,
+                    track=track,
+                    search_limit=search_limit,
+                    min_score=min_score,
+                    strict_match=args.strict_match,
+                    search_filters=search_filters,
+                    max_queries_per_track=max_queries_per_track,
+                    early_exit_score=early_exit_score,
+                )
+                return position, build_match_record(track, candidate, match_status)
+
+            completed = 0
+            with ThreadPoolExecutor(max_workers=workers) as executor:
+                futures = [
+                    executor.submit(run_match, pos, track)
+                    for pos, track in enumerate(tracks)
+                ]
+                for future in as_completed(futures):
+                    pos, record = future.result()
+                    records_by_pos[pos] = record
+                    completed += 1
+                    if completed % progress_every == 0 or completed == total:
+                        print(f"[progress] matched {completed}/{total}")
+
+            records = [record for record in records_by_pos if record is not None]
+
+    for record in records:
+        video_id = str(record.get("video_id") or "")
+        if not video_id:
+            continue
+        if not args.allow_existing_playlist_duplicates and video_id in existing_video_ids:
+            record["add_status"] = "already_in_playlist"
+            continue
+        if not args.allow_duplicate_video_ids and video_id in seen_new_video_ids:
+            record["add_status"] = "skipped_duplicate_video_id"
+            continue
+        queued_video_ids.append(video_id)
+        seen_new_video_ids.add(video_id)
+        record["add_status"] = "queued"
 
     added_count = 0
     add_statuses: Dict[str, str] = {}

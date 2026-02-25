@@ -1,166 +1,1038 @@
-# **Music Artist Taxonomy: Frequency Filtered**
-
-## **Primary Categories (High Frequency: Tracks)**
-
-### **Pop Punk, Emo, and Alternative**
-
-1. Simple Plan  
-2. Green Day  
-3. My Chemical Romance  
-4. Avril Lavigne   
-5. Paramore  
-6. Panic\! At The Disco   
-7. The Offspring  
-8. We the Kings  
-9. Hoobastank  
-10. Nirvana  
-11. blink-182  
-12. Boys Like Girls  
-13. All Time Low  
-14. Fall Out Boy  
-15. Sum 41
-
-### **Hard Rock, Arena Rock, and Post-Grunge**
-
-1. Linkin Park  
-2. STARSET  
-3. Skillet  
-4. Thousand Foot Krutch  
-5. Queen  
-6. 3 Doors Down  
-7. Evanescence  
-8. Bon Jovi  
-9. System Of A Down  
-10. Papa Roach  
-11. Three Days Grace  
-12. Aerosmith  
-13. Avenged Sevenfold  
-14. All Good Things  
-15. Creed  
-16. The Calling  
-17. Hinder  
-18. Nickelback  
-19. Thirty Seconds to Mars
-
 ### **Pop, Pop Rock, and Singer-Songwriter**
-
-1. Taylor Swift  
-2. OneRepublic  
-3. Coldplay  
-4. Imagine Dragons  
-5. Maroon 5  
-6. Backstreet Boys  
-7. Bruno Mars  
-8. The Script  
-9. Ed Sheeran  
-10. Westlife  
-11. Charlie Puth  
-12. Carly Rae Jepsen  
-13. One Direction  
-14. James Blunt  
-15. Passenger
+1. Shawn Mendes
+2. Britney Spears
+3. Bee Gees
+4. Justin Bieber
+5. *NSYNC
+6. Matchbox Twenty
+7. Meghan Trainor
+8. Sia
+9. The Goo Goo Dolls
 
 ### **Electronic, Dance, and EDM**
+1. Zedd
 
-1. The Chainsmokers  
-2. Alan Walker  
-3. Avicii
-
-### **J-Pop / J-Rock**
-
-1. Kana Nishino  
-2. YOASOBI  
-3. Kenshi Yonezu  
-4. Aimer  
-5. LiSA  
-6. あいみょん (Aimyon)  
-7. ONE OK ROCK  
-8. OFFICIAL HIGE DANDISM  
-9. Hiroyuki SAWANO  
-10. Lilas Ikuta  
-11. Uru  
-12. RADWIMPS  
-13. ReoNa  
-14. King Gnu  
-15. milet  
-16. Yorushika  
-17. back number  
-18. kobasolo  
-19. Mrs. GREEN APPLE  
-20. Shiro SAGISU  
-21. Ikimonogakari  
-22. Masaki Suda
-
-### **K-Pop**
-
-1. BTS
-
-## **Subcategories (Low Frequency: 1 to 5 Tracks)**
-
-### **Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)**
-
-1. Breaking Benjamin  
-2. Ashes Remain  
-3. AC/DC  
-4. Guns N' Roses  
-5. Led Zeppelin  
-6. Red Hot Chili Peppers  
-7. Pink Floyd  
-8. The Police
-
-### **Pop Punk, Emo, and Alternative Rock (Subcategory)**
-
-1. Escape The Fate  
-2. Muse  
-3. twenty one pilots  
-4. 5 Seconds of Summer  
-5. The Cab  
-6. The Cranberries 
-
-### **Pop, Pop Rock, and Singer-Songwriter (Subcategory)**
-
-1. Rixton  
-2. Robbie Williams  
-3. The Vamp  
-4. Train  
-5. Christina Aguilera  
-6. John Legend  
-7. Michael Learns To Rock  
-8. Owl City   
-9. Bryan Adams  
-10. The Beatles  
-11. The Black Eyed Peas
-
-### **Hip Hop and Rap (Subcategory)**
-
-1. Eminem
+### **Classical, New Age, and Soundtracks**
+1. Hans Zimmer
+2. Toby Fox
+3. Ludwig Göransson
+4. Gacabe & Jecabe
 
 ### **J-Pop / J-Rock (Subcategory)**
+1. Hikaru Utada
+2. Kohta Yamamoto
+3. UNISON SQUARE GARDEN
+4. 照井順政
+5. Ado
+6. Aoi Teshima
+7. ATLUS Sound Team
+8. Chiai Fujikawa
+9. FUNKY MONKEY BΛBY'S
+10. Hakubi
+11. Ken Arai
+12. Miliyah Kato
+13. Porno Graffitti
+14. Spitz
+15. tayori
+16. tuki.
+17. Yugo Kanno
+18. YUI
+19. YUZU
+20. 林ゆうき (Yuki Hayashi)
+21. Afri Iqbal
+22. Ai Otsuka
+23. Aki
+24. ATARAYO
+25. Ayumi Hamasaki
+26. Chica
+27. coldrain
+28. Do As Infinity
+29. EITO
+30. FLOW
+31. Flower
+32. HIRAIDAI
+33. Hitsujibungaku
+34. Hoshimachi Suisei
+35. HY
+36. JUJU
+37. Ken Hirai
+38. krage
+39. Mai Yamane
+40. Manato Funatsu
+41. MAN WITH A MISSION
+42. Masashi Hamauzu
+43. minami
+44. MIREI
+45. Miyumin
+46. Mosawo
+47. MYTH & ROID
+48. MY FIRST STORY
+49. NANAOAKARI
+50. Ninomae Ina'nis
+51. Omoinotake
+52. paris match
+53. Riria.
+54. Sayaka Yamamoto
+55. SQUARE ENIX MUSIC
+56. Taeko Onuki
+57. The Babystars
+58. the peggies
+59. Tiara
+60. Toaka
+61. TRUE
+62. VK Blanka
+63. WANIMA
+64. Yasunori Mitsuda
+65. Yuika
+66. Yuuri
+67. ZONE
+68. ZUTOMAYO
+69. 橋本仁
+70. 藤田麻衣子 (Maiko Fujita)
+71. *Luna
+72. AirliS
+73. Akai Haato
+74. AKLO
+75. ALI
+76. AliA
+77. ano
+78. Anonymouz
+79. Anri
+80. ARIANNE
+81. Arika
+82. asaco
+83. ASOBOiSM
+84. Awesome City Club
+85. ayaka
+86. bearnito
+87. Belle
+88. BiSH
+89. BLUE ENCOUNT
+90. BoA
+91. Buoy
+92. callin'
+93. Cateen
+94. CHANMINA
+95. CHEMISTRY
+96. CHiCO with HoneyWorks
+97. Chihiro Onitsuka
+98. Chiriko Tsurumi (CV:Saori Hayami)
+99. cinnamons
+100. ClariS
+101. Coda
+102. CodyLee
+103. Cpt
+104. Cyua
+105. Daichi Miura
+106. Daisuke Ishiwatari
+107. Dear
+108. Def Tech
+109. DISH//
+110. Dohzi-T
+111. DOMOTO
+112. Dustz
+113. E-girls
+114. EGOIST
+115. Eir Aoi
+116. ELFENSJóN
+117. ET-KING
+118. evening cinema
+119. Every Little Thing
+120. EXILE
+121. F/ACE
+122. FictionJunction Official YouTube Channel
+123. Fonogenico
+124. Frederic
+125. FYURA
+126. G11
+127. Go Shiina
+128. Goose house
+129. GRe4N BOYZ
+130. HACHI
+131. haju:harmonics
+132. Hakdo
+133. Hana Hope
+134. Harusaruhi
+135. HarutoKaede
+136. Hasetomo
+137. hatoless
+138. Hazzie
+139. Hitomi Tohyama
+140. Honey L Days
+141. HYDE
+142. I WiSH
+143. imase
+144. ivri
+145. J SOUL BROTHERS III from EXILE TRIBE
+146. Joe Inoue
+147. JUNNA
+148. Kana Adachi
+149. Kawasaki.Rio
+150. Kaya
+151. Kazunari Ninomiya
+152. Keina Suda
+153. Keisuke Kuwata
+154. kensuke ushio
+155. Kenta Kiritani
+156. kessoku band
+157. Ketsumeishi
+158. Keyakizaka46
+159. Kimbara Chieko
+160. KinKi Kids
+161. Kiro Akiyama
+162. Ko Shibasaki
+163. Kocchi no Kento
+164. KOHAKU
+165. KOKO
+166. Konomi Suzuki
+167. Kumi Koda
+168. Kyo Hanabasami
+169. Leo Ieiri
+170. Ling Tosite Sigure
+171. Liquid Stella
+172. LONGMAN
+173. Lotus Juice
+174. Lovely Summer Chan
+175. Lozareena
+176. LUCKY TAPES
+177. Luna Haruna
+178. MACO
+179. Mafumafu
+180. Mai Kuraki
+181. Mai Shiraishi
+182. Maki Otsuki
+183. Marcy
+184. Mariya Takeuchi
+185. MARIYA NISIUCHI
+186. Masahiro Tokuda
+187. Mashiro Uchida
+188. Mayu Maeshima
+189. Meiko Honma (CV:Ai Kayano)
+190. mihimaru GT
+191. miida
+192. Mirai Kodai Orchestra
+193. Misako Uno (AAA)
+194. MISIA
+195. Mitchie M
+196. Mitsuki Nakae
+197. miu-clips
+198. Miyuki Nakajima
+199. Miyuna
+200. Momoiro Clover Z
+201. Motohiro Hata
+202. muque
+203. My Little Lover
+204. Nagi Yanagi
+205. Nami Nakagawa
+206. Nana Mizuki
+207. Nana Mori
+208. nanaironijico
+209. NANO
+210. Naoki Hashimoto
+211. Naoko Gushima
+212. Necry Talkie
+213. Neko The Sappiness
+214. Nemo_Suzumi
+215. NOT EQUAL ME
+216. Number_i
+217. PhilHarmoUniQue
+218. Qaijff
+219. Ran
+220. reche
+221. Regal Lily
+222. Rei Yasuda
+223. Reina Washio
+224. Reini
+225. relier
+226. Remioromen
+227. Rica Matsumoto
+228. sakanaction
+229. Sakurako Ohara
+230. Satoru Kosaki
+231. Saucy Dog
+232. Sayuri
+233. SennaRin
+234. seven oops
+235. SG
+236. SHISHAMO
+237. shytaupe
+238. Snow Man
+239. Soala
+240. Sonar Pocket
+241. Sonoko Inoue
+242. SORASHIRA
+243. SOS Brigade
+244. SOUTHERN ALL STARS
+245. SPYAIR
+246. Sukima Switch
+247. supercell
+248. Takashi Ohmama
+249. TakaseToya
+250. Tatsuya Kitani
+251. THE ORAL CIGARETTES
+252. the brilliant green
+253. Tokimeki Records
+254. Toko Miura
+255. Tokoyami Towa
+256. [Alexandros]
+257. wacci
+258. YAIBA
+259. Yasuharu Takanashi
+260. Yourness
+261. Yuka
+262. Yuly
+263. Yuna (CV:Sayaka Kanda)
+264. yureruwayurei
+265. Zard
+266. アオイエマ。
+267. ウルトラタワー
+268. 久保あおい
+269. 寿司娘
+270. 富永TOMMY弘明
+271. 樊宇镈（Coulson Fan）
+272. 7!! (Seven Oops)
 
-1. Eve  
-2. yama  
-3. Ayaka  
-4. Galileo Galilei  
-5. KANA-BOON  
-6. miwa   
-7. Mr.Children  
-8. Novelbright  
-9. Rokudenashi  
-10. Ryokuoushoku Shakai   
-11. Shihoko Hirata   
-12. Tani Yuuki  
-13. Yoshihisa Hirano  
-14. Azumi Takahashi  
-15. BUMP OF CHICKEN  
-16. Daoko  
-17. Gen Hoshino  
-18. KOBUKURO  
-19. Little Glee Monster  
-20. Mika Nakashima  
-21. SEKAI NO OWARI  
-22. Vaundy  
-23. Inhwa  
-24. Aqua Timez  
-25. GReeeeN  
-26. ASIAN KUNG-FU GENERATION  
-27. BURNOUT SYNDROMES
+### **Pop Punk, Emo, and Alternative Rock (Subcategory)**
+1. The Red Jumpsuit Apparatus
+2. BANNERS
+3. Halsey
+4. Yellowcard
+5. Arrows to Athens
+6. Citizen Soldier
+7. Downplay
+8. Jimmy Eat World
+9. Keane
+10. Magnolia Park
+11. NateWantsToBattle
+12. Neck Deep
+13. Of Monsters and Men
+14. Outrun the Fall
+15. Rachel Platten
+16. Radiohead
+17. Secondhand Serenade
+18. Self Deception
+19. We Are the Empty
+20. afterlives
+21. Alien Ant Farm
+22. Ally Nicholas
+23. Amira Elfeky
+24. Audioslave
+25. Awake At Last
+26. Before You Exit
+27. Ben Folds
+28. Ben Howard
+29. Ben Moody
+30. Beyond Disdain
+31. Black Match
+32. Bowling For Soup
+33. Box Car Racer
+34. Busty and the Bass
+35. Caleb Shomo
+36. Catch Your Breath
+37. Chaos Chaos
+38. CHVRCHES
+39. Cinema Sleep
+40. Codeine Velvet Club
+41. COTERIE
+42. Counting Crows
+43. Crashing Atlas
+44. Cult to Follow
+45. Daedric
+46. Defences
+47. Delorians
+48. Disciple
+49. Elvis Costello
+50. Ethan Ross
+51. Eventstellar
+52. Faith Marie
+53. First to Eleven
+54. flipturn
+55. flora cash
+56. Forgive Durden
+57. 4 Non Blondes
+58. From Ashes To New
+59. Gabe Castro
+60. Hazel Cole
+61. HEARTVOID
+62. Hei'An
+63. Hozier
+64. Incubus
+65. Isaak Wolf
+66. is it sunday?
+67. J.T. Machinima
+68. Johnnie Mikel
+69. KALEO
+70. Kami Kehoe
+71. Kings Of Leon
+72. Liam Gallagher
+73. Lord Huron
+74. Loveless
+75. Low Roar
+76. Major Moment
+77. Nerv
+78. Obsidian Swing
+79. Otis Stacks
+80. pami
+81. Parris Bridge
+82. Patrick Watson
+83. Pine Creek Academy
+84. Plvtinum
+85. Pretty Patterns
+86. REJAY
+87. remhq
+88. Set It Off
+89. Smile Empty Soul
+90. Snow Patrol
+91. SquigglyDigg
+92. Stairway To Violet
+93. State of Mine
+94. Story Of The Year
+95. Taking Back Sunday
+96. Talos
+97. Taylor Acorn
+98. The All-American Rejects
+99. The Killers
+100. The Plague
+101. The Rapture
+102. The Rasmus
+103. The Temper Trap
+104. The Veer Union
+105. The Weight of Atlas
+106. There For Tomorrow
+107. Third Eye Blind
+108. Throw The Fight
+109. Tielle
+110. Trapt
+111. Tryhardninja
+112. Turnstile
+113. Twenty One Two
+114. Vancouver Sleep Clinic
+115. We Came As Romans
+116. Wheatus
+117. WILLIS
+118. Yvette Young
+
+### **Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)**
+1. Bear McCreary
+2. Firehouse
+3. Scorpions
+4. 12 Stones
+5. Adelitas Way
+6. Bad Omens
+7. Bad Wolves
+8. Crush 40
+9. Daughtry
+10. Eagles
+11. Metallica
+12. Mr. Big
+13. ONLAP
+14. Richie Sambora
+15. STRIA
+16. Black Sabbath
+17. Creedence Clearwater Revival
+18. Cutting Crew
+19. Egypt Central
+20. Fleetwood Mac
+21. Freddie Mercury
+22. Heart
+23. I Prevail
+24. Joan Jett & the Blackhearts
+25. Journey
+26. Kiss
+27. Live My Last
+28. Lynyrd Skynyrd
+29. Nazareth
+30. Nine Lashes
+31. No Resolve
+32. Otherwise
+33. Poison
+34. Red
+35. Seether
+36. Skid Row
+37. Survivor
+38. The Rolling Stones
+39. Toto
+40. Van Halen
+41. White Lion
+42. 38 Special
+43. Against The Current
+44. Alter Bridge
+45. Amy Lee
+46. Andy Timmons
+47. Asmodai
+48. Back in Black
+49. Bleed
+50. Blockheads
+51. Bob Seger & The Silver Bullet Band
+52. Boston
+53. Bridge To Grace
+54. Champs United
+55. Cheap Trick
+56. Chrissy Costanza
+57. Closure
+58. Coheed and Cambria
+59. Cold Driven
+60. Cole Rolland
+61. Cream
+62. Dan Murphy
+63. Dark Signal
+64. Daron Malakian And Scars On Broadway
+65. DEADLUVE
+66. Def Leppard
+67. Deftones
+68. Dennis DeYoung
+69. Dire Straits
+70. Downstait
+71. Dream Theater
+72. Europe
+73. Extreme
+74. Fable
+75. Fame on Fire
+76. Fivefold
+77. Foreigner
+78. Free
+79. Haken
+80. Halestorm
+81. Hands Like Houses
+82. Hollywood Undead
+83. Ice Nine Kills
+84. Jeris Johnson
+85. Joe LaMont
+86. Leader
+87. Limp Bizkit
+88. Line So Thin
+89. Lzzy Hale
+90. My Darkest Days
+91. Norman Greenbaum
+92. Oceans Divide
+93. Ozzy Osbourne
+94. P.O.D.
+95. Papercut Massacre
+96. Phedora
+97. Project Vela
+98. Puddle Of Mudd
+99. Richard Cheese
+100. Rise Against
+101. Roxette
+102. SAMURAI
+103. Saving Abel
+104. Shaman's Harvest
+105. Smash Into Pieces
+106. Solence
+107. Spoken
+108. Staind
+109. Steelheart
+110. Stevie Nicks
+111. TesseracT
+112. The Alan Parsons Project
+113. The Back In Black DCAC Band
+114. The Band
+115. The Butterfly Effect
+116. The Doobie Brothers
+117. The Outfield
+118. The Plot In You
+119. The Wreckage
+120. Tom Petty And The Heartbreakers
+121. Zahna
+
+### **Pop, Pop Rock, and Singer-Songwriter (Subcategory)**
+1. Adam Levine
+2. Anne-Marie
+3. James Arthur
+4. Jason Mraz
+5. Jessie J
+6. Kodaline
+7. Miley Cyrus
+8. A Great Big World
+9. Ariana Grande
+10. Calum Scott
+11. Daniel Powter
+12. Demi Lovato
+13. EJAE
+14. Eric Clapton
+15. Michael Jackson
+16. Richard Marx
+17. Ronan Keating
+18. Adele
+19. Air Supply
+20. Alessia Cara
+21. Céline Dion
+22. George Benson
+23. HUNTR/X
+24. John Denver
+25. Kara's Flowers
+26. Kelly Clarkson
+27. Lewis Capaldi
+28. Little Mix
+29. REI AMI
+30. Sam Smith
+31. Selena Gomez
+32. Sixpence None the Richer
+33. Troye Sivan
+34. Whitney Houston
+35. a-ha
+36. Alex Warren
+37. AUDREY NUNA
+38. Ava Max
+39. Bastille
+40. Beyoncé
+41. Billie Eilish
+42. Blue
+43. boylife
+44. Camila Cabello
+45. Carpenters
+46. Chicago
+47. Christian Bautista
+48. Christina Perri
+49. Colbie Caillat
+50. Dean Lewis
+51. DJ Snake
+52. Fountains Of Wayne
+53. Gilbert O'Sullivan
+54. Jeremy Zucker
+55. John Lennon
+56. John Mayer
+57. Jonas Blue
+58. KPop Demon Hunters Cast
+59. Lauv
+60. Lifehouse
+61. Major Lazer
+62. Maren Morris
+63. Mark Ronson
+64. Michael Bolton
+65. Michelle Ingrid Williams
+66. MØ
+67. P!nk
+68. Phoebe Ryan
+69. RHINO
+70. Rihanna
+71. Rod Stewart
+72. Savage Garden
+73. Selena Gomez & The Scene
+74. Shane Filan
+75. Shania Twain
+76. teeareem
+77. The Lumineers
+78. Walk Off The Earth
+79. ABBA
+80. Alec Benjamin
+81. Alphaville
+82. Andrew Choi
+83. Andy Grammer
+84. Andy Williams
+85. Aqua
+86. Astyn Turr
+87. AURORA
+88. Avenue 52
+89. BBB
+90. Barbie Sailers
+91. Ben Dunnill
+92. Ben E King
+93. Benson Boone
+94. Bette Midler
+95. Billy Joel
+96. Birdy
+97. Boyzone
+98. Budiyasari
+99. Capital Cities
+100. Cat Stevens
+101. Cate
+102. Chelsey Johnson
+103. Chord Overstreet
+104. Christopher
+105. Cyndi Lauper
+106. Cynthia Erivo
+107. DaBaby
+108. Daniel Caesar
+109. Danna
+110. David Kushner
+111. DEAMN
+112. Dearly Sounds
+113. Dido
+114. DILL DAFFA
+115. Disney
+116. DNCE
+117. Don McLean
+118. Dua Lipa
+119. Ebony Loren
+120. Edith Whiskers
+121. Edwin McCain
+122. Eiden XII
+123. Elderbrook
+124. Elijah Siegler music
+125. Elton John
+126. Enrique Iglesias
+127. eunyesi
+128. Fitz and The Tantrums
+129. Fools Garden
+130. foof247
+131. Frank Sinatra
+132. Gabi Hartmann
+133. Gareth Gates
+134. Gerald Bernardo
+135. Giveon
+136. Glass Animals
+137. Glen Hansard
+138. gnash
+139. Gregory Brothers & Daym Drops
+140. Gym Class Heroes
+141. Harry Styles
+142. Hkeem
+143. Hollies
+144. Hugh Jackman
+145. Huts
+146. HYBS
+147. iMz Sound
+148. Israel Kamakawiwo'ole
+149. Jacob Collier
+150. James TW
+151. Jamie Cullum
+152. Jason Derulo
+153. Jason Evigan
+154. Jason LaPierre
+155. John K
+156. John Newman
+157. Julia Michaels
+158. Juliet Ivy
+159. Katie Sky
+160. Ke$ha
+161. Keala Settle
+162. Kenny Loggins
+163. Khalid
+164. Khloe Rose
+165. Kim Carnes
+166. Kim Taylor
+167. La La Land Cast
+168. League Of Legends
+169. Lenzspot
+170. Lionel Richie
+171. Lisa May
+172. Lobo
+173. Loren Allred
+174. Louis Tomlinson
+175. LP
+176. Lukas González
+177. Manafest
+178. Mandy Moore
+179. Massimo Faraò
+180. Mathias Julin
+181. Matthew Mole
+182. Matt Nathanson
+183. Micah Edwards
+184. Midge Ure
+185. MIIA
+186. MIKA
+187. Mina Okabe
+188. Mike Posner
+189. Morten Harket
+190. Myles Smith
+191. Natalie Imbruglia
+192. Nate Ruess
+193. New Hope Club
+194. Nick Gerard
+195. Nicola Barbon
+196. No Doubt
+197. Noelle Johnson
+198. O-Town
+199. O-Zone
+200. OMI
+201. Peder Elias
+202. Peter Cetera
+203. Phillip Phillips
+204. Pino Palladino
+205. Player
+206. PUBLIC
+207. Quavo
+208. Redbone
+209. Rick Springfield
+210. Roy Orbison
+211. Ruben Bellavia
+212. Rumi
+213. Ruth B.
+214. salem ilese
+215. Sam Tinnesz
+216. Samuel Kim
+217. Scott Matthew
+218. Sean Kingston
+219. Sean Paul
+220. Seth MacFarlane
+221. Shaandy
+222. Shakira
+223. SheppardVEVO
+224. Sheryl Crow
+225. SIAS
+226. Simon & Garfunkel
+227. Sofia Carson
+228. Songs That Saved My Soul
+229. Spice Girls
+230. Starship
+231. Stealers Wheel
+232. Stephen Sanchez
+233. Stevie Wonder
+234. Take That
+235. Tears For Fears
+236. Teddy Swims
+237. Thaddaeus Valor
+238. The Greatest Showman Ensemble
+239. The Mamas & The Papas
+240. The Song TV
+241. The Turtles
+242. TikTok Melodies
+243. Timbaland
+244. Tom Grennan
+245. Tom Odell
+246. Tom Walker
+247. Tones And I
+248. Ty Dolla $ign
+249. Vanessa Carlton
+250. Victor Lundberg
+251. Washed Out
+252. William Singe
+253. Yden
+254. Yesterday
+255. Yuna
+256. Zac Efron
+257. ZAYN
+258. Zendaya
+259. Ziv Zaifman
+260. 七元
+
+### **Electronic, Dance, and EDM (Subcategory)**
+1. ILLENIUM
+2. MitiS
+3. AirwaveMusicTV
+4. Axwell /\ Ingrosso
+5. Dabin
+6. Flight Facilities
+7. Josh Adams
+8. Justin Jesso
+9. Martin Garrix
+10. ODESZA
+11. Or3o
+12. Porter Robinson
+13. Sebastian Ingrosso
+14. Seven Lions
+15. The Toxic Avenger
+16. Aaron Smith
+17. Adventure Club
+18. Alesso
+19. Alok
+20. April Bender
+21. Audien
+22. Bahari
+23. BEAUZ
+24. BONNIE X CLYDE
+25. Bonobo
+26. Bruno Martini
+27. Calvin Harris
+28. Claire Ridgely
+29. Crash Adams
+30. Danger
+31. Dan Avidan
+32. David Guetta
+33. Deep Chills
+34. Dia Frampton
+35. Digital Farm Animals
+36. Dimitri Vangelis & Wyman
+37. DJ OKAWARI
+38. ELEA
+39. EMBRZ
+40. Emma Louise
+41. etcetc music
+42. Foxes
+43. Galantis
+44. Gemstone Records
+45. Groove Armada
+46. HALIENE
+47. HAYLA
+48. Ivie
+49. Jaeger
+50. Jai Wolf
+51. Jason Ross
+52. Joshuel Mashups
+53. K-391
+54. Katie Pearlman
+55. La Belle Musique
+56. Le Castle Vania
+57. Lights
+58. Madeon
+59. Majestic Casual
+60. Mansionair
+61. Mesto
+62. Mike Perry
+63. Mike Williams
+64. Moa Lisa
+65. Møme
+66. Nevve
+67. Nurko
+68. Omnom
+69. out1190
+70. Petit Biscuit
+71. Placeboing
+72. Rachel Remix
+73. Ricky Ducati
+74. Rikky Disco
+75. Rob Dougan
+76. Rudimental
+77. Said the Sky
+78. Saltra Label
+79. Salvatore Ganacci
+80. Shy Martin
+81. Slushii
+82. Snail's House
+83. Sophie Barker
+84. SOUNDR
+85. The Midnight
+86. The Rah Band
+87. Throttle
+88. Tove Lo
+89. Trap Nation
+90. Trella
+91. TWO LANES
+92. TWRP
+93. Vicetone
+94. Winona Oak
+95. WRABEL
+96. yetep
+97. Zeeba
+98. Zero 7
+
+### **Classical, New Age, and Soundtracks (Subcategory)**
+1. Andrew Prahlow
+2. Natalie Holt
+3. AKIRA YAMAOKA
+4. John Williams
+5. Lena Raine
+6. Chris Christodoulou
+7. Donna Burke
+8. Heaven Pierce Her
+9. London Symphony Orchestra
+10. Nobuo Uematsu
+11. Yuki Hayashi
+12. Alisa Okehazama
+13. Andrea Vanzo
+14. DAGames
+15. Danny Elfman
+16. Eivør
+17. Friedrich Habetler
+18. Hideki Taniuchi
+19. Howard Shore
+20. James Newton Howard
+21. John Paesano
+22. Kristofer Maddigan
+23. Marcin Przybyłowicz
+24. Mr. Sauceman
+25. Aeralie Brighton
+26. Akane
+27. Akira Kosemura
+28. Aleta & Samuel Kim
+29. Alexander Dulin
+30. Ani Djirdjirian
+31. Anything_F_744
+32. Aoife Fhearraigh
+33. Black Gryph0n
+34. Brad Fiedel
+35. Braden Kimball
+36. Brian Tyler
+37. Casey Edwards
+38. Chemix800
+39. Cyberpunk 2077
+40. Dennis Kuo
+41. DeoxysPrime
+42. Dylan John Sparkes
+43. Epic Music World
+44. Evelyn Stein
+45. Fandroid!
+46. Funkin' Sound Team
+47. Gabriel Albuquerqüe
+48. Gareth Coker
+49. GatiS
+50. Gibran Alcocer
+51. Gustavo Santaolalla
+52. Halo
+53. HD Film Tributes
+54. Henry Jackman
+55. Hideyuki Hashimoto
+56. Imperial Orchestra
+57. Itoki Hana
+58. Ivory
+59. Jacob LaVallee
+60. Jake Chudnow
+61. Jason Fervento
+62. Jesper Kyd
+63. Jim Chappell
+64. Jimmy Gnecco
+65. Joe Hisaishi
+66. Jordan Critz
+67. JT Music
+68. Kawai Sprite
+69. Laurie Torres
+70. Lorne Balfe
+71. Maid Mint Ch. ミント・ファントーム
+72. Martin O'Donnell
+73. Masaru Yokoyama
+74. Michael Giacchino
+75. Michael Salvatori
+76. Mick Gordon
+77. Minecraft
+78. MM5tar
+79. MONACA
+80. Morunas
+81. Mudeth
+82. MUSASHI PROJECT
+83. Naofumi Hataya
+84. Ólafur Arnalds
+85. Omar Enfedaque
+86. on piano
+87. P.T. Adamczyk
+88. Pair Piano
+89. Paulo Cuevas
+90. PHAROZEN
+91. Pietro Scichilone
+92. PitifulHeartless
+93. Rayons
+94. Richard Jacques
+95. SEGA
+96. Seycara Orchestral
+97. Shirrako
+98. Simon Viklund
+99. Steve Jablonsky
+100. Susumu Hirasawa
+101. SYML
+102. Tai Tomisawa
+103. TeamFourStar
+104. Ted Poley & Tony Harnell
+105. Tee Lopes
+106. The Chalkeaters
+107. The Living Tombstone
+108. The Stupendium
+109. Toms Mucenieks
+110. Txmy
+111. Tyler Bates
+112. Valve Studio Orchestra
+113. Virginio Aiello
+114. Wilbert Roget, II
+115. Wintergatan Soundtracks
+116. Wonder Music
+117. Yoko Shimomura
+118. Yuka Kitamura
+119. Yuki Kajiura
+120. Yiruma
+
+### **Hip Hop and Rap (Subcategory)**
+1. B.o.B
+2. R. City
+3. Rich Brian
+4. 24kGoldn
+5. Cardi B
+6. Coolio
+7. E-Dubble
+8. Fast & Furious: The Fast Saga
+9. JID
+10. Kane Brown
+11. Nelly
+12. Wiz Khalifa
+
+### **K-Pop (Subcategory)**
+1. LambC
+2. SHAUN

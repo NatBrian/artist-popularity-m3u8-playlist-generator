@@ -1,0 +1,770 @@
+[
+  {
+    "order": 1,
+    "artist": "Simple Plan",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 2,
+    "artist": "Green Day",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 3,
+    "artist": "My Chemical Romance",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 4,
+    "artist": "Avril Lavigne",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 5,
+    "artist": "Paramore",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 6,
+    "artist": "Panic! At The Disco",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 7,
+    "artist": "The Offspring",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 8,
+    "artist": "We the Kings",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 9,
+    "artist": "Hoobastank",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 10,
+    "artist": "Nirvana",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 11,
+    "artist": "blink-182",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 12,
+    "artist": "Boys Like Girls",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 13,
+    "artist": "All Time Low",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 14,
+    "artist": "Fall Out Boy",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 15,
+    "artist": "Sum 41",
+    "category": "Pop Punk, Emo, and Alternative",
+    "requested_count": null
+  },
+  {
+    "order": 16,
+    "artist": "Linkin Park",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 17,
+    "artist": "STARSET",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 18,
+    "artist": "Skillet",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 19,
+    "artist": "Thousand Foot Krutch",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 20,
+    "artist": "Queen",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 21,
+    "artist": "3 Doors Down",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 22,
+    "artist": "Evanescence",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 23,
+    "artist": "Bon Jovi",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 24,
+    "artist": "System Of A Down",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 25,
+    "artist": "Papa Roach",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 26,
+    "artist": "Three Days Grace",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 27,
+    "artist": "Aerosmith",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 28,
+    "artist": "Avenged Sevenfold",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 29,
+    "artist": "All Good Things",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 30,
+    "artist": "Creed",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 31,
+    "artist": "The Calling",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 32,
+    "artist": "Hinder",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 33,
+    "artist": "Nickelback",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 34,
+    "artist": "Thirty Seconds to Mars",
+    "category": "Hard Rock, Arena Rock, and Post-Grunge",
+    "requested_count": null
+  },
+  {
+    "order": 35,
+    "artist": "Taylor Swift",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 36,
+    "artist": "OneRepublic",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 37,
+    "artist": "Coldplay",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 38,
+    "artist": "Imagine Dragons",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 39,
+    "artist": "Maroon 5",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 40,
+    "artist": "Backstreet Boys",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 41,
+    "artist": "Bruno Mars",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 42,
+    "artist": "The Script",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 43,
+    "artist": "Ed Sheeran",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 44,
+    "artist": "Westlife",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 45,
+    "artist": "Charlie Puth",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 46,
+    "artist": "Carly Rae Jepsen",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 47,
+    "artist": "One Direction",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 48,
+    "artist": "James Blunt",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 49,
+    "artist": "Passenger",
+    "category": "Pop, Pop Rock, and Singer-Songwriter",
+    "requested_count": null
+  },
+  {
+    "order": 50,
+    "artist": "The Chainsmokers",
+    "category": "Electronic, Dance, and EDM",
+    "requested_count": null
+  },
+  {
+    "order": 51,
+    "artist": "Alan Walker",
+    "category": "Electronic, Dance, and EDM",
+    "requested_count": null
+  },
+  {
+    "order": 52,
+    "artist": "Avicii",
+    "category": "Electronic, Dance, and EDM",
+    "requested_count": null
+  },
+  {
+    "order": 53,
+    "artist": "Kana Nishino",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 54,
+    "artist": "YOASOBI",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 55,
+    "artist": "Kenshi Yonezu",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 56,
+    "artist": "Aimer",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 57,
+    "artist": "LiSA",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 58,
+    "artist": "あいみょん (Aimyon)",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 59,
+    "artist": "ONE OK ROCK",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 60,
+    "artist": "OFFICIAL HIGE DANDISM",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 61,
+    "artist": "Hiroyuki SAWANO",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 62,
+    "artist": "Lilas Ikuta",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 63,
+    "artist": "Uru",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 64,
+    "artist": "RADWIMPS",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 65,
+    "artist": "ReoNa",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 66,
+    "artist": "King Gnu",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 67,
+    "artist": "milet",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 68,
+    "artist": "Yorushika",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 69,
+    "artist": "back number",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 70,
+    "artist": "kobasolo",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 71,
+    "artist": "Mrs. GREEN APPLE",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 72,
+    "artist": "Shiro SAGISU",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 73,
+    "artist": "Ikimonogakari",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 74,
+    "artist": "Masaki Suda",
+    "category": "J-Pop / J-Rock",
+    "requested_count": null
+  },
+  {
+    "order": 75,
+    "artist": "BTS",
+    "category": "K-Pop",
+    "requested_count": null
+  },
+  {
+    "order": 76,
+    "artist": "Breaking Benjamin",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 77,
+    "artist": "Ashes Remain",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 78,
+    "artist": "AC/DC",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 79,
+    "artist": "Guns N' Roses",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 80,
+    "artist": "Led Zeppelin",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 81,
+    "artist": "Red Hot Chili Peppers",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 82,
+    "artist": "Pink Floyd",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 83,
+    "artist": "The Police",
+    "category": "Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 84,
+    "artist": "Escape The Fate",
+    "category": "Pop Punk, Emo, and Alternative Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 85,
+    "artist": "Muse",
+    "category": "Pop Punk, Emo, and Alternative Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 86,
+    "artist": "twenty one pilots",
+    "category": "Pop Punk, Emo, and Alternative Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 87,
+    "artist": "5 Seconds of Summer",
+    "category": "Pop Punk, Emo, and Alternative Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 88,
+    "artist": "The Cab",
+    "category": "Pop Punk, Emo, and Alternative Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 89,
+    "artist": "The Cranberries",
+    "category": "Pop Punk, Emo, and Alternative Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 90,
+    "artist": "Rixton",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 91,
+    "artist": "Robbie Williams",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 92,
+    "artist": "The Vamp",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 93,
+    "artist": "Train",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 94,
+    "artist": "Christina Aguilera",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 95,
+    "artist": "John Legend",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 96,
+    "artist": "Michael Learns To Rock",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 97,
+    "artist": "Owl City",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 98,
+    "artist": "Bryan Adams",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 99,
+    "artist": "The Beatles",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 100,
+    "artist": "The Black Eyed Peas",
+    "category": "Pop, Pop Rock, and Singer-Songwriter (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 101,
+    "artist": "Eminem",
+    "category": "Hip Hop and Rap (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 102,
+    "artist": "Eve",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 103,
+    "artist": "yama",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 104,
+    "artist": "Ayaka",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 105,
+    "artist": "Galileo Galilei",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 106,
+    "artist": "KANA-BOON",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 107,
+    "artist": "miwa",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 108,
+    "artist": "Mr.Children",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 109,
+    "artist": "Novelbright",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 110,
+    "artist": "Rokudenashi",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 111,
+    "artist": "Ryokuoushoku Shakai",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 112,
+    "artist": "Shihoko Hirata",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 113,
+    "artist": "Tani Yuuki",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 114,
+    "artist": "Yoshihisa Hirano",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 115,
+    "artist": "Azumi Takahashi",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 116,
+    "artist": "BUMP OF CHICKEN",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 117,
+    "artist": "Daoko",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 118,
+    "artist": "Gen Hoshino",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 119,
+    "artist": "KOBUKURO",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 120,
+    "artist": "Little Glee Monster",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 121,
+    "artist": "Mika Nakashima",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 122,
+    "artist": "SEKAI NO OWARI",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 123,
+    "artist": "Vaundy",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 124,
+    "artist": "Inhwa",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 125,
+    "artist": "Aqua Timez",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 126,
+    "artist": "GReeeeN",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 127,
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  },
+  {
+    "order": 128,
+    "artist": "BURNOUT SYNDROMES",
+    "category": "J-Pop / J-Rock (Subcategory)",
+    "requested_count": 1
+  }
+]

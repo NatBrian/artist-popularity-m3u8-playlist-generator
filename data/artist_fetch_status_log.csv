@@ -1,129 +1,1018 @@
 order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,merged_tracks,deezer_artist_name,deezer_artist_id
-1,Simple Plan,"Pop Punk, Emo, and Alternative",,included,,173,73,107,Simple Plan,87
-2,Green Day,"Pop Punk, Emo, and Alternative",,included,,194,82,163,Green Day,52
-3,My Chemical Romance,"Pop Punk, Emo, and Alternative",,included,,194,61,113,My Chemical Romance,599
-4,Avril Lavigne,"Pop Punk, Emo, and Alternative",,included,,175,74,144,Avril Lavigne,35
-5,Paramore,"Pop Punk, Emo, and Alternative",,included,,196,68,123,Paramore,10977
-6,Panic! At The Disco,"Pop Punk, Emo, and Alternative",,included,,189,43,141,Panic! At the Disco,402
-7,The Offspring,"Pop Punk, Emo, and Alternative",,included,,186,63,141,The Offspring,882
-8,We the Kings,"Pop Punk, Emo, and Alternative",,included,,196,10,108,We The Kings,215430
-9,Hoobastank,"Pop Punk, Emo, and Alternative",,included,,173,19,113,Hoobastank,490
-10,Nirvana,"Pop Punk, Emo, and Alternative",,included,,63,73,103,Nirvana,415
-11,blink-182,"Pop Punk, Emo, and Alternative",,included,,189,85,149,blink-182,409
-12,Boys Like Girls,"Pop Punk, Emo, and Alternative",,included,,132,10,100,Boys Like Girls,12065
-13,All Time Low,"Pop Punk, Emo, and Alternative",,included,,84,69,122,All Time Low,13191
-14,Fall Out Boy,"Pop Punk, Emo, and Alternative",,included,,196,60,160,Fall Out Boy,404
-15,Sum 41,"Pop Punk, Emo, and Alternative",,included,,194,86,148,Sum 41,459
-16,Linkin Park,"Hard Rock, Arena Rock, and Post-Grunge",,included,,198,98,146,Linkin Park,92
-17,STARSET,"Hard Rock, Arena Rock, and Post-Grunge",,included,,156,10,95,Starset,5084069
-18,Skillet,"Hard Rock, Arena Rock, and Post-Grunge",,included,,181,29,125,Skillet,9315
-19,Thousand Foot Krutch,"Hard Rock, Arena Rock, and Post-Grunge",,included,,199,10,148,Thousand Foot Krutch,5722
-20,Queen,"Hard Rock, Arena Rock, and Post-Grunge",,included,,119,84,143,Queen,412
-21,3 Doors Down,"Hard Rock, Arena Rock, and Post-Grunge",,included,,195,28,139,3 Doors Down,340
-22,Evanescence,"Hard Rock, Arena Rock, and Post-Grunge",,included,,144,43,111,Evanescence,98
-23,Bon Jovi,"Hard Rock, Arena Rock, and Post-Grunge",,included,,186,56,125,Bon Jovi,637
-24,System Of A Down,"Hard Rock, Arena Rock, and Post-Grunge",,included,,119,71,95,System of a Down,458
-25,Papa Roach,"Hard Rock, Arena Rock, and Post-Grunge",,included,,196,39,141,Papa Roach,89
-26,Three Days Grace,"Hard Rock, Arena Rock, and Post-Grunge",,included,,167,34,107,Three Days Grace,2978
-27,Aerosmith,"Hard Rock, Arena Rock, and Post-Grunge",,included,,192,39,130,Aerosmith,1005
-28,Avenged Sevenfold,"Hard Rock, Arena Rock, and Post-Grunge",,included,,192,70,139,Avenged Sevenfold,406
-29,All Good Things,"Hard Rock, Arena Rock, and Post-Grunge",,included,,14,3,14,All Good Things,997498
-30,Creed,"Hard Rock, Arena Rock, and Post-Grunge",,included,,106,34,86,Creed,1783
-31,The Calling,"Hard Rock, Arena Rock, and Post-Grunge",,included,,3,13,13,The Calling,454
-32,Hinder,"Hard Rock, Arena Rock, and Post-Grunge",,included,,168,15,97,Hinder,5762
-33,Nickelback,"Hard Rock, Arena Rock, and Post-Grunge",,included,,195,45,131,Nickelback,338
-34,Thirty Seconds to Mars,"Hard Rock, Arena Rock, and Post-Grunge",,included,,175,38,98,Thirty Seconds to Mars,390183
-35,Taylor Swift,"Pop, Pop Rock, and Singer-Songwriter",,included,,196,99,191,Taylor Swift,12246
-36,OneRepublic,"Pop, Pop Rock, and Singer-Songwriter",,included,,182,79,134,OneRepublic,74398
-37,Coldplay,"Pop, Pop Rock, and Singer-Songwriter",,included,,166,98,155,Coldplay,892
-38,Imagine Dragons,"Pop, Pop Rock, and Singer-Songwriter",,included,,197,90,147,Imagine Dragons,416239
-39,Maroon 5,"Pop, Pop Rock, and Singer-Songwriter",,included,,195,80,148,Maroon 5,1188
-40,Backstreet Boys,"Pop, Pop Rock, and Singer-Songwriter",,included,,193,44,142,Backstreet Boys,330
-41,Bruno Mars,"Pop, Pop Rock, and Singer-Songwriter",,included,,156,61,87,Bruno Mars,429675
-42,The Script,"Pop, Pop Rock, and Singer-Songwriter",,included,,171,34,97,The Script,71569
-43,Ed Sheeran,"Pop, Pop Rock, and Singer-Songwriter",,included,,169,95,167,Ed Sheeran,384236
-44,Westlife,"Pop, Pop Rock, and Singer-Songwriter",,included,,192,62,146,Westlife,274
-45,Charlie Puth,"Pop, Pop Rock, and Singer-Songwriter",,included,,146,53,104,Charlie Puth,1362735
-46,Carly Rae Jepsen,"Pop, Pop Rock, and Singer-Songwriter",,included,,191,37,147,Carly Rae Jepsen,1002521
-47,One Direction,"Pop, Pop Rock, and Singer-Songwriter",,included,,192,89,102,One Direction,1007876
-48,James Blunt,"Pop, Pop Rock, and Singer-Songwriter",,included,,185,52,133,James Blunt,287
-49,Passenger,"Pop, Pop Rock, and Singer-Songwriter",,included,,20,62,70,Passenger,16398
-50,The Chainsmokers,"Electronic, Dance, and EDM",,included,,198,69,181,The Chainsmokers,4104927
-51,Alan Walker,"Electronic, Dance, and EDM",,included,,194,84,185,Alan Walker,4999707
-52,Avicii,"Electronic, Dance, and EDM",,included,,176,62,154,Avicii,293585
-53,Kana Nishino,J-Pop / J-Rock,,included,,198,7,121,Kana Nishino,4898333
-54,YOASOBI,J-Pop / J-Rock,,included,,110,29,85,YOASOBI,108153772
-55,Kenshi Yonezu,J-Pop / J-Rock,,included,,142,29,114,Kenshi Yonezu,5289039
-56,Aimer,J-Pop / J-Rock,,included,,104,29,85,Aimer,8623006
-57,LiSA,J-Pop / J-Rock,,included,,23,21,32,LISA,145068682
-58,あいみょん (Aimyon),J-Pop / J-Rock,,included,,165,17,144,aimyon,12003534
-59,ONE OK ROCK,J-Pop / J-Rock,,included,,197,82,155,ONE OK ROCK,469713
-60,OFFICIAL HIGE DANDISM,J-Pop / J-Rock,,included,,194,15,154,OFFICIAL HIGE DANDISM,7579730
-61,Hiroyuki SAWANO,J-Pop / J-Rock,,included,,185,24,185,Hiroyuki Sawano,1315147
-62,Lilas Ikuta,J-Pop / J-Rock,,included,,63,8,47,Lilas Ikuta,106606492
-63,Uru,J-Pop / J-Rock,,included,,155,9,90,Uru,104800
-64,RADWIMPS,J-Pop / J-Rock,,included,,199,27,175,RADWIMPS,211087
-65,ReoNa,J-Pop / J-Rock,,included,,193,5,160,ReoNa,4918255
-66,King Gnu,J-Pop / J-Rock,,included,,108,9,96,King Gnu,12944623
-67,milet,J-Pop / J-Rock,,included,,149,40,118,milet,5879939
-68,Yorushika,J-Pop / J-Rock,,included,,174,23,100,Yorushika,67898492
-69,back number,J-Pop / J-Rock,,included,,197,5,129,Back Number,1312009
-70,kobasolo,J-Pop / J-Rock,,included,,114,2,101,kobasolo,14094975
-71,Mrs. GREEN APPLE,J-Pop / J-Rock,,included,,198,10,130,Mrs. Green Apple,8152202
-72,Shiro SAGISU,J-Pop / J-Rock,,included,,199,22,204,Shiro Sagisu,4663521
-73,Ikimonogakari,J-Pop / J-Rock,,included,,200,4,132,Ikimonogakari,5960768
-74,Masaki Suda,J-Pop / J-Rock,,included,,118,12,73,Masaki Suda,12581468
-75,BTS,K-Pop,,included,,182,98,158,BTS,6982223
-76,Breaking Benjamin,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,199,24,99,Breaking Benjamin,5286
-77,Ashes Remain,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,63,3,60,Ashes Remain,522275
-78,AC/DC,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,187,65,161,AC/DC,115
-79,Guns N' Roses,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,183,53,135,Guns N' Roses,663
-80,Led Zeppelin,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,199,64,146,Led Zeppelin,848
-81,Red Hot Chili Peppers,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,198,94,153,Red Hot Chili Peppers,182
-82,Pink Floyd,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,196,74,179,Pink Floyd,860
-83,The Police,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,179,27,137,The Police,1981
-84,Escape The Fate,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,162,41,122,Escape the Fate,12882
-85,Muse,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,53,86,91,Muse,705
-86,twenty one pilots,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,191,71,133,Twenty One Pilots,647650
-87,5 Seconds of Summer,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,199,56,145,5 Seconds Of Summer,4103408
-88,The Cab,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,121,13,48,The Cab,73413
-89,The Cranberries,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,199,69,120,The Cranberries,196
-90,Rixton,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,91,3,34,Rixton,5584622
-91,Robbie Williams,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,187,55,165,Robbie Williams,212
-92,The Vamp,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,157,30,103,The Vamps,5171069
-93,Train,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,32,22,31,Train,685
-94,Christina Aguilera,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,185,57,169,Christina Aguilera,116
-95,John Legend,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,163,52,160,John Legend,313
-96,Michael Learns To Rock,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,197,26,137,Michael Learns to Rock,497
-97,Owl City,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,182,27,137,Owl City,183201
-98,Bryan Adams,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,184,51,155,Bryan Adams,170
-99,The Beatles,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,196,95,253,The Beatles,1
-100,The Black Eyed Peas,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,135,76,135,Black Eyed Peas,1020109
-101,Eminem,Hip Hop and Rap (Subcategory),1,included,,163,93,190,Eminem,13
-102,Eve,J-Pop / J-Rock (Subcategory),1,included,,26,11,32,Eve,837
-103,yama,J-Pop / J-Rock (Subcategory),1,included,,17,14,20,yama,98064702
-104,Ayaka,J-Pop / J-Rock (Subcategory),1,included,,154,0,133,ayaka.,85857632
-105,Galileo Galilei,J-Pop / J-Rock (Subcategory),1,included,,176,1,133,Galileo Galilei,4766237
-106,KANA-BOON,J-Pop / J-Rock (Subcategory),1,included,,200,11,150,KANA-BOON,4726033
-107,miwa,J-Pop / J-Rock (Subcategory),1,included,,156,4,104,miwa,1118254
-108,Mr.Children,J-Pop / J-Rock (Subcategory),1,included,,195,0,151,Mr. Children,14071711
-109,Novelbright,J-Pop / J-Rock (Subcategory),1,included,,155,6,84,Novelbright,54689622
-110,Rokudenashi,J-Pop / J-Rock (Subcategory),1,included,,92,3,56,Rokudenashi,136808522
-111,Ryokuoushoku Shakai,J-Pop / J-Rock (Subcategory),1,included,,176,2,144,Ryokuoushoku Shakai,72120942
-112,Shihoko Hirata,J-Pop / J-Rock (Subcategory),1,included,,134,1,107,Shihoko Hirata,5233283
-113,Tani Yuuki,J-Pop / J-Rock (Subcategory),1,included,,76,6,58,Tani Yuuki,99413342
-114,Yoshihisa Hirano,J-Pop / J-Rock (Subcategory),1,included,,200,1,183,Yoshihisa Hirano,6055318
-115,Azumi Takahashi,J-Pop / J-Rock (Subcategory),1,included,,55,3,54,Azumi Takahashi,52878842
-116,BUMP OF CHICKEN,J-Pop / J-Rock (Subcategory),1,included,,200,6,144,BUMP OF CHICKEN,6847
-117,Daoko,J-Pop / J-Rock (Subcategory),1,included,,182,0,155,Daoko,283473471
-118,Gen Hoshino,J-Pop / J-Rock (Subcategory),1,included,,161,2,134,Gen Hoshino,4800610
-119,KOBUKURO,J-Pop / J-Rock (Subcategory),1,included,,190,2,95,KOBUKURO,266765
-120,Little Glee Monster,J-Pop / J-Rock (Subcategory),1,included,,200,3,135,Little Glee Monster,8002186
-121,Mika Nakashima,J-Pop / J-Rock (Subcategory),1,included,,196,5,134,Mika Nakashima,4018276
-122,SEKAI NO OWARI,J-Pop / J-Rock (Subcategory),1,included,,181,4,110,Sekai No Owari,5602556
-123,Vaundy,J-Pop / J-Rock (Subcategory),1,included,,98,19,70,Vaundy,78505502
-124,Inhwa,J-Pop / J-Rock (Subcategory),1,included,,7,0,7,INHWA,161061572
-125,Aqua Timez,J-Pop / J-Rock (Subcategory),1,included,,200,3,130,Aqua Timez,4230111
-126,GReeeeN,J-Pop / J-Rock (Subcategory),1,included,,196,1,148,Greeeen,1823771
-127,ASIAN KUNG-FU GENERATION,J-Pop / J-Rock (Subcategory),1,included,,198,18,148,ASIAN KUNG-FU GENERATION,831
-128,BURNOUT SYNDROMES,J-Pop / J-Rock (Subcategory),1,included,,150,2,115,BURNOUT SYNDROMES,9962448
+1,Shawn Mendes,"Pop, Pop Rock, and Singer-Songwriter",,included,,194,89,134,Shawn Mendes,5962948
+2,Britney Spears,"Pop, Pop Rock, and Singer-Songwriter",,included,,194,65,169,Britney Spears,483
+3,Bee Gees,"Pop, Pop Rock, and Singer-Songwriter",,included,,191,68,111,Bee Gees,1450
+4,Justin Bieber,"Pop, Pop Rock, and Singer-Songwriter",,included,,176,87,171,Justin Bieber,288166
+5,*NSYNC,"Pop, Pop Rock, and Singer-Songwriter",,included,,99,31,71,*NSYNC,520
+6,Matchbox Twenty,"Pop, Pop Rock, and Singer-Songwriter",,included,,193,27,78,Matchbox Twenty,2133
+7,Meghan Trainor,"Pop, Pop Rock, and Singer-Songwriter",,included,,182,59,126,Meghan Trainor,1181430
+8,Sia,"Pop, Pop Rock, and Singer-Songwriter",,included,,118,88,125,Sia,3469
+9,The Goo Goo Dolls,"Pop, Pop Rock, and Singer-Songwriter",,included,,199,28,155,The Goo Goo Dolls,65791
+10,Zedd,"Electronic, Dance, and EDM",,included,,91,33,107,ZEDD,1198612
+11,Hans Zimmer,"Classical, New Age, and Soundtracks",,included,,188,64,224,Hans Zimmer,1935
+12,Toby Fox,"Classical, New Age, and Soundtracks",,included,,198,71,199,Toby Fox,10468691
+13,Ludwig Göransson,"Classical, New Age, and Soundtracks",,included,,199,1,198,Don Toliver & Ludwig Göransson,318119071
+14,Gacabe & Jecabe,"Classical, New Age, and Soundtracks",,included,,51,5,50,Gacabe & Jecabe,115246352
+15,Hikaru Utada,J-Pop / J-Rock (Subcategory),,included,,193,32,183,Hikaru Utada,211217
+16,Kohta Yamamoto,J-Pop / J-Rock (Subcategory),,included,,198,6,165,Kohta Yamamoto,57231332
+17,UNISON SQUARE GARDEN,J-Pop / J-Rock (Subcategory),,included,,198,1,151,UNISON SQUARE GARDEN,14002467
+18,照井順政,J-Pop / J-Rock (Subcategory),,included,,9,0,9,照井順政,14001679
+19,Ado,J-Pop / J-Rock (Subcategory),,included,,160,32,71,Ado,121146382
+20,Aoi Teshima,J-Pop / J-Rock (Subcategory),,included,,133,4,121,Aoi Teshima,4197425
+21,ATLUS Sound Team,J-Pop / J-Rock (Subcategory),,included,,200,11,201,ATLUS Sound Team,69937732
+22,Chiai Fujikawa,J-Pop / J-Rock (Subcategory),,included,,94,1,76,Chiai Fujikawa,55285462
+23,FUNKY MONKEY BΛBY'S,J-Pop / J-Rock (Subcategory),,included,,20,0,13,FUNKY MONKEY BΛBY'S,185674837
+24,Hakubi,J-Pop / J-Rock (Subcategory),,included,,77,0,59,Hakubi,62800532
+25,Ken Arai,J-Pop / J-Rock (Subcategory),,included,,198,1,197,Ken Arai,9186222
+26,Miliyah Kato,J-Pop / J-Rock (Subcategory),,included,,32,0,32,Miliyah Kato,5073089
+27,Porno Graffitti,J-Pop / J-Rock (Subcategory),,included,,200,8,101,Porno Graffitti,10039830
+28,Spitz,J-Pop / J-Rock (Subcategory),,included,,197,3,178,Spitz,98629172
+29,tayori,J-Pop / J-Rock (Subcategory),,included,,115,1,99,Tayori,87359622
+30,tuki.,J-Pop / J-Rock (Subcategory),,included,,31,4,27,tuki.,229176215
+31,Yugo Kanno,J-Pop / J-Rock (Subcategory),,included,,200,0,197,Yugo Kanno,1493882
+32,YUI,J-Pop / J-Rock (Subcategory),,included,,88,8,60,YUI,4771
+33,YUZU,J-Pop / J-Rock (Subcategory),,included,,80,1,49,Yuzu,1506815
+34,林ゆうき (Yuki Hayashi),J-Pop / J-Rock (Subcategory),,included,,195,0,173,林ゆうき,7103889
+35,Afri Iqbal,J-Pop / J-Rock (Subcategory),,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+36,Ai Otsuka,J-Pop / J-Rock (Subcategory),,included,,195,0,144,Ai Otsuka,1493551
+37,Aki,J-Pop / J-Rock (Subcategory),,included,,17,0,17,Aki,295998121
+38,ATARAYO,J-Pop / J-Rock (Subcategory),,included,,96,0,70,Atara,5929061
+39,Ayumi Hamasaki,J-Pop / J-Rock (Subcategory),,included,,106,0,89,Ayumi Hamasaki,5250597
+40,Chica,J-Pop / J-Rock (Subcategory),,included,,8,0,8,Chica,63911
+41,coldrain,J-Pop / J-Rock (Subcategory),,included,,143,6,134,coldrain,4690857
+42,Do As Infinity,J-Pop / J-Rock (Subcategory),,included,,198,1,133,Do As Infinity,920
+43,EITO,J-Pop / J-Rock (Subcategory),,included,,75,1,66,Eito,1545629
+44,FLOW,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,FLOW,72645452
+45,Flower,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,Flower,88917852
+46,HIRAIDAI,J-Pop / J-Rock (Subcategory),,included,,200,0,163,HIRAIDAI,86242912
+47,Hitsujibungaku,J-Pop / J-Rock (Subcategory),,included,,157,27,112,Hitsujibungaku,13290779
+48,Hoshimachi Suisei,J-Pop / J-Rock (Subcategory),,included,,121,1,104,Hoshimachi Suisei,129926122
+49,HY,J-Pop / J-Rock (Subcategory),,included,,98,1,88,HY,8903
+50,JUJU,J-Pop / J-Rock (Subcategory),,included,,5,1,6,Juju,13961165
+51,Ken Hirai,J-Pop / J-Rock (Subcategory),,included,,200,2,138,Ken Hirai,517680
+52,krage,J-Pop / J-Rock (Subcategory),,included,,55,1,45,krage,163234327
+53,Mai Yamane,J-Pop / J-Rock (Subcategory),,included,,37,2,23,Mai Yamane,13626429
+54,Manato Funatsu,J-Pop / J-Rock (Subcategory),,included,,29,1,28,Manato Funatsu,53367072
+55,MAN WITH A MISSION,J-Pop / J-Rock (Subcategory),,included,,175,9,117,MAN WITH A MISSION,5797990
+56,Masashi Hamauzu,J-Pop / J-Rock (Subcategory),,included,,191,10,194,Masashi Hamauzu,4837025
+57,minami,J-Pop / J-Rock (Subcategory),,included,,112,0,103,Minami,1644217
+58,MIREI,J-Pop / J-Rock (Subcategory),,included,,57,2,45,Mirei,4844714
+59,Miyumin,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,27,0,27,,
+60,Mosawo,J-Pop / J-Rock (Subcategory),,included,,60,3,40,Mosawo,101634272
+61,MYTH & ROID,J-Pop / J-Rock (Subcategory),,included,,101,4,79,Myth & Roid,14434339
+62,MY FIRST STORY,J-Pop / J-Rock (Subcategory),,included,,178,37,144,MY FIRST STORY,14893207
+63,NANAOAKARI,J-Pop / J-Rock (Subcategory),,included,,198,1,146,NanaoAkari,128010782
+64,Ninomae Ina'nis,J-Pop / J-Rock (Subcategory),,included,,30,0,26,Ninomae Ina'nis,126320352
+65,Omoinotake,J-Pop / J-Rock (Subcategory),,included,,130,5,103,Omoinotake,11551093
+66,paris match,J-Pop / J-Rock (Subcategory),,included,,190,0,149,Paris Match,177448
+67,Riria.,J-Pop / J-Rock (Subcategory),,included,,79,3,60,riria.,94792702
+68,Sayaka Yamamoto,J-Pop / J-Rock (Subcategory),,included,,167,1,120,Sayaka Yamamoto,11089038
+69,SQUARE ENIX MUSIC,J-Pop / J-Rock (Subcategory),,included,,200,1,201,SQUARE ENIX MUSIC,15136625
+70,Taeko Onuki,J-Pop / J-Rock (Subcategory),,included,,185,8,159,Taeko Onuki,1507653
+71,The Babystars,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,THE BABYSTARS,93792012
+72,the peggies,J-Pop / J-Rock (Subcategory),,included,,101,2,87,the peggies,50260642
+73,Tiara,J-Pop / J-Rock (Subcategory),,included,,4,0,3,Tiara,86129
+74,Toaka,J-Pop / J-Rock (Subcategory),,included,,74,1,57,Toaka,137872082
+75,TRUE,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,True,474970
+76,VK Blanka,J-Pop / J-Rock (Subcategory),,included,,194,0,123,VK Blanka,262341151
+77,WANIMA,J-Pop / J-Rock (Subcategory),,included,,162,1,128,WANIMA,8554024
+78,Yasunori Mitsuda,J-Pop / J-Rock (Subcategory),,included,,178,2,174,Yasunori Mitsuda,1284809
+79,Yuika,J-Pop / J-Rock (Subcategory),,included,,154,1,125,yuika,1591235
+80,Yuuri,J-Pop / J-Rock (Subcategory),,included,,104,12,85,Yuuri,52253792
+81,ZONE,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,3,3,ZONE,2257
+82,ZUTOMAYO,J-Pop / J-Rock (Subcategory),,included,,200,10,117,ZUTOMAYO,52778562
+83,橋本仁,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,橋本 仁,239784421
+84,藤田麻衣子 (Maiko Fujita),J-Pop / J-Rock (Subcategory),,included,,198,1,163,Maiko Fujita,13290765
+85,*Luna,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,*Luna,58312482
+86,AirliS,J-Pop / J-Rock (Subcategory),,included,,8,0,8,AirliS,334993071
+87,Akai Haato,J-Pop / J-Rock (Subcategory),,included,,23,0,23,Akai Haato,173020297
+88,AKLO,J-Pop / J-Rock (Subcategory),,included,,53,0,48,AKLO,4871010
+89,ALI,J-Pop / J-Rock (Subcategory),,included,,10,8,13,ALI,91021012
+90,AliA,J-Pop / J-Rock (Subcategory),,included,,15,0,15,Ali-A,13796575
+91,ano,J-Pop / J-Rock (Subcategory),,included,,4,10,12,ano,166080187
+92,Anonymouz,J-Pop / J-Rock (Subcategory),,included,,168,1,155,Anonymouz,1429011
+93,Anri,J-Pop / J-Rock (Subcategory),,included,,178,22,144,Anri,4552301
+94,ARIANNE,J-Pop / J-Rock (Subcategory),,included,,75,0,68,Arianne,11170836
+95,Arika,J-Pop / J-Rock (Subcategory),,included,,79,0,65,Arika,514270
+96,asaco,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,106,0,92,,
+97,ASOBOiSM,J-Pop / J-Rock (Subcategory),,included,,57,0,42,ASOBOiSM,52004992
+98,Awesome City Club,J-Pop / J-Rock (Subcategory),,included,,152,0,106,Awesome City Club,120801512
+99,ayaka,J-Pop / J-Rock (Subcategory),,included,,154,0,133,ayaka.,85857632
+100,bearnito,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,1,0,1,,
+101,Belle,J-Pop / J-Rock (Subcategory),,included,,13,5,14,Belle,140483422
+102,BiSH,J-Pop / J-Rock (Subcategory),,included,,151,1,135,Bish,1227183
+103,BLUE ENCOUNT,J-Pop / J-Rock (Subcategory),,included,,200,2,136,Blue Encount,5482289
+104,BoA,J-Pop / J-Rock (Subcategory),,included,,20,0,19,Boa,74220722
+105,Buoy,J-Pop / J-Rock (Subcategory),,included,,39,0,36,buoy,1331563
+106,callin',J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,callin',4030803
+107,Cateen,J-Pop / J-Rock (Subcategory),,included,,17,0,17,Cateen,77050262
+108,CHANMINA,J-Pop / J-Rock (Subcategory),,included,,180,17,117,Chanmina,11507881
+109,CHEMISTRY,J-Pop / J-Rock (Subcategory),,included,,1,3,3,CHEMISTRY,6870
+110,CHiCO with HoneyWorks,J-Pop / J-Rock (Subcategory),,included,,200,3,132,CHiCO with HoneyWorks,9314268
+111,Chihiro Onitsuka,J-Pop / J-Rock (Subcategory),,included,,186,1,133,Chihiro Onitsuka,4898606
+112,Chiriko Tsurumi (CV:Saori Hayami),J-Pop / J-Rock (Subcategory),,included,,149,0,130,Chiriko Tsurumi (CV:Saori Hayami),107659392
+113,cinnamons,J-Pop / J-Rock (Subcategory),,included,,94,2,86,Cinnamons,405674
+114,ClariS,J-Pop / J-Rock (Subcategory),,included,,194,3,122,ClariS,4485144
+115,Coda,J-Pop / J-Rock (Subcategory),,included,,3,0,3,Coda,3213
+116,CodyLee,J-Pop / J-Rock (Subcategory),,included,,197,3,179,Cody・Lee(李),50865222
+117,Cpt,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,7,0,7,,
+118,Cyua,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,1,0,1,,
+119,Daichi Miura,J-Pop / J-Rock (Subcategory),,included,,148,0,112,Daichi Miura,13292081
+120,Daisuke Ishiwatari,J-Pop / J-Rock (Subcategory),,included,,100,1,96,Daisuke Ishiwatari,5876
+121,Dear,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,4,4,d.ear,7030345
+122,Def Tech,J-Pop / J-Rock (Subcategory),,included,,196,1,122,Def Tech,10435
+123,DISH//,J-Pop / J-Rock (Subcategory),,included,,78,2,60,DISH//,15136237
+124,Dohzi-T,J-Pop / J-Rock (Subcategory),,included,,172,0,129,Dohzi-T,4536715
+125,DOMOTO,J-Pop / J-Rock (Subcategory),,included,,182,0,149,Domoto,14282141
+126,Dustz,J-Pop / J-Rock (Subcategory),,included,,29,0,26,DUSTZ,51957112
+127,E-girls,J-Pop / J-Rock (Subcategory),,included,,169,0,108,E-girls,7265284
+128,EGOIST,J-Pop / J-Rock (Subcategory),,included,,43,3,36,EGOIST,325381
+129,Eir Aoi,J-Pop / J-Rock (Subcategory),,included,,198,4,127,Eir Aoi,8002046
+130,ELFENSJóN,J-Pop / J-Rock (Subcategory),,included,,76,0,66,ELFENSJóN,87300412
+131,ET-KING,J-Pop / J-Rock (Subcategory),,included,,150,0,105,Et-king,862238
+132,evening cinema,J-Pop / J-Rock (Subcategory),,included,,92,2,75,evening cinema,14200527
+133,Every Little Thing,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,4,4,Every Little Thing,2143
+134,EXILE,J-Pop / J-Rock (Subcategory),,included,,2,3,4,Exile,314843301
+135,F/ACE,J-Pop / J-Rock (Subcategory),,included,,7,5,7,F/ACE,280456541
+136,FictionJunction Official YouTube Channel,J-Pop / J-Rock (Subcategory),,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+137,Fonogenico,J-Pop / J-Rock (Subcategory),,included,,10,0,10,Fonogenico,1565509
+138,Frederic,J-Pop / J-Rock (Subcategory),,included,,10,0,9,Frederic.,146546182
+139,FYURA,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,14,0,10,,
+140,G11,J-Pop / J-Rock (Subcategory),,included,,18,0,18,G11,59627682
+141,Go Shiina,J-Pop / J-Rock (Subcategory),,included,,188,36,190,Go Shiina,9965214
+142,Goose house,J-Pop / J-Rock (Subcategory),,included,,119,4,98,Goose house,1413597
+143,GRe4N BOYZ,J-Pop / J-Rock (Subcategory),,included,,47,1,30,GRe4N BOYZ,264924342
+144,HACHI,J-Pop / J-Rock (Subcategory),,included,,29,0,29,Hachi,1337105
+145,haju:harmonics,J-Pop / J-Rock (Subcategory),,included,,6,0,6,haju:harmonics,208425947
+146,Hakdo,J-Pop / J-Rock (Subcategory),,included,,75,0,74,Hakdo,229703705
+147,Hana Hope,J-Pop / J-Rock (Subcategory),,included,,66,0,40,Hana Hope,159583642
+148,Harusaruhi,J-Pop / J-Rock (Subcategory),,included,,98,0,87,Harusaruhi,355606852
+149,HarutoKaede,J-Pop / J-Rock (Subcategory),,included,,68,0,62,HarutoKaede,163862387
+150,Hasetomo,J-Pop / J-Rock (Subcategory),,included,,12,0,12,Hasetomo,223855515
+151,hatoless,J-Pop / J-Rock (Subcategory),,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+152,Hazzie,J-Pop / J-Rock (Subcategory),,included,,115,1,100,Hazzie,7602940
+153,Hitomi Tohyama,J-Pop / J-Rock (Subcategory),,included,,185,1,156,Hitomi Tohyama,12744345
+154,Honey L Days,J-Pop / J-Rock (Subcategory),,included,,90,0,76,Honey L Days,15081437
+155,HYDE,J-Pop / J-Rock (Subcategory),,included,,83,7,64,HYDE,915
+156,I WiSH,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,I Wish,347123
+157,imase,J-Pop / J-Rock (Subcategory),,included,,168,12,50,imase,154196932
+158,ivri,J-Pop / J-Rock (Subcategory),,included,,41,4,33,ivri,14140777
+159,J SOUL BROTHERS III from EXILE TRIBE,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,190,0,120,,
+160,Joe Inoue,J-Pop / J-Rock (Subcategory),,included,,83,1,68,Joe Inoue,4907477
+161,JUNNA,J-Pop / J-Rock (Subcategory),,included,,168,1,149,Junna,13626381
+162,Kana Adachi,J-Pop / J-Rock (Subcategory),,included,,116,1,85,Kana Adachi,51293282
+163,Kawasaki.Rio,J-Pop / J-Rock (Subcategory),,included,,18,0,18,Kawasaki.Rio,323262341
+164,Kaya,J-Pop / J-Rock (Subcategory),,included,,4,1,5,Kaya,61865
+165,Kazunari Ninomiya,J-Pop / J-Rock (Subcategory),,included,,29,0,29,Kazunari Ninomiya,84643752
+166,Keina Suda,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,Keina Suda,63259472
+167,Keisuke Kuwata,J-Pop / J-Rock (Subcategory),,included,,195,0,144,Keisuke Kuwata,4430341
+168,kensuke ushio,J-Pop / J-Rock (Subcategory),,included,,200,13,186,kensuke ushio,10275016
+169,Kenta Kiritani,J-Pop / J-Rock (Subcategory),,included,,7,0,5,Kenta Kiritani,10271834
+170,kessoku band,J-Pop / J-Rock (Subcategory),,included,,84,14,70,kessoku band,183953437
+171,Ketsumeishi,J-Pop / J-Rock (Subcategory),,included,,182,1,143,Ketsumeishi,4867042
+172,Keyakizaka46,J-Pop / J-Rock (Subcategory),,included,,200,0,81,Keyakizaka46,10235566
+173,Kimbara Chieko,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Kimbara Chieko,4897468
+174,KinKi Kids,J-Pop / J-Rock (Subcategory),,included,,200,11,122,Kinki Kids,11018584
+175,Kiro Akiyama,J-Pop / J-Rock (Subcategory),,included,,87,1,64,Kiro Akiyama,64392362
+176,Ko Shibasaki,J-Pop / J-Rock (Subcategory),,included,,178,1,134,Ko Shibasaki,2812551
+177,Kocchi no Kento,J-Pop / J-Rock (Subcategory),,included,,30,3,25,Kocchi no Kento,180062467
+178,KOHAKU,J-Pop / J-Rock (Subcategory),,included,,33,0,29,KOHAKU,8397844
+179,KOKO,J-Pop / J-Rock (Subcategory),,included,,4,0,4,Koko,84318292
+180,Konomi Suzuki,J-Pop / J-Rock (Subcategory),,included,,179,1,153,Konomi Suzuki,7501576
+181,Kumi Koda,J-Pop / J-Rock (Subcategory),,included,,164,0,141,Kumiko,318562581
+182,Kyo Hanabasami,J-Pop / J-Rock (Subcategory),,included,,51,0,43,Kyo Hanabasami,93174462
+183,Leo Ieiri,J-Pop / J-Rock (Subcategory),,included,,198,3,139,Leo Ieiri,5743033
+184,Ling Tosite Sigure,J-Pop / J-Rock (Subcategory),,included,,199,1,159,Ling tosite sigure,8002136
+185,Liquid Stella,J-Pop / J-Rock (Subcategory),,included,,50,1,32,Liquid Stella,107406592
+186,LONGMAN,J-Pop / J-Rock (Subcategory),,included,,165,1,137,LONGMAN,470935
+187,Lotus Juice,J-Pop / J-Rock (Subcategory),,included,,160,2,152,Lotus Juice,1686455
+188,Lovely Summer Chan,J-Pop / J-Rock (Subcategory),,included,,62,0,56,Lovely Summer chan,53264712
+189,Lozareena,J-Pop / J-Rock (Subcategory),,included,,88,1,62,lozareena,13115813
+190,LUCKY TAPES,J-Pop / J-Rock (Subcategory),,included,,103,0,84,LUCKY TAPES,198377007
+191,Luna Haruna,J-Pop / J-Rock (Subcategory),,included,,199,3,108,Luna Haruna,8002084
+192,MACO,J-Pop / J-Rock (Subcategory),,included,,107,0,92,Maco,1706845
+193,Mafumafu,J-Pop / J-Rock (Subcategory),,included,,167,1,154,Mafumafu,10860178
+194,Mai Kuraki,J-Pop / J-Rock (Subcategory),,included,,9,0,9,Mai Kuraki and Michael Africk,1207863
+195,Mai Shiraishi,J-Pop / J-Rock (Subcategory),,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+196,Maki Otsuki,J-Pop / J-Rock (Subcategory),,included,,36,1,34,Maki Otsuki,8228026
+197,Marcy,J-Pop / J-Rock (Subcategory),,included,,139,3,127,Marcy,504724
+198,Mariya Takeuchi,J-Pop / J-Rock (Subcategory),,included,,138,16,133,Mariya Takeuchi,266352
+199,MARIYA NISIUCHI,J-Pop / J-Rock (Subcategory),,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+200,Masahiro Tokuda,J-Pop / J-Rock (Subcategory),,included,,199,0,199,Masahiro Tokuda,14310489
+201,Mashiro Uchida,J-Pop / J-Rock (Subcategory),,included,,10,0,7,Mashiro Uchida,170887657
+202,Mayu Maeshima,J-Pop / J-Rock (Subcategory),,included,,40,2,37,Mayu Maeshima,64051152
+203,Meiko Honma (CV:Ai Kayano),J-Pop / J-Rock (Subcategory),,included,,51,0,46,Meiko Honma (CV:Ai Kayano),107659372
+204,mihimaru GT,J-Pop / J-Rock (Subcategory),,included,,200,1,128,Mihimaru Gt,884815
+205,miida,J-Pop / J-Rock (Subcategory),,included,,82,0,70,miida,77970822
+206,Mirai Kodai Orchestra,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Mirai Kodai Orchestra,180069187
+207,Misako Uno (AAA),J-Pop / J-Rock (Subcategory),,included,,31,0,25,AAA,14918
+208,MISIA,J-Pop / J-Rock (Subcategory),,included,,193,4,159,MISIA,86725262
+209,Mitchie M,J-Pop / J-Rock (Subcategory),,included,,59,0,57,Mitchie M,10629473
+210,Mitsuki Nakae,J-Pop / J-Rock (Subcategory),,included,,22,0,20,Mitsuki Nakae,55188002
+211,miu-clips,J-Pop / J-Rock (Subcategory),,included,,17,0,17,MIU CLIPS,225784365
+212,Miyuki Nakajima,J-Pop / J-Rock (Subcategory),,included,,170,0,164,Miyuki Nakajima,4432629
+213,Miyuna,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,91,0,78,,
+214,Momoiro Clover Z,J-Pop / J-Rock (Subcategory),,included,,188,1,162,Momoiro Clover Z,2930591
+215,Motohiro Hata,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,4,4,Motohiro Hata,4929505
+216,muque,J-Pop / J-Rock (Subcategory),,included,,56,2,41,muque,171813637
+217,My Little Lover,J-Pop / J-Rock (Subcategory),,included,,176,3,106,My Little Lover,8906
+218,Nagi Yanagi,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Nagi Yanagi,13589695
+219,Nami Nakagawa,J-Pop / J-Rock (Subcategory),,included,,97,0,94,Nami Nakagawa,114361312
+220,Nana Mizuki,J-Pop / J-Rock (Subcategory),,included,,193,16,138,Nana Mizuki,4897191
+221,Nana Mori,J-Pop / J-Rock (Subcategory),,included,,117,0,104,Nana Mori,82181112
+222,nanaironijico,J-Pop / J-Rock (Subcategory),,included,,99,0,82,nanaironijico,51388842
+223,NANO,J-Pop / J-Rock (Subcategory),,included,,30,1,25,NANO,161286
+224,Naoki Hashimoto,J-Pop / J-Rock (Subcategory),,included,,1,0,1,Naoki Hashimoto,8866816
+225,Naoko Gushima,J-Pop / J-Rock (Subcategory),,included,,83,1,50,Naoko Gushima,1315583
+226,Necry Talkie,J-Pop / J-Rock (Subcategory),,included,,86,1,81,NECRY TALKIE,55036802
+227,Neko The Sappiness,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Neko The Sappiness,259506332
+228,Nemo_Suzumi,J-Pop / J-Rock (Subcategory),,included,,12,0,12,Nemo_Suzumi,198290477
+229,NOT EQUAL ME,J-Pop / J-Rock (Subcategory),,included,,150,0,134,Not Equal Me,72153832
+230,Number_i,J-Pop / J-Rock (Subcategory),,included,,121,1,67,Number_i,246919232
+231,PhilHarmoUniQue,J-Pop / J-Rock (Subcategory),,included,,25,0,23,PhilHarmoUniQue,14214771
+232,Qaijff,J-Pop / J-Rock (Subcategory),,included,,78,0,64,Qaijff,15342675
+233,Ran,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,2,2,Ran,469123
+234,reche,J-Pop / J-Rock (Subcategory),,included,,176,0,136,Reche,154583271
+235,Regal Lily,J-Pop / J-Rock (Subcategory),,included,,130,1,106,Regal Lily,73499862
+236,Rei Yasuda,J-Pop / J-Rock (Subcategory),,included,,194,3,147,Rei Yasuda,8002378
+237,Reina Washio,J-Pop / J-Rock (Subcategory),,included,,43,1,31,Reina Washio,15001347
+238,Reini,J-Pop / J-Rock (Subcategory),,included,,53,0,45,Reini & Luky,12110076
+239,relier,J-Pop / J-Rock (Subcategory),,included,,53,0,45,relier,201547407
+240,Remioromen,J-Pop / J-Rock (Subcategory),,included,,175,1,131,Remioromen,5960752
+241,Rica Matsumoto,J-Pop / J-Rock (Subcategory),,included,,85,0,64,Rica Matsumoto,1337237
+242,sakanaction,J-Pop / J-Rock (Subcategory),,included,,196,12,141,Sakanaction,109785742
+243,Sakurako Ohara,J-Pop / J-Rock (Subcategory),,included,,186,1,141,Sakurako Ohara,50802682
+244,Satoru Kosaki,J-Pop / J-Rock (Subcategory),,included,,184,0,172,Satoru Kosaki,4663546
+245,Saucy Dog,J-Pop / J-Rock (Subcategory),,included,,96,3,71,Saucy Dog,77044772
+246,Sayuri,J-Pop / J-Rock (Subcategory),,included,,108,5,74,Sayuri,4496484
+247,SennaRin,J-Pop / J-Rock (Subcategory),,included,,72,2,61,SennaRin,160689122
+248,seven oops,J-Pop / J-Rock (Subcategory),,included,,200,3,92,seven oops,77871752
+249,SG,J-Pop / J-Rock (Subcategory),,included,,2,0,2,SG!,364421922
+250,SHISHAMO,J-Pop / J-Rock (Subcategory),,included,,196,3,128,SHISHAMO,4918186
+251,shytaupe,J-Pop / J-Rock (Subcategory),,included,,56,1,43,shytaupe,217835405
+252,Snow Man,J-Pop / J-Rock (Subcategory),,included,,65,0,64,Snowman,398203
+253,Soala,J-Pop / J-Rock (Subcategory),,included,,84,5,62,Soala,139541192
+254,Sonar Pocket,J-Pop / J-Rock (Subcategory),,included,,66,1,58,Sonar Pocket,4898680
+255,Sonoko Inoue,J-Pop / J-Rock (Subcategory),,included,,141,0,110,Sonoko Inoue,7987050
+256,SORASHIRA,J-Pop / J-Rock (Subcategory),,included,,3,0,3,SORASHIRANUAME - SORASHIRA -,284434691
+257,SOS Brigade,J-Pop / J-Rock (Subcategory),,included,,48,0,48,S.O.S. Brigade Quartet,153581612
+258,SOUTHERN ALL STARS,J-Pop / J-Rock (Subcategory),,included,,199,0,140,Southern All Stars,147354
+259,SPYAIR,J-Pop / J-Rock (Subcategory),,included,,200,3,132,Spyair,5794305
+260,Sukima Switch,J-Pop / J-Rock (Subcategory),,included,,198,1,140,Sukimaswitch,13259173
+261,supercell,J-Pop / J-Rock (Subcategory),,included,,93,4,64,Supercell,184460
+262,Takashi Ohmama,J-Pop / J-Rock (Subcategory),,included,,200,0,198,Takashi Ohmama,79516522
+263,TakaseToya,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,4,4,Takasetoya,104331082
+264,Tatsuya Kitani,J-Pop / J-Rock (Subcategory),,included,,120,9,98,Tatsuya Kitani,14476055
+265,THE ORAL CIGARETTES,J-Pop / J-Rock (Subcategory),,included,,196,46,142,THE ORAL CIGARETTES,12556256
+266,the brilliant green,J-Pop / J-Rock (Subcategory),,included,,139,3,106,the brilliant green,1490
+267,Tokimeki Records,J-Pop / J-Rock (Subcategory),,included,,135,3,106,Tokimeki Records,71853532
+268,Toko Miura,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,Toko Miura,13624399
+269,Tokoyami Towa,J-Pop / J-Rock (Subcategory),,included,,55,0,48,Tokoyami Towa,124533392
+270,[Alexandros],J-Pop / J-Rock (Subcategory),,included,,170,6,130,[Alexandros],7602946
+271,wacci,J-Pop / J-Rock (Subcategory),,included,,193,1,143,wacci,1488555
+272,YAIBA,J-Pop / J-Rock (Subcategory),,included,,144,3,142,Yaiba,9175302
+273,Yasuharu Takanashi,J-Pop / J-Rock (Subcategory),,included,,168,7,168,Yasuharu Takanashi,1648806
+274,Yourness,J-Pop / J-Rock (Subcategory),,included,,54,0,51,YOURNESS,14306921
+275,Yuka,J-Pop / J-Rock (Subcategory),,included,,74,2,61,YUKA,9020
+276,Yuly,J-Pop / J-Rock (Subcategory),,included,,34,0,34,Yuly,3961981
+277,Yuna (CV:Sayaka Kanda),J-Pop / J-Rock (Subcategory),,included,,140,1,118,Yuna,148360332
+278,yureruwayurei,J-Pop / J-Rock (Subcategory),,included,,8,1,7,yureruwayurei,276757971
+279,Zard,J-Pop / J-Rock (Subcategory),,included,,187,0,110,ZARD,11339
+280,アオイエマ。,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,アオイエマ。,257085862
+281,ウルトラタワー,J-Pop / J-Rock (Subcategory),,included,,15,0,13,ｳﾙﾄﾗﾀﾜｰ,221529565
+282,久保あおい,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,久保あおい,230537675
+283,寿司娘,J-Pop / J-Rock (Subcategory),,included,,199,0,149,寿司娘,282516851
+284,富永TOMMY弘明,J-Pop / J-Rock (Subcategory),,included,deezer_artist_not_found,3,0,3,,
+285,樊宇镈（Coulson Fan）,J-Pop / J-Rock (Subcategory),,included,,90,0,85,樊宇镈（Coulson Fan）,162032102
+286,7!! (Seven Oops),J-Pop / J-Rock (Subcategory),,included,,200,3,92,seven oops,77871752
+287,The Red Jumpsuit Apparatus,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,152,15,113,The Red Jumpsuit Apparatus,8621
+288,BANNERS,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,160,25,77,Banners,8853864
+289,Halsey,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,180,76,128,Halsey,5292512
+290,Yellowcard,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,200,31,172,Yellowcard,1184
+291,Arrows to Athens,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,18,1,18,Arrows to Athens,10158594
+292,Citizen Soldier,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,191,12,125,Citizen Soldier,12596061
+293,Downplay,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,72,0,58,Downplay,517638
+294,Jimmy Eat World,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,200,20,154,Jimmy Eat World,346
+295,Keane,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,170,39,125,Keane,106
+296,Magnolia Park,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,98,11,69,Magnolia Park,48876371
+297,NateWantsToBattle,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,187,2,168,NateWantsToBattle,6861841
+298,Neck Deep,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,108,20,88,Neck Deep,3837171
+299,Of Monsters and Men,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,189,46,95,Of Monsters And Men,1581786
+300,Outrun the Fall,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,7,1,8,Outrun the Fall,14729375
+301,Rachel Platten,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,77,12,66,Rachel Platten,427604
+302,Radiohead,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,184,96,167,Radiohead,399
+303,Secondhand Serenade,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,102,10,75,Secondhand Serenade,12247
+304,Self Deception,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,103,5,69,Self Deception,313376
+305,We Are the Empty,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,86,0,55,We Are the Empty,7255680
+306,afterlives,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,115,1,112,Afterlives,77107512
+307,Alien Ant Farm,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,154,6,77,Alien Ant Farm,420
+308,Ally Nicholas,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,15,2,13,Ally Nicholas,12753801
+309,Amira Elfeky,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,174,9,17,Amira Elfeky,108892432
+310,Audioslave,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,87,19,66,Audioslave,843
+311,Awake At Last,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,77,1,61,Awake At Last,4333961
+312,Before You Exit,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,45,1,35,Before You Exit,507934
+313,Ben Folds,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,197,1,170,Ben Folds,3338
+314,Ben Howard,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,123,27,90,Ben Howard,401577
+315,Ben Moody,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,26,0,25,Ben Moody,3633
+316,Beyond Disdain,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,27,0,17,Beyond Disdain,337179181
+317,Black Match,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,30,1,25,Black Match,48237382
+318,Bowling For Soup,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,197,14,156,Bowling for Soup,8693
+319,Box Car Racer,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,23,11,13,Box Car Racer,2113
+320,Busty and the Bass,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,135,1,101,Busty and the Bass,7961044
+321,Caleb Shomo,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,1,0,1,Caleb Shomo,5490583
+322,Catch Your Breath,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,31,1,21,Catch Your Breath,12893803
+323,Chaos Chaos,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,62,2,48,Chaos Chaos,4020176
+324,CHVRCHES,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,198,47,124,CHVRCHES,4052518
+325,Cinema Sleep,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,15,0,15,Cinema Sleep,4469437
+326,Codeine Velvet Club,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Codeine Velvet Club,310636
+327,COTERIE,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,172,0,159,Coterie,4736056
+328,Counting Crows,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,199,21,144,Counting Crows,321
+329,Crashing Atlas,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,32,0,27,Crashing Atlas,11609157
+330,Cult to Follow,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,23,1,23,Cult To Follow,417515
+331,Daedric,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,171,3,136,Daedric,135094972
+332,Defences,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,66,1,57,Defences,7854014
+333,Delorians,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,78,1,63,Delorians,82605812
+334,Disciple,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,106,1,94,Disciple,70384
+335,Elvis Costello,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,191,0,160,Elvis Costello,248496112
+336,Ethan Ross,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,27,2,29,Ethan Ross,10429054
+337,Eventstellar,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,110,0,104,Eventstellar,13310475
+338,Faith Marie,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,21,2,21,Faith Marie,3892631
+339,First to Eleven,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,195,6,182,First to Eleven,10236666
+340,flipturn,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,142,3,99,flipturn,12209150
+341,flora cash,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,198,8,114,flora cash,4845966
+342,Forgive Durden,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,53,0,26,Forgive Durden,150376
+343,4 Non Blondes,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,115,7,21,4 Non Blondes,1187
+344,From Ashes To New,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,73,30,82,From Ashes To New,5424025
+345,Gabe Castro,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,89,0,89,GabeCastro,13598511
+346,Hazel Cole,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,3,0,3,Hazel Cole,4416085
+347,HEARTVOID,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,22,0,14,HEARTVOID,354129092
+348,Hei'An,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,34,0,33,Hei'An,174009577
+349,Hozier,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,191,55,90,Hozier,5062414
+350,Incubus,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,136,37,108,Incubus,693
+351,Isaak Wolf,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,195,0,192,Isaak Wolf,105807892
+352,is it sunday?,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,194,1,193,IS IT SUNDAY?,122604662
+353,J.T. Machinima,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,16,0,16,J.T. Machinima,9987626
+354,Johnnie Mikel,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,33,0,28,Johnnie Mikel,9358110
+355,KALEO,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,167,23,75,KALEO,1138351
+356,Kami Kehoe,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,31,2,20,Kami Kehoe,56587412
+357,Kings Of Leon,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,186,76,154,Kings of Leon,385
+358,Liam Gallagher,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,121,17,104,Liam Gallagher,1127992
+359,Lord Huron,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,181,13,93,Lord Huron,887565
+360,Loveless,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,31,2,23,Loveless,99678832
+361,Low Roar,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,115,10,84,Low Roar,1458571
+362,Major Moment,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,77,1,71,Major Moment,15279757
+363,Nerv,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,63,1,31,Nerv,89430
+364,Obsidian Swing,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,197,0,193,Obsidian Swing,348730001
+365,Otis Stacks,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,13,3,10,Otis Stacks,10953876
+366,pami,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,22,2,17,Pami,342203711
+367,Parris Bridge,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,33,0,21,Parris Bridge,14941927
+368,Patrick Watson,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,139,22,119,Patrick Watson,13887
+369,Pine Creek Academy,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,30,0,16,Pine Creek Academy,192459487
+370,Plvtinum,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,24,6,27,PLVTINUM,10430910
+371,Pretty Patterns,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,71,0,71,Pretty Patterns,77236572
+372,REJAY,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,51,0,43,Rejay,186112987
+373,remhq,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+374,Set It Off,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,15,0,14,Set It Off,88213212
+375,Smile Empty Soul,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,149,3,142,Smile Empty Soul,3051
+376,Snow Patrol,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,198,29,130,Snow Patrol,1642
+377,SquigglyDigg,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,21,0,21,SquigglyDigg,13359489
+378,Stairway To Violet,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,64,0,63,Stairway To Violet,161234592
+379,State of Mine,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,35,3,34,State of Mine,10824308
+380,Story Of The Year,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,177,15,93,Story of the Year,1288
+381,Taking Back Sunday,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,198,24,139,Taking Back Sunday,1290
+382,Talos,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,125,5,92,Talos,4858365
+383,Taylor Acorn,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,79,6,62,Taylor Acorn,11149800
+384,The All-American Rejects,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,191,25,102,The All-American Rejects,1278
+385,The Killers,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,186,61,137,The Killers,897
+386,The Plague,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,2,0,2,The Plague,187686
+387,The Rapture,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,32,11,32,The Rapture,1363
+388,The Rasmus,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,193,29,152,The Rasmus,84
+389,The Temper Trap,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,198,13,122,The Temper Trap,261565
+390,The Veer Union,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,196,4,137,The Veer Union,187103
+391,The Weight of Atlas,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,39,0,28,The Weight of Atlas,5433606
+392,There For Tomorrow,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,99,2,62,There For Tomorrow,75307
+393,Third Eye Blind,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,191,17,133,Third Eye Blind,2473
+394,Throw The Fight,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,92,1,73,Throw The Fight,68226
+395,Tielle,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,42,0,34,Tielle,10629463
+396,Trapt,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,185,2,128,Trapt,2137
+397,Tryhardninja,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,186,2,131,TryHardNinja,4935539
+398,Turnstile,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,95,56,76,Turnstile,1072674
+399,Twenty One Two,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,114,2,94,Twenty One Two,7894034
+400,Vancouver Sleep Clinic,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,93,9,78,Vancouver Sleep Clinic,5057355
+401,We Came As Romans,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,126,11,88,We Came As Romans,356815
+402,Wheatus,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,135,7,83,Wheatus,3210
+403,WILLIS,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,124,2,111,Willis,67150
+404,Yvette Young,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,52,1,34,Yvette Young,10174352
+405,Bear McCreary,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,200,10,203,Bear McCreary,5863
+406,Firehouse,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,112,12,102,Firehouse,8384
+407,Scorpions,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,175,50,167,Scorpions,863
+408,12 Stones,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,94,7,81,12 Stones,5269
+409,Adelitas Way,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,185,3,109,Adelitas Way,214919
+410,Bad Omens,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,82,28,75,Bad Omens,9700940
+411,Bad Wolves,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,123,11,90,Bad Wolves,8156852
+412,Crush 40,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,132,1,85,Crush 40,15871
+413,Daughtry,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,177,28,118,Daughtry,6120
+414,Eagles,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,153,48,119,Eagles,210
+415,Metallica,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,188,86,188,Metallica,119
+416,Mr. Big,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,114,14,91,Mr. Big,2667
+417,ONLAP,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,102,1,67,Onlap,342039
+418,Richie Sambora,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,73,2,51,Richie Sambora,5292
+419,STRIA,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,16,0,16,Stria,1308465
+420,Black Sabbath,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,174,27,123,Black Sabbath,647
+421,Creedence Clearwater Revival,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,200,32,137,Creedence Clearwater Revival,2468
+422,Cutting Crew,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,196,4,107,Cutting Crew,3341
+423,Egypt Central,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,85,1,42,Egypt Central,414800
+424,Fleetwood Mac,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,200,60,166,Fleetwood Mac,169
+425,Freddie Mercury,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,59,14,50,Freddie Mercury,7870
+426,Heart,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,20,34,40,Heart,7359
+427,I Prevail,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,126,26,64,I Prevail,7185748
+428,Joan Jett & the Blackhearts,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,196,0,161,Karaoke - Joan Jett & The Blackhearts,462513
+429,Journey,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,25,35,50,Journey,3381
+430,Kiss,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,15,26,31,KISS,67
+431,Live My Last,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,13,0,13,Live My Last,4314610
+432,Lynyrd Skynyrd,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,197,13,96,Lynyrd Skynyrd,816
+433,Nazareth,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,78,2,52,Nazareth,4742
+434,Nine Lashes,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,61,2,53,Nine Lashes,470461
+435,No Resolve,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,68,4,57,No Resolve,1407351
+436,Otherwise,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,71,2,68,OTHERWISE,391270
+437,Poison,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,7,15,18,Poison,5733
+438,Red,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,2,3,5,R.E.D,384793
+439,Seether,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,196,36,128,Seether,1189
+440,Skid Row,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,120,2,82,Skid Row,3019
+441,Survivor,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,11,13,14,Survivor,39
+442,The Rolling Stones,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,195,84,192,The Rolling Stones,11
+443,Toto,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,111,37,75,Toto,215
+444,Van Halen,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,196,22,133,Van Halen,1168
+445,White Lion,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,172,9,82,White Lion,5290
+446,38 Special,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,163,6,112,38 Special,110724
+447,Against The Current,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,114,16,92,Against The Current,5506820
+448,Alter Bridge,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,198,23,147,Alter Bridge,2092
+449,Amy Lee,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,39,7,40,Amy Lee,15741
+450,Andy Timmons,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,161,0,153,Andy Timmons,13551
+451,Asmodai,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,130,0,111,Asmodai,7708266
+452,Back in Black,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,5,1,6,Back In Black,307211
+453,Bleed,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Bleed,299419931
+454,Blockheads,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,155,0,139,Blockheads,400038
+455,Bob Seger & The Silver Bullet Band,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,199,3,130,Bob Seger & The Silver Bullet Band,2281
+456,Boston,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,49,8,38,Boston,3339
+457,Bridge To Grace,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,30,1,29,Bridge to Grace,1368444
+458,Champs United,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,10,1,9,Champs United,1653462
+459,Cheap Trick,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,188,15,142,Cheap Trick,3158
+460,Chrissy Costanza,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,33,10,21,Chrissy Costanza,5506823
+461,Closure,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,closure.,14469663
+462,Coheed and Cambria,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,198,18,147,Coheed and Cambria,3380
+463,Cold Driven,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,29,0,28,Cold Driven,4616447
+464,Cole Rolland,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,145,3,109,Cole Rolland,1622200
+465,Cream,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,28,7,19,Cream,1796
+466,Dan Murphy,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,80,0,79,Dan Murphy,3859551
+467,Dark Signal,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,30,1,24,Dark Signal,13098829
+468,Daron Malakian And Scars On Broadway,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,44,7,30,Daron Malakian and Scars On Broadway,14449347
+469,DEADLUVE,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,deezer_artist_not_found,22,0,16,,
+470,Def Leppard,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,199,45,130,Def Leppard,2557
+471,Deftones,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,194,85,138,Deftones,535
+472,Dennis DeYoung,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,111,1,98,Dennis DeYoung,64313
+473,Dire Straits,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,179,70,160,Dire Straits,176
+474,Downstait,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,42,2,39,Downstait,470043
+475,Dream Theater,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,194,39,191,Dream Theater,828
+476,Europe,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,102,12,80,Europe,1903
+477,Extreme,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,20,6,17,Extreme,527
+478,Fable,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,1,1,2,Fable,109713032
+479,Fame on Fire,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,114,1,98,Fame on Fire,7046191
+480,Fivefold,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,96,1,66,Fivefold,5613184
+481,Foreigner,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,128,23,85,Foreigner,2310
+482,Free,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,itunes_no_tracks,0,4,4,Free,7525
+483,Haken,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,187,2,144,Haken,427183
+484,Halestorm,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,195,23,109,Halestorm,108493
+485,Hands Like Houses,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,119,1,82,Hands Like Houses,1688542
+486,Hollywood Undead,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,186,21,104,Hollywood Undead,17000
+487,Ice Nine Kills,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,181,27,142,Ice Nine Kills,390124
+488,Jeris Johnson,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,54,8,38,Jeris Johnson,13998193
+489,Joe LaMont,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,9,0,9,Joe Lamont,4877831
+490,Leader,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,3,1,3,Leader,1414995
+491,Limp Bizkit,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,192,54,133,Limp Bizkit,93
+492,Line So Thin,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,6,1,6,Line So Thin,196476237
+493,Lzzy Hale,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,9,1,8,Lzzy Hale,5796373
+494,My Darkest Days,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,40,3,27,My Darkest Days,393464
+495,Norman Greenbaum,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,96,1,54,Norman Greenbaum,6478
+496,Oceans Divide,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,23,1,21,Oceans Divide,990176
+497,Ozzy Osbourne,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,132,34,102,Ozzy Osbourne,823
+498,P.O.D.,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,184,20,155,P.O.D,1443214
+499,Papercut Massacre,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,13,0,13,Papercut Massacre,5942642
+500,Phedora,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,42,0,40,Phedora,9015274
+501,Project Vela,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,80,2,58,Project Vela,12671089
+502,Puddle Of Mudd,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,180,10,101,Puddle of Mudd,1070
+503,Richard Cheese,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,197,1,172,Richard Cheese,6241
+504,Rise Against,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,194,45,162,Rise Against,3566
+505,Roxette,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,161,30,98,Roxette,1755
+506,SAMURAI,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,4,4,5,SAMURAI,69276842
+507,Saving Abel,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,97,2,79,Saving Abel,215721
+508,Shaman's Harvest,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,70,2,68,Shaman's Harvest,394369
+509,Smash Into Pieces,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,196,6,145,Smash Into Pieces,288319
+510,Solence,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,170,4,157,Solence,4022422
+511,Spoken,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Spoken,5726
+512,Staind,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,197,28,110,Staind,373
+513,Steelheart,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,117,4,94,Steelheart,8398
+514,Stevie Nicks,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,168,18,142,Stevie Nicks,209
+515,TesseracT,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,81,0,60,Tesseract,12195988
+516,The Alan Parsons Project,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,200,46,141,The Alan Parsons Project,3702
+517,The Back In Black DCAC Band,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,The Back In Black DCAC Band,4209804
+518,The Band,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,167,40,151,The Band,3509
+519,The Butterfly Effect,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,59,2,47,The Butterfly Effect,3434
+520,The Doobie Brothers,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,195,19,149,The Doobie Brothers,1144
+521,The Outfield,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,188,7,130,The Outfield,7743
+522,The Plot In You,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,62,8,57,The Plot In You,981734
+523,The Wreckage,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,30,1,30,The Wreckage,1017784
+524,Tom Petty And The Heartbreakers,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,itunes_no_tracks,0,18,18,Tom Petty and the Heartbreakers,2110
+525,Zahna,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",,included,,179,0,128,Zahna,12232362
+526,Adam Levine,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,46,0,34,Adam Levine,361899112
+527,Anne-Marie,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,104,62,99,Anne-Marie,6396188
+528,James Arthur,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,88,147,James Arthur,873890
+529,Jason Mraz,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,192,44,148,Jason Mraz,4011
+530,Jessie J,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,194,43,138,Jessie J,985109
+531,Kodaline,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,197,47,125,Kodaline,3803881
+532,Miley Cyrus,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,178,72,148,Miley Cyrus,12436
+533,A Great Big World,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,85,10,69,A Great Big World,4043368
+534,Ariana Grande,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,182,99,155,Ariana Grande,1562681
+535,Calum Scott,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,181,60,112,Calum Scott,9811408
+536,Daniel Powter,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,184,7,47,Daniel Powter,312
+537,Demi Lovato,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,164,60,156,Demi Lovato,193875
+538,EJAE,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,58,20,73,EJAE,332797341
+539,Eric Clapton,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,179,52,143,Eric Clapton,192
+540,Michael Jackson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,185,85,135,Michael Jackson,259
+541,Richard Marx,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,12,154,Richard Marx,495
+542,Ronan Keating,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,192,23,163,Ronan Keating,2226
+543,Adele,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,68,56,72,Adele,75798
+544,Air Supply,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,184,23,108,Air Supply,3876
+545,Alessia Cara,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,171,34,132,Alessia Cara,7890062
+546,Céline Dion,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,191,83,192,Céline Dion,198
+547,George Benson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,180,52,153,George Benson,4029
+548,HUNTR/X,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,105,22,45,HUNTR/X,330311461
+549,John Denver,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,195,18,133,John Denver,6464
+550,Kara's Flowers,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,13,0,11,Kara's Flowers,1490465
+551,Kelly Clarkson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,52,138,Kelly Clarkson,68
+552,Lewis Capaldi,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,184,56,92,Lewis Capaldi,12088868
+553,Little Mix,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,195,66,131,Little Mix,1538640
+554,REI AMI,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,89,19,40,REI AMI,67515242
+555,Sam Smith,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,70,120,Sam Smith,1097709
+556,Selena Gomez,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,72,132,Selena Gomez,292185
+557,Sixpence None the Richer,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,200,11,102,Sixpence None the Richer,3240
+558,Troye Sivan,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,56,123,Troye Sivan,4746199
+559,Whitney Houston,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,45,146,Whitney Houston,174
+560,a-ha,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,168,51,145,a-ha,3106
+561,Alex Warren,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,183,36,47,Alex Warren,541784
+562,AUDREY NUNA,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,113,27,60,Audrey Nuna,86739352
+563,Ava Max,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,157,77,118,Ava Max,12948083
+564,Bastille,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,174,61,133,Bastille,1352097
+565,Beyoncé,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,174,83,171,Beyoncé,145
+566,Billie Eilish,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,161,66,105,Billie Eilish,9635624
+567,Blue,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Blue,66373202
+568,boylife,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,54,2,46,Boylife,55875922
+569,Camila Cabello,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,164,55,106,Camila Cabello,9236850
+570,Carpenters,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,200,51,121,Carpenters,3102
+571,Chicago,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,29,27,46,Chicago,2592
+572,Christian Bautista,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,192,3,150,Christian Bautista,15353
+573,Christina Perri,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,168,34,126,Christina Perri,996589
+574,Colbie Caillat,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,183,23,130,Colbie Caillat,14894
+575,Dean Lewis,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,195,64,113,Dean Lewis,6401240
+576,DJ Snake,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,174,57,154,DJ Snake,482758
+577,Fountains Of Wayne,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,191,4,109,Fountains of Wayne,1750
+578,Gilbert O'Sullivan,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,199,3,123,Gilbert O'Sullivan,2040
+579,Jeremy Zucker,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,189,70,125,Jeremy Zucker,9328498
+580,John Lennon,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,157,49,173,John Lennon,226
+581,John Mayer,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,178,74,156,John Mayer,598
+582,Jonas Blue,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,189,49,146,Jonas Blue,5306539
+583,KPop Demon Hunters Cast,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,142,37,57,KPop Demon Hunters Cast,330311451
+584,Lauv,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,129,58,105,Lauv,4677655
+585,Lifehouse,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,193,19,118,Lifehouse,726
+586,Major Lazer,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,174,52,170,Major Lazer,282118
+587,Maren Morris,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,165,13,102,Maren Morris,393541
+588,Mark Ronson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,177,27,131,Mark Ronson,13204
+589,Michael Bolton,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,43,112,Michael Bolton,1458
+590,Michelle Ingrid Williams,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+591,MØ,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,114,20,92,MØ,4333887
+592,P!nk,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,179,79,141,P!nk,69925
+593,Phoebe Ryan,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,60,1,41,Phoebe Ryan,5341762
+594,RHINO,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,3,1,4,Rhino,137724
+595,Rihanna,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,145,91,161,Rihanna,564
+596,Rod Stewart,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,169,56,143,Rod Stewart,1440
+597,Savage Garden,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,122,24,64,Savage Garden,398
+598,Selena Gomez & The Scene,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,154,16,104,Selena Gomez & The Scene,294631
+599,Shane Filan,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,58,2,41,Shane Filan,5053980
+600,Shania Twain,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,23,136,Shania Twain,3134
+601,teeareem,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,5,0,5,teeareem,331874861
+602,The Lumineers,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,178,40,138,The Lumineers,793825
+603,Walk Off The Earth,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,1,159,Walk Off The Earth,282723301
+604,ABBA,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,51,73,75,ABBA,180
+605,Alec Benjamin,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,189,48,77,Alec Benjamin,884659
+606,Alphaville,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,142,18,112,Alphaville,2580
+607,Andrew Choi,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,52,9,26,Andrew Choi,4803775
+608,Andy Grammer,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,199,18,117,Andy Grammer,864595
+609,Andy Williams,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,200,20,96,Andy Williams,516
+610,Aqua,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,14,12,15,Aqua,36
+611,Astyn Turr,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,25,0,19,Astyn Turr,64651542
+612,AURORA,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,2,70,70,AURORA,7699874
+613,Avenue 52,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,23,0,23,Avenue 52,429259
+614,BBB,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,itunes_no_tracks,0,1,1,Bbb,197829
+615,Barbie Sailers,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,80,0,61,Barbie Sailers,5763883
+616,Ben Dunnill,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,59,2,49,Ben Dunnill,150692082
+617,Ben E King,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,179,14,52,Ben E. King,227
+618,Benson Boone,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,179,48,58,Benson Boone,146543992
+619,Bette Midler,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,195,13,155,Bette Midler,427
+620,Billy Joel,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,193,57,116,Billy Joel,423
+621,Birdy,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,124,49,115,Birdy,107666
+622,Boyzone,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,161,16,99,Boyzone,8642
+623,Budiyasari,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,9,0,9,Budiyasari,358557362
+624,Capital Cities,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,134,17,92,Capital Cities,432247
+625,Cat Stevens,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,196,32,161,Yusuf / Cat Stevens,282417
+626,Cate,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,37,5,26,Cate,4842091
+627,Chelsey Johnson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,11,0,11,Chelsey Johnson,166267247
+628,Chord Overstreet,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,61,6,32,Chord Overstreet,10915610
+629,Christopher,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,116,12,104,Christopher,253249
+630,Cyndi Lauper,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,189,27,133,Cyndi Lauper,2025
+631,Cynthia Erivo,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,174,22,124,Cynthia Erivo,6979963
+632,DaBaby,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,129,31,126,DaBaby,11363014
+633,Daniel Caesar,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,120,52,89,Daniel Caesar,5245183
+634,Danna,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,176,0,144,DANNA,236237621
+635,David Kushner,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,93,25,63,David Kushner,4443465
+636,DEAMN,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,136,1,56,DEAMN,8944596
+637,Dearly Sounds,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+638,Dido,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,136,33,67,Dido,143
+639,DILL DAFFA,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,8,0,7,DILL DAFFA,114558712
+640,Disney,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,31,80,107,Disney,9219
+641,DNCE,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,59,17,35,DNCE,8898108
+642,Don McLean,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,6,102,Don McLean,2224
+643,Dua Lipa,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,169,94,125,Dua Lipa,8706544
+644,Ebony Loren,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,52,1,40,Ebony Loren,10782918
+645,Edith Whiskers,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,37,2,33,Edith Whiskers,109999192
+646,Edwin McCain,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,4,113,Edwin McCain,2136
+647,Eiden XII,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,119,0,119,Eiden Xii,185239007
+648,Elderbrook,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,172,36,139,Elderbrook,5254467
+649,Elijah Siegler music,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,deezer_artist_not_found,1,0,1,,
+650,Elton John,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,167,67,168,Elton John,413
+651,Enrique Iglesias,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,191,40,159,Enrique Iglesias,2792
+652,eunyesi,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+653,Fitz and The Tantrums,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,195,8,144,Fitz and The Tantrums,1213181
+654,Fools Garden,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,2,161,Fools Garden,145616
+655,foof247,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+656,Frank Sinatra,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,63,152,Frank Sinatra,617
+657,Gabi Hartmann,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,57,22,44,Gabi Hartmann,8793928
+658,Gareth Gates,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,66,3,34,Gareth Gates,2909
+659,Gerald Bernardo,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+660,Giveon,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+661,Glass Animals,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,25,100,Glass Animals,2489131
+662,Glen Hansard,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,167,8,150,Glen Hansard,17202
+663,gnash,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,115,14,90,Gnash,8589576
+664,Gregory Brothers & Daym Drops,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,deezer_artist_not_found,3,0,1,,
+665,Gym Class Heroes,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,194,9,62,Gym Class Heroes,5576
+666,Harry Styles,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,38,36,38,Harry Styles,5313805
+667,Hkeem,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,72,1,63,Hkeem,10451947
+668,Hollies,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,198,0,102,Hollies,4767734
+669,Hugh Jackman,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,160,11,82,Hugh Jackman,169712
+670,Huts,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,50,7,46,HUTS,72068
+671,HYBS,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,60,12,38,HYBS,101921382
+672,iMz Sound,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,itunes_no_tracks,0,1,1,iMz Sound,369083002
+673,Israel Kamakawiwo'ole,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,135,14,71,Israel Kamakawiwo'ole,256328
+674,Jacob Collier,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,172,37,133,Jacob Collier,6563333
+675,James TW,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,196,28,67,James Tw,1718831
+676,Jamie Cullum,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,191,76,166,Jamie Cullum,1654
+677,Jason Derulo,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,178,79,132,Jason Derulo,249599
+678,Jason Evigan,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,8,1,6,Jason Evigan,4470331
+679,Jason LaPierre,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,59,0,50,Jason LaPierre,59423502
+680,John K,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,172,23,141,John K,399408
+681,John Newman,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,145,22,94,John Newman,1141019
+682,Julia Michaels,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,141,36,87,Julia Michaels,2110321
+683,Juliet Ivy,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,20,3,17,Juliet Ivy,149382792
+684,Katie Sky,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,55,1,51,Katie Sky,2502331
+685,Ke$ha,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,1,0,1,Ke$ha,266523722
+686,Keala Settle,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,7,51,Keala Settle,256269
+687,Kenny Loggins,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,150,16,102,Kenny Loggins,3855
+688,Khalid,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,141,63,128,Khalid,362326
+689,Khloe Rose,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,14,2,12,Khloe Rose,210183327
+690,Kim Carnes,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,5,139,Kim Carnes,10816
+691,Kim Taylor,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,76,0,74,Kim Taylor,299939
+692,La La Land Cast,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,3,1,1,La La Land Cast,11516921
+693,League Of Legends,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,101,41,113,League of Legends,7402526
+694,Lenzspot,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,200,1,198,Lenzspot,272569952
+695,Lionel Richie,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,195,27,100,Lionel Richie,3445
+696,Lisa May,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,150,0,127,Lisa May,1032379
+697,Lobo,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,46,18,33,Lobo,8664
+698,Loren Allred,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,109,7,59,Loren Allred,5371927
+699,Louis Tomlinson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,115,22,71,Louis Tomlinson,4794265
+700,LP,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,97,0,76,LP,63055502
+701,Lukas González,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,deezer_artist_not_found,34,0,34,,
+702,Manafest,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,196,2,159,Manafest,242019
+703,Mandy Moore,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,11,140,Mandy Moore,282
+704,Massimo Faraò,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,179,2,152,Massimo Faraò,98163
+705,Mathias Julin,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,10,0,7,Mathias Julin,324152211
+706,Matthew Mole,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,130,4,108,Matthew Mole,4482238
+707,Matt Nathanson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,197,3,149,Matt Nathanson,3277
+708,Micah Edwards,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,46,2,30,Micah Edwards,49907072
+709,Midge Ure,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,175,3,149,Midge Ure,4659
+710,MIIA,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,21,1,17,Miia,119312362
+711,MIKA,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,125,75,134,MIKA,6603
+712,Mina Okabe,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,94,3,29,Mina Okabe,111054672
+713,Mike Posner,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,176,17,98,Mike Posner,378294
+714,Morten Harket,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,79,3,54,Morten Harket,3496
+715,Myles Smith,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,74,23,51,Myles Smith,12641355
+716,Natalie Imbruglia,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,197,8,92,Natalie Imbruglia,625
+717,Nate Ruess,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,15,2,15,Nate Ruess,4419657
+718,New Hope Club,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,135,7,53,New Hope Club,12400712
+719,Nick Gerard,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,10,0,6,Nick Gerard,54048952
+720,Nicola Barbon,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,21,0,21,Nicola Barbon,11605651
+721,No Doubt,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,59,21,44,No Doubt,79
+722,Noelle Johnson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,33,6,33,Noelle Johnson,62635742
+723,O-Town,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,62,3,55,O-Town,77189
+724,O-Zone,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,153,6,92,O-Zone,22
+725,OMI,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,36,8,29,OMI,1396006
+726,Peder Elias,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,89,23,61,Peder Elias,14640915
+727,Peter Cetera,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,121,18,79,Peter Cetera,4661
+728,Phillip Phillips,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,7,91,Phillip Phillips,2690681
+729,Pino Palladino,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,69,3,64,Pino Palladino,4480560
+730,Player,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,60,2,47,Player,5655
+731,PUBLIC,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,120,3,95,Public,453629
+732,Quavo,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,46,34,61,Quavo,5059044
+733,Redbone,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,32,7,22,Redbone,71398
+734,Rick Springfield,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,193,5,111,Rick Springfield,5254
+735,Roy Orbison,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,18,88,Roy Orbison,1892
+736,Ruben Bellavia,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,6,0,3,Ruben Bellavia,64733282
+737,Rumi,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,6,4,10,Rumi,332800871
+738,Ruth B.,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,124,14,63,Ruth B.,8697922
+739,salem ilese,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,19,95,salem ilese,96613542
+740,Sam Tinnesz,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,159,22,125,Sam Tinnesz,4644285
+741,Samuel Kim,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,191,37,212,Samuel Kim,10189878
+742,Scott Matthew,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,160,1,124,Scott Matthew,2242
+743,Sean Kingston,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,143,11,114,Sean Kingston,13442
+744,Sean Paul,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,141,63,130,Sean Paul,88
+745,Seth MacFarlane,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,17,148,Seth MacFarlane,981171
+746,Shaandy,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,8,0,8,shaandy,141165482
+747,Shakira,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,172,64,154,Shakira,160
+748,SheppardVEVO,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+749,Sheryl Crow,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,170,33,138,Sheryl Crow,1439
+750,SIAS,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,52,0,49,Sias,203411777
+751,Simon & Garfunkel,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,200,58,125,Simon & Garfunkel,2707
+752,Sofia Carson,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,189,32,110,Sofia Carson,8425170
+753,Songs That Saved My Soul,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+754,Spice Girls,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,178,21,110,Spice Girls,785
+755,Starship,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,63,7,39,Starship,7358
+756,Stealers Wheel,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,159,3,69,Stealers Wheel,4900
+757,Stephen Sanchez,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,191,22,45,Stephen Sanchez,13129925
+758,Stevie Wonder,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,177,62,130,Stevie Wonder,166
+759,Take That,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,58,31,53,Take That,9153
+760,Tears For Fears,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,199,58,131,Tears for Fears,1192
+761,Teddy Swims,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,161,55,101,Teddy Swims,64927672
+762,Thaddaeus Valor,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,3,0,3,Thaddaeus Valor,170049367
+763,The Greatest Showman Ensemble,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,175,6,28,The Greatest Showman Ensemble,13437651
+764,The Mamas & The Papas,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,186,15,85,The Mamas & The Papas,539
+765,The Song TV,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,55,0,55,The Song TV,334378291
+766,The Turtles,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,198,4,162,The Turtles,4194
+767,TikTok Melodies,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,deezer_artist_not_found,3,0,2,,
+768,Timbaland,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,113,34,120,Timbaland,9662
+769,Tom Grennan,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,171,1,119,Tom Grennan,344614571
+770,Tom Odell,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,189,39,141,Tom Odell,4044787
+771,Tom Walker,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,181,35,126,Tom Walker,5276754
+772,Tones And I,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,183,32,84,Tones and I,59070642
+773,Ty Dolla $ign,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,124,69,134,Ty Dolla $ign,4438587
+774,Vanessa Carlton,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,194,5,99,Vanessa Carlton,456
+775,Victor Lundberg,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,190,0,188,Victor Lundberg,9569
+776,Washed Out,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,94,4,84,Washed Out,372631
+777,William Singe,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,131,6,92,William Singe,8087921
+778,Yden,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,8,2,9,YDEN,120626852
+779,Yesterday,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,itunes_no_tracks,0,1,1,Yesterday,510319
+780,Yuna,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,78,1,69,Yuna,148360332
+781,Zac Efron,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,182,11,31,Zac Efron,5880
+782,ZAYN,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,162,57,99,ZAYN,9761322
+783,Zendaya,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,127,12,52,Zendaya,1563439
+784,Ziv Zaifman,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,21,1,2,Ziv Zaifman,13651521
+785,七元,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,itunes_no_tracks,0,1,1,七元,112442122
+786,ILLENIUM,"Electronic, Dance, and EDM (Subcategory)",,included,,196,43,171,Illenium,4740968
+787,MitiS,"Electronic, Dance, and EDM (Subcategory)",,included,,194,0,147,Mitis,227501645
+788,AirwaveMusicTV,"Electronic, Dance, and EDM (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+789,Axwell /\ Ingrosso,"Electronic, Dance, and EDM (Subcategory)",,included,,30,13,42,Axwell /\ Ingrosso,7099473
+790,Dabin,"Electronic, Dance, and EDM (Subcategory)",,included,,197,20,162,Dabin,3999841
+791,Flight Facilities,"Electronic, Dance, and EDM (Subcategory)",,included,,197,26,186,Flight Facilities,532048
+792,Josh Adams,"Electronic, Dance, and EDM (Subcategory)",,included,,57,0,50,Josh Adams,5554072
+793,Justin Jesso,"Electronic, Dance, and EDM (Subcategory)",,included,,69,9,55,Justin Jesso,13225825
+794,Martin Garrix,"Electronic, Dance, and EDM (Subcategory)",,included,,198,65,189,Martin Garrix,3968561
+795,ODESZA,"Electronic, Dance, and EDM (Subcategory)",,included,,195,18,138,ODESZA,4707030
+796,Or3o,"Electronic, Dance, and EDM (Subcategory)",,included,,48,1,39,Or3o,13601211
+797,Porter Robinson,"Electronic, Dance, and EDM (Subcategory)",,included,,197,9,166,Porter Robinson,864274
+798,Sebastian Ingrosso,"Electronic, Dance, and EDM (Subcategory)",,included,,177,18,157,Sebastian Ingrosso,175997
+799,Seven Lions,"Electronic, Dance, and EDM (Subcategory)",,included,,199,10,168,Seven Lions,3859631
+800,The Toxic Avenger,"Electronic, Dance, and EDM (Subcategory)",,included,,192,21,182,The Toxic Avenger,203926
+801,Aaron Smith,"Electronic, Dance, and EDM (Subcategory)",,included,,187,4,176,Aaron Smith,7887
+802,Adventure Club,"Electronic, Dance, and EDM (Subcategory)",,included,,141,1,112,Adventure Club,112081
+803,Alesso,"Electronic, Dance, and EDM (Subcategory)",,included,,192,47,174,Alesso,1188009
+804,Alok,"Electronic, Dance, and EDM (Subcategory)",,included,,30,60,80,Alok,1429841
+805,April Bender,"Electronic, Dance, and EDM (Subcategory)",,included,,84,1,52,April Bender,4917640
+806,Audien,"Electronic, Dance, and EDM (Subcategory)",,included,,193,9,139,Audien,882996
+807,Bahari,"Electronic, Dance, and EDM (Subcategory)",,included,,62,2,56,Bahari,1525183
+808,BEAUZ,"Electronic, Dance, and EDM (Subcategory)",,included,,190,22,173,Beauz,10593217
+809,BONNIE X CLYDE,"Electronic, Dance, and EDM (Subcategory)",,included,,100,2,77,Bonnie X Clyde,9927892
+810,Bonobo,"Electronic, Dance, and EDM (Subcategory)",,included,,169,66,173,Bonobo,2108
+811,Bruno Martini,"Electronic, Dance, and EDM (Subcategory)",,included,,172,11,136,Bruno Martini,1545148
+812,Calvin Harris,"Electronic, Dance, and EDM (Subcategory)",,included,,185,73,171,Calvin Harris,12178
+813,Claire Ridgely,"Electronic, Dance, and EDM (Subcategory)",,included,deezer_artist_not_found,6,0,5,,
+814,Crash Adams,"Electronic, Dance, and EDM (Subcategory)",,included,,198,16,36,Crash Adams,62769902
+815,Danger,"Electronic, Dance, and EDM (Subcategory)",,included,,2,0,2,Danger,72134792
+816,Dan Avidan,"Electronic, Dance, and EDM (Subcategory)",,included,,38,0,36,Dan Avidan,11892929
+817,David Guetta,"Electronic, Dance, and EDM (Subcategory)",,included,,176,96,169,David Guetta,542
+818,Deep Chills,"Electronic, Dance, and EDM (Subcategory)",,included,,175,43,142,Deep Chills,7307378
+819,Dia Frampton,"Electronic, Dance, and EDM (Subcategory)",,included,,74,2,61,Dia Frampton,1371367
+820,Digital Farm Animals,"Electronic, Dance, and EDM (Subcategory)",,included,,135,8,74,Digital Farm Animals,7988742
+821,Dimitri Vangelis & Wyman,"Electronic, Dance, and EDM (Subcategory)",,included,,165,8,131,Dimitri Vangelis & Wyman,1622015
+822,DJ OKAWARI,"Electronic, Dance, and EDM (Subcategory)",,included,,95,2,88,Dj Okawari,1339843
+823,ELEA,"Electronic, Dance, and EDM (Subcategory)",,included,,77,0,70,Elea,129717632
+824,EMBRZ,"Electronic, Dance, and EDM (Subcategory)",,included,,184,7,149,EMBRZ,8682656
+825,Emma Louise,"Electronic, Dance, and EDM (Subcategory)",,included,,83,11,74,Emma Louise,1533050
+826,etcetc music,"Electronic, Dance, and EDM (Subcategory)",,included,deezer_artist_not_found,20,0,20,,
+827,Foxes,"Electronic, Dance, and EDM (Subcategory)",,included,,114,11,100,Foxes,411803
+828,Galantis,"Electronic, Dance, and EDM (Subcategory)",,included,,182,56,161,Galantis,3265001
+829,Gemstone Records,"Electronic, Dance, and EDM (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+830,Groove Armada,"Electronic, Dance, and EDM (Subcategory)",,included,,194,18,168,Groove Armada,2048
+831,HALIENE,"Electronic, Dance, and EDM (Subcategory)",,included,,112,6,94,HALIENE,7550538
+832,HAYLA,"Electronic, Dance, and EDM (Subcategory)",,included,,135,16,91,HAYLA,1390812
+833,Ivie,"Electronic, Dance, and EDM (Subcategory)",,included,deezer_artist_not_found,7,0,7,,
+834,Jaeger,"Electronic, Dance, and EDM (Subcategory)",,included,,111,5,108,Jaeger,2088621
+835,Jai Wolf,"Electronic, Dance, and EDM (Subcategory)",,included,,166,9,133,Jai Wolf,6666336
+836,Jason Ross,"Electronic, Dance, and EDM (Subcategory)",,included,,200,1,161,Jason Ross,154872102
+837,Joshuel Mashups,"Electronic, Dance, and EDM (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+838,K-391,"Electronic, Dance, and EDM (Subcategory)",,included,,47,24,63,K-391,1722651
+839,Katie Pearlman,"Electronic, Dance, and EDM (Subcategory)",,included,,67,0,48,Katie Pearlman,1136703
+840,La Belle Musique,"Electronic, Dance, and EDM (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Ensemble de la Belle Musique,97853792
+841,Le Castle Vania,"Electronic, Dance, and EDM (Subcategory)",,included,,79,6,78,Le Castle Vania,336191
+842,Lights,"Electronic, Dance, and EDM (Subcategory)",,included,,1,9,10,LIGHTS,81444
+843,Madeon,"Electronic, Dance, and EDM (Subcategory)",,included,,146,10,111,Madeon,1517560
+844,Majestic Casual,"Electronic, Dance, and EDM (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Majestic Casual,10497275
+845,Mansionair,"Electronic, Dance, and EDM (Subcategory)",,included,,105,4,82,Mansionair,6519273
+846,Mesto,"Electronic, Dance, and EDM (Subcategory)",,included,,86,6,70,Mesto,5859262
+847,Mike Perry,"Electronic, Dance, and EDM (Subcategory)",,included,,142,22,124,Mike Perry,1009000
+848,Mike Williams,"Electronic, Dance, and EDM (Subcategory)",,included,,196,18,140,Mike Williams,639504
+849,Moa Lisa,"Electronic, Dance, and EDM (Subcategory)",,included,,10,3,7,Moa Lisa,58390332
+850,Møme,"Electronic, Dance, and EDM (Subcategory)",,included,,75,21,71,Møme,5542423
+851,Nevve,"Electronic, Dance, and EDM (Subcategory)",,included,,38,4,35,Nevve,10573481
+852,Nurko,"Electronic, Dance, and EDM (Subcategory)",,included,,170,8,127,Nurko,10043044
+853,Omnom,"Electronic, Dance, and EDM (Subcategory)",,included,,162,1,126,OMNOM,11304396
+854,out1190,"Electronic, Dance, and EDM (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+855,Petit Biscuit,"Electronic, Dance, and EDM (Subcategory)",,included,,196,41,144,Petit Biscuit,7912872
+856,Placeboing,"Electronic, Dance, and EDM (Subcategory)",,included,,4,0,4,Placeboing,8837904
+857,Rachel Remix,"Electronic, Dance, and EDM (Subcategory)",,included,deezer_artist_not_found,1,0,1,,
+858,Ricky Ducati,"Electronic, Dance, and EDM (Subcategory)",,included,,58,11,40,Ricky Ducati,51452842
+859,Rikky Disco,"Electronic, Dance, and EDM (Subcategory)",,included,,50,0,50,Rikky Disco,68607372
+860,Rob Dougan,"Electronic, Dance, and EDM (Subcategory)",,included,,34,2,30,Rob Dougan,844
+861,Rudimental,"Electronic, Dance, and EDM (Subcategory)",,included,,174,29,153,Rudimental,174348
+862,Said the Sky,"Electronic, Dance, and EDM (Subcategory)",,included,,196,7,153,Said The Sky,5963174
+863,Saltra Label,"Electronic, Dance, and EDM (Subcategory)",,included,,1,0,1,Saltra Label,314171561
+864,Salvatore Ganacci,"Electronic, Dance, and EDM (Subcategory)",,included,,108,7,86,Salvatore Ganacci,3106771
+865,Shy Martin,"Electronic, Dance, and EDM (Subcategory)",,included,,46,6,31,Shy Martin,9420538
+866,Slushii,"Electronic, Dance, and EDM (Subcategory)",,included,,186,4,140,Slushii,9758586
+867,Snail's House,"Electronic, Dance, and EDM (Subcategory)",,included,,195,0,192,Snail's House,223908355
+868,Sophie Barker,"Electronic, Dance, and EDM (Subcategory)",,included,,135,2,103,Sophie Barker,453877
+869,SOUNDR,"Electronic, Dance, and EDM (Subcategory)",,included,,77,0,68,Soundr,11056020
+870,The Midnight,"Electronic, Dance, and EDM (Subcategory)",,included,,181,0,137,The Midnight,76431462
+871,The Rah Band,"Electronic, Dance, and EDM (Subcategory)",,included,,181,3,139,The RAH Band,533428
+872,Throttle,"Electronic, Dance, and EDM (Subcategory)",,included,,91,5,67,Throttle,1235717
+873,Tove Lo,"Electronic, Dance, and EDM (Subcategory)",,included,,165,38,86,Tove Lo,4103977
+874,Trap Nation,"Electronic, Dance, and EDM (Subcategory)",,included,,114,0,101,Trap Nation,5823090
+875,Trella,"Electronic, Dance, and EDM (Subcategory)",,included,,104,1,69,Trella,470345
+876,TWO LANES,"Electronic, Dance, and EDM (Subcategory)",,included,,157,10,115,TWO LANES,13999329
+877,TWRP,"Electronic, Dance, and EDM (Subcategory)",,included,,110,2,100,TWRP,1034849
+878,Vicetone,"Electronic, Dance, and EDM (Subcategory)",,included,,196,16,148,Vicetone,4315395
+879,Winona Oak,"Electronic, Dance, and EDM (Subcategory)",,included,,179,11,60,Winona Oak,14202985
+880,WRABEL,"Electronic, Dance, and EDM (Subcategory)",,included,,123,7,82,WRABEL,515052
+881,yetep,"Electronic, Dance, and EDM (Subcategory)",,included,,138,0,99,yetep,14445545
+882,Zeeba,"Electronic, Dance, and EDM (Subcategory)",,included,,172,8,126,Zeeba,10502405
+883,Zero 7,"Electronic, Dance, and EDM (Subcategory)",,included,,193,20,110,Zero 7,608
+884,Andrew Prahlow,"Classical, New Age, and Soundtracks (Subcategory)",,included,,173,16,132,Andrew Prahlow,5442017
+885,Natalie Holt,"Classical, New Age, and Soundtracks (Subcategory)",,included,,199,1,199,Natalie Holt,6730381
+886,AKIRA YAMAOKA,"Classical, New Age, and Soundtracks (Subcategory)",,included,,197,3,191,Akira Yamaoka,486
+887,John Williams,"Classical, New Age, and Soundtracks (Subcategory)",,included,,189,46,210,John Williams,805
+888,Lena Raine,"Classical, New Age, and Soundtracks (Subcategory)",,included,,194,5,178,Lena Raine,14141161
+889,Chris Christodoulou,"Classical, New Age, and Soundtracks (Subcategory)",,included,,190,3,190,Chris Christodoulou,7131455
+890,Donna Burke,"Classical, New Age, and Soundtracks (Subcategory)",,included,,102,1,95,Donna Burke,4746597
+891,Heaven Pierce Her,"Classical, New Age, and Soundtracks (Subcategory)",,included,,63,1,63,Heaven Pierce Her,217210655
+892,London Symphony Orchestra,"Classical, New Age, and Soundtracks (Subcategory)",,included,,195,38,226,London Symphony Orchestra,68382
+893,Nobuo Uematsu,"Classical, New Age, and Soundtracks (Subcategory)",,included,,198,25,208,Nobuo Uematsu,280497
+894,Yuki Hayashi,"Classical, New Age, and Soundtracks (Subcategory)",,included,,124,9,119,Yuki Hayashi,1426695
+895,Alisa Okehazama,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Alisa Okehazama,131886272
+896,Andrea Vanzo,"Classical, New Age, and Soundtracks (Subcategory)",,included,,194,19,123,Andrea Vanzo,13143363
+897,DAGames,"Classical, New Age, and Soundtracks (Subcategory)",,included,,124,5,112,Dagames,7798124
+898,Danny Elfman,"Classical, New Age, and Soundtracks (Subcategory)",,included,,198,14,168,Danny Elfman,760
+899,Eivør,"Classical, New Age, and Soundtracks (Subcategory)",,included,,170,3,144,eivør,572019
+900,Friedrich Habetler,"Classical, New Age, and Soundtracks (Subcategory)",,included,,114,1,101,Friedrich Habetler,9064576
+901,Hideki Taniuchi,"Classical, New Age, and Soundtracks (Subcategory)",,included,,161,2,159,Hideki Taniuchi,4663555
+902,Howard Shore,"Classical, New Age, and Soundtracks (Subcategory)",,included,,194,47,217,Howard Shore,556
+903,James Newton Howard,"Classical, New Age, and Soundtracks (Subcategory)",,included,,197,18,194,James Newton Howard,6005
+904,John Paesano,"Classical, New Age, and Soundtracks (Subcategory)",,included,,200,1,196,John Paesano,4491000
+905,Kristofer Maddigan,"Classical, New Age, and Soundtracks (Subcategory)",,included,,86,0,86,Kristofer Maddigan,13448015
+906,Marcin Przybyłowicz,"Classical, New Age, and Soundtracks (Subcategory)",,included,itunes_no_tracks,0,8,8,Marcin Przybyłowicz,4956203
+907,Mr. Sauceman,"Classical, New Age, and Soundtracks (Subcategory)",,included,,49,0,49,Mr. Sauceman,204317087
+908,Aeralie Brighton,"Classical, New Age, and Soundtracks (Subcategory)",,included,,20,0,20,Aeralie Brighton,5525632
+909,Akane,"Classical, New Age, and Soundtracks (Subcategory)",,included,,25,1,23,akane,1594043
+910,Akira Kosemura,"Classical, New Age, and Soundtracks (Subcategory)",,included,,199,16,177,Akira Kosemura,469604
+911,Aleta & Samuel Kim,"Classical, New Age, and Soundtracks (Subcategory)",,included,deezer_artist_not_found,8,0,8,,
+912,Alexander Dulin,"Classical, New Age, and Soundtracks (Subcategory)",,included,,11,0,11,Alexander Dulin,179090047
+913,Ani Djirdjirian,"Classical, New Age, and Soundtracks (Subcategory)",,included,,3,0,3,Ani Djirdjirian,50862482
+914,Anything_F_744,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+915,Aoife Fhearraigh,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Aoife Fhearraigh,57984862
+916,Black Gryph0n,"Classical, New Age, and Soundtracks (Subcategory)",,included,,122,8,111,Black Gryph0n,6892701
+917,Brad Fiedel,"Classical, New Age, and Soundtracks (Subcategory)",,included,,46,0,42,Brad Fiedel,6140
+918,Braden Kimball,"Classical, New Age, and Soundtracks (Subcategory)",,included,,4,0,2,Braden Kimball,8707992
+919,Brian Tyler,"Classical, New Age, and Soundtracks (Subcategory)",,included,,200,16,198,Brian Tyler,16596
+920,Casey Edwards,"Classical, New Age, and Soundtracks (Subcategory)",,included,,78,2,76,Casey Edwards,49582662
+921,Chemix800,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+922,Cyberpunk 2077,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Cyber Punk 2077,270971892
+923,Dennis Kuo,"Classical, New Age, and Soundtracks (Subcategory)",,included,,200,0,184,Dennis Kuo,5203311
+924,DeoxysPrime,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+925,Dylan John Sparkes,"Classical, New Age, and Soundtracks (Subcategory)",,included,,151,0,115,Dylan John Sparkes,149217702
+926,Epic Music World,"Classical, New Age, and Soundtracks (Subcategory)",,included,,196,1,193,Epic Music World,80652512
+927,Evelyn Stein,"Classical, New Age, and Soundtracks (Subcategory)",,included,,4,1,4,Evelyn Stein,13117277
+928,Fandroid!,"Classical, New Age, and Soundtracks (Subcategory)",,included,,31,1,31,Fandroid!,11586501
+929,Funkin' Sound Team,"Classical, New Age, and Soundtracks (Subcategory)",,included,,124,7,115,Funkin' Sound Team,208474767
+930,Gabriel Albuquerqüe,"Classical, New Age, and Soundtracks (Subcategory)",,included,deezer_artist_not_found,78,0,73,,
+931,Gareth Coker,"Classical, New Age, and Soundtracks (Subcategory)",,included,,200,1,199,Gareth Coker,5454486
+932,GatiS,"Classical, New Age, and Soundtracks (Subcategory)",,included,,80,0,80,GatiS,320357151
+933,Gibran Alcocer,"Classical, New Age, and Soundtracks (Subcategory)",,included,,59,22,49,Gibran Alcocer,176066877
+934,Gustavo Santaolalla,"Classical, New Age, and Soundtracks (Subcategory)",,included,,191,10,182,Gustavo Santaolalla,1509
+935,Halo,"Classical, New Age, and Soundtracks (Subcategory)",,included,itunes_no_tracks,0,2,2,Halo,217605285
+936,HD Film Tributes,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+937,Henry Jackman,"Classical, New Age, and Soundtracks (Subcategory)",,included,,190,12,187,Henry Jackman,510086
+938,Hideyuki Hashimoto,"Classical, New Age, and Soundtracks (Subcategory)",,included,,190,7,186,Hideyuki Hashimoto,4097885
+939,Imperial Orchestra,"Classical, New Age, and Soundtracks (Subcategory)",,included,,87,3,84,Imperial Orchestra,8672648
+940,Itoki Hana,"Classical, New Age, and Soundtracks (Subcategory)",,included,,84,0,62,Itoki Hana,185941197
+941,Ivory,"Classical, New Age, and Soundtracks (Subcategory)",,included,,8,1,9,Ivory,57026
+942,Jacob LaVallee,"Classical, New Age, and Soundtracks (Subcategory)",,included,,69,1,61,Jacob LaVallee,1130014
+943,Jake Chudnow,"Classical, New Age, and Soundtracks (Subcategory)",,included,,9,0,6,Jake Chudnow,7465472
+944,Jason Fervento,"Classical, New Age, and Soundtracks (Subcategory)",,included,,27,10,27,Jason Fervento,220183705
+945,Jesper Kyd,"Classical, New Age, and Soundtracks (Subcategory)",,included,,200,4,190,Jesper Kyd,15902
+946,Jim Chappell,"Classical, New Age, and Soundtracks (Subcategory)",,included,,200,1,182,Jim Chappell,1145277
+947,Jimmy Gnecco,"Classical, New Age, and Soundtracks (Subcategory)",,included,,42,0,40,Jimmy Gnecco,1792
+948,Joe Hisaishi,"Classical, New Age, and Soundtracks (Subcategory)",,included,,157,74,193,Joe Hisaishi,66582
+949,Jordan Critz,"Classical, New Age, and Soundtracks (Subcategory)",,included,,169,2,86,Jordan Critz,104391
+950,JT Music,"Classical, New Age, and Soundtracks (Subcategory)",,included,,194,11,154,JT Music,11641995
+951,Kawai Sprite,"Classical, New Age, and Soundtracks (Subcategory)",,included,,195,6,191,Kawai Sprite,14316825
+952,Laurie Torres,"Classical, New Age, and Soundtracks (Subcategory)",,included,,24,0,16,Laurie Torres,15032779
+953,Lorne Balfe,"Classical, New Age, and Soundtracks (Subcategory)",,included,,197,9,192,Lorne Balfe,1199471
+954,Maid Mint Ch. ミント・ファントーム,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+955,Martin O'Donnell,"Classical, New Age, and Soundtracks (Subcategory)",,included,,182,1,169,Martin O'donnell,232559561
+956,Masaru Yokoyama,"Classical, New Age, and Soundtracks (Subcategory)",,included,,200,1,199,Masaru Yokoyama,2791791
+957,Michael Giacchino,"Classical, New Age, and Soundtracks (Subcategory)",,included,,199,33,205,Michael Giacchino,4962
+958,Michael Salvatori,"Classical, New Age, and Soundtracks (Subcategory)",,included,,197,1,188,Michael Salvatori,1098003
+959,Mick Gordon,"Classical, New Age, and Soundtracks (Subcategory)",,included,,135,6,129,Mick Gordon,3855071
+960,Minecraft,"Classical, New Age, and Soundtracks (Subcategory)",,included,,47,17,56,Minecraft,1518587
+961,MM5tar,"Classical, New Age, and Soundtracks (Subcategory)",,included,,22,0,22,MM5tar,183707587
+962,MONACA,"Classical, New Age, and Soundtracks (Subcategory)",,included,,191,0,189,Monaca,7303376
+963,Morunas,"Classical, New Age, and Soundtracks (Subcategory)",,included,,185,5,142,Morunas,83076782
+964,Mudeth,"Classical, New Age, and Soundtracks (Subcategory)",,included,,111,0,111,Mudeth,11611949
+965,MUSASHI PROJECT,"Classical, New Age, and Soundtracks (Subcategory)",,included,,62,7,61,Musashi Project,4663545
+966,Naofumi Hataya,"Classical, New Age, and Soundtracks (Subcategory)",,included,,147,0,133,Naofumi Hataya,6650676
+967,Ólafur Arnalds,"Classical, New Age, and Soundtracks (Subcategory)",,included,,179,40,161,Ólafur Arnalds,277491
+968,Omar Enfedaque,"Classical, New Age, and Soundtracks (Subcategory)",,included,,127,1,61,Omar Enfedaque,101525332
+969,on piano,"Classical, New Age, and Soundtracks (Subcategory)",,included,,35,1,30,On Piano,13822311
+970,P.T. Adamczyk,"Classical, New Age, and Soundtracks (Subcategory)",,included,,108,6,85,P.T. Adamczyk,66173362
+971,Pair Piano,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+972,Paulo Cuevas,"Classical, New Age, and Soundtracks (Subcategory)",,included,,69,0,69,Paulo Cuevas,5657980
+973,PHAROZEN,"Classical, New Age, and Soundtracks (Subcategory)",,included,,199,4,196,Pharozen,96162682
+974,Pietro Scichilone,"Classical, New Age, and Soundtracks (Subcategory)",,included,,60,1,60,Pietro Scichilone,51891152
+975,PitifulHeartless,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,deezer_artist_not_found;itunes_no_tracks;no_tracks_after_merge,0,0,0,,
+976,Rayons,"Classical, New Age, and Soundtracks (Subcategory)",,included,,54,0,54,Rayons,9267380
+977,Richard Jacques,"Classical, New Age, and Soundtracks (Subcategory)",,included,,195,1,191,Richard Jacques,3820271
+978,SEGA,"Classical, New Age, and Soundtracks (Subcategory)",,included,,45,1,44,SEGA,9460
+979,Seycara Orchestral,"Classical, New Age, and Soundtracks (Subcategory)",,included,,191,1,185,Seycara Orchestral,14056581
+980,Shirrako,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Shirra,64592052
+981,Simon Viklund,"Classical, New Age, and Soundtracks (Subcategory)",,included,,83,0,68,Simon Viklund,4646847
+982,Steve Jablonsky,"Classical, New Age, and Soundtracks (Subcategory)",,included,,195,5,194,Steve Jablonsky,1519
+983,Susumu Hirasawa,"Classical, New Age, and Soundtracks (Subcategory)",,included,,105,1,97,Susumu Hirasawa,266024
+984,SYML,"Classical, New Age, and Soundtracks (Subcategory)",,included,,174,33,151,SYML,9755580
+985,Tai Tomisawa,"Classical, New Age, and Soundtracks (Subcategory)",,included,,65,0,50,Tai Tomisawa,165074837
+986,TeamFourStar,"Classical, New Age, and Soundtracks (Subcategory)",,included,,75,0,74,TeamFourStar,10083092
+987,Ted Poley & Tony Harnell,"Classical, New Age, and Soundtracks (Subcategory)",,included,,11,0,6,"Ted Poley, Tony Harnell & Jun Senoue",123419702
+988,Tee Lopes,"Classical, New Age, and Soundtracks (Subcategory)",,included,,192,0,186,Tee Lopes,6813345
+989,The Chalkeaters,"Classical, New Age, and Soundtracks (Subcategory)",,included,,39,1,39,The Chalkeaters,58109702
+990,The Living Tombstone,"Classical, New Age, and Soundtracks (Subcategory)",,included,,194,17,155,The Living Tombstone,4845061
+991,The Stupendium,"Classical, New Age, and Soundtracks (Subcategory)",,included,,161,1,159,The Stupendium,13147801
+992,Toms Mucenieks,"Classical, New Age, and Soundtracks (Subcategory)",,included,,113,1,113,Toms Mucenieks,13805855
+993,Txmy,"Classical, New Age, and Soundtracks (Subcategory)",,included,,12,1,11,txmy,82216562
+994,Tyler Bates,"Classical, New Age, and Soundtracks (Subcategory)",,included,,197,7,196,Tyler Bates,13507
+995,Valve Studio Orchestra,"Classical, New Age, and Soundtracks (Subcategory)",,included,,57,1,54,Valve Studio Orchestra,12043508
+996,Virginio Aiello,"Classical, New Age, and Soundtracks (Subcategory)",,included,,104,7,96,Virginio Aiello,7832684
+997,"Wilbert Roget, II","Classical, New Age, and Soundtracks (Subcategory)",,included,,198,0,198,"Wilbert Roget, II",5319432
+998,Wintergatan Soundtracks,"Classical, New Age, and Soundtracks (Subcategory)",,included,,5,0,5,Wintergatan Soundtracks,14084685
+999,Wonder Music,"Classical, New Age, and Soundtracks (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Wonder Music,8330358
+1000,Yoko Shimomura,"Classical, New Age, and Soundtracks (Subcategory)",,included,,199,2,194,Yoko Shimomura,4776190
+1001,Yuka Kitamura,"Classical, New Age, and Soundtracks (Subcategory)",,included,,93,1,74,Yuka Kitamura,5903573
+1002,Yuki Kajiura,"Classical, New Age, and Soundtracks (Subcategory)",,included,,177,13,179,Yuki Kajiura,4663498
+1003,Yiruma,"Classical, New Age, and Soundtracks (Subcategory)",,included,,185,41,123,Yiruma,98985
+1004,B.o.B,Hip Hop and Rap (Subcategory),,included,,110,13,61,B.o.B,280294
+1005,R. City,Hip Hop and Rap (Subcategory),,included,,75,2,47,R. City,5293885
+1006,Rich Brian,Hip Hop and Rap (Subcategory),,included,,96,14,74,Rich Brian,13874291
+1007,24kGoldn,Hip Hop and Rap (Subcategory),,included,,101,21,75,24kgoldn,13878655
+1008,Cardi B,Hip Hop and Rap (Subcategory),,included,,122,44,96,Cardi B,9064930
+1009,Coolio,Hip Hop and Rap (Subcategory),,included,,131,7,96,Coolio,99
+1010,E-Dubble,Hip Hop and Rap (Subcategory),,included,,10,1,11,e-dubble,1171071
+1011,Fast & Furious: The Fast Saga,Hip Hop and Rap (Subcategory),,included,,54,8,42,Fast & Furious: The Fast Saga,192867747
+1012,JID,Hip Hop and Rap (Subcategory),,included,,55,37,70,JID,8409650
+1013,Kane Brown,Hip Hop and Rap (Subcategory),,included,,187,19,142,Kane Brown,827425
+1014,Nelly,Hip Hop and Rap (Subcategory),,included,,114,22,96,Nelly,105
+1015,Wiz Khalifa,Hip Hop and Rap (Subcategory),,included,,139,41,136,Wiz Khalifa,74804
+1016,LambC,K-Pop (Subcategory),,included,,96,1,75,LambC,14703191
+1017,SHAUN,K-Pop (Subcategory),,included,,153,8,140,Shaun,652547
