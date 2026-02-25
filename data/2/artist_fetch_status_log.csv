@@ -3,11 +3,11 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 2,Britney Spears,"Pop, Pop Rock, and Singer-Songwriter",,included,,194,65,169,Britney Spears,483
 3,Bee Gees,"Pop, Pop Rock, and Singer-Songwriter",,included,,191,68,111,Bee Gees,1450
 4,Justin Bieber,"Pop, Pop Rock, and Singer-Songwriter",,included,,176,87,171,Justin Bieber,288166
-5,*NSYNC,"Pop, Pop Rock, and Singer-Songwriter",,included,,99,31,71,*NSYNC,520
+5,*NSYNC,"Pop, Pop Rock, and Singer-Songwriter",,included,,98,31,70,*NSYNC,520
 6,Matchbox Twenty,"Pop, Pop Rock, and Singer-Songwriter",,included,,193,27,78,Matchbox Twenty,2133
 7,Meghan Trainor,"Pop, Pop Rock, and Singer-Songwriter",,included,,182,59,126,Meghan Trainor,1181430
 8,Sia,"Pop, Pop Rock, and Singer-Songwriter",,included,,118,88,125,Sia,3469
-9,The Goo Goo Dolls,"Pop, Pop Rock, and Singer-Songwriter",,included,,199,28,155,The Goo Goo Dolls,65791
+9,The Goo Goo Dolls,"Pop, Pop Rock, and Singer-Songwriter",,included,,199,28,154,The Goo Goo Dolls,65791
 10,Zedd,"Electronic, Dance, and EDM",,included,,91,33,107,ZEDD,1198612
 11,Hans Zimmer,"Classical, New Age, and Soundtracks",,included,,188,64,224,Hans Zimmer,1935
 12,Toby Fox,"Classical, New Age, and Soundtracks",,included,,198,71,199,Toby Fox,10468691
@@ -39,7 +39,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 38,ATARAYO,J-Pop / J-Rock (Subcategory),,included,,96,0,70,Atara,5929061
 39,Ayumi Hamasaki,J-Pop / J-Rock (Subcategory),,included,,106,0,89,Ayumi Hamasaki,5250597
 40,Chica,J-Pop / J-Rock (Subcategory),,included,,8,0,8,Chica,63911
-41,coldrain,J-Pop / J-Rock (Subcategory),,included,,143,6,134,coldrain,4690857
+41,coldrain,J-Pop / J-Rock (Subcategory),,included,,144,6,135,coldrain,4690857
 42,Do As Infinity,J-Pop / J-Rock (Subcategory),,included,,198,1,133,Do As Infinity,920
 43,EITO,J-Pop / J-Rock (Subcategory),,included,,75,1,66,Eito,1545629
 44,FLOW,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,1,1,FLOW,72645452
@@ -47,7 +47,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 46,HIRAIDAI,J-Pop / J-Rock (Subcategory),,included,,200,0,163,HIRAIDAI,86242912
 47,Hitsujibungaku,J-Pop / J-Rock (Subcategory),,included,,157,27,112,Hitsujibungaku,13290779
 48,Hoshimachi Suisei,J-Pop / J-Rock (Subcategory),,included,,121,1,104,Hoshimachi Suisei,129926122
-49,HY,J-Pop / J-Rock (Subcategory),,included,,98,1,88,HY,8903
+49,HY,J-Pop / J-Rock (Subcategory),,included,,99,1,88,HY,8903
 50,JUJU,J-Pop / J-Rock (Subcategory),,included,,5,1,6,Juju,13961165
 51,Ken Hirai,J-Pop / J-Rock (Subcategory),,included,,200,2,138,Ken Hirai,517680
 52,krage,J-Pop / J-Rock (Subcategory),,included,,55,1,45,krage,163234327
@@ -106,7 +106,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 105,Buoy,J-Pop / J-Rock (Subcategory),,included,,39,0,36,buoy,1331563
 106,callin',J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,callin',4030803
 107,Cateen,J-Pop / J-Rock (Subcategory),,included,,17,0,17,Cateen,77050262
-108,CHANMINA,J-Pop / J-Rock (Subcategory),,included,,180,17,117,Chanmina,11507881
+108,CHANMINA,J-Pop / J-Rock (Subcategory),,included,,180,17,116,Chanmina,11507881
 109,CHEMISTRY,J-Pop / J-Rock (Subcategory),,included,,1,3,3,CHEMISTRY,6870
 110,CHiCO with HoneyWorks,J-Pop / J-Rock (Subcategory),,included,,200,3,132,CHiCO with HoneyWorks,9314268
 111,Chihiro Onitsuka,J-Pop / J-Rock (Subcategory),,included,,186,1,133,Chihiro Onitsuka,4898606
@@ -125,7 +125,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 124,Dohzi-T,J-Pop / J-Rock (Subcategory),,included,,172,0,129,Dohzi-T,4536715
 125,DOMOTO,J-Pop / J-Rock (Subcategory),,included,,182,0,149,Domoto,14282141
 126,Dustz,J-Pop / J-Rock (Subcategory),,included,,29,0,26,DUSTZ,51957112
-127,E-girls,J-Pop / J-Rock (Subcategory),,included,,169,0,108,E-girls,7265284
+127,E-girls,J-Pop / J-Rock (Subcategory),,included,,170,0,108,E-girls,7265284
 128,EGOIST,J-Pop / J-Rock (Subcategory),,included,,43,3,36,EGOIST,325381
 129,Eir Aoi,J-Pop / J-Rock (Subcategory),,included,,198,4,127,Eir Aoi,8002046
 130,ELFENSJóN,J-Pop / J-Rock (Subcategory),,included,,76,0,66,ELFENSJóN,87300412
@@ -215,7 +215,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 214,Momoiro Clover Z,J-Pop / J-Rock (Subcategory),,included,,188,1,162,Momoiro Clover Z,2930591
 215,Motohiro Hata,J-Pop / J-Rock (Subcategory),,included,itunes_no_tracks,0,4,4,Motohiro Hata,4929505
 216,muque,J-Pop / J-Rock (Subcategory),,included,,56,2,41,muque,171813637
-217,My Little Lover,J-Pop / J-Rock (Subcategory),,included,,176,3,106,My Little Lover,8906
+217,My Little Lover,J-Pop / J-Rock (Subcategory),,included,,174,3,106,My Little Lover,8906
 218,Nagi Yanagi,J-Pop / J-Rock (Subcategory),,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Nagi Yanagi,13589695
 219,Nami Nakagawa,J-Pop / J-Rock (Subcategory),,included,,97,0,94,Nami Nakagawa,114361312
 220,Nana Mizuki,J-Pop / J-Rock (Subcategory),,included,,193,16,138,Nana Mizuki,4897191
@@ -271,7 +271,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 270,[Alexandros],J-Pop / J-Rock (Subcategory),,included,,170,6,130,[Alexandros],7602946
 271,wacci,J-Pop / J-Rock (Subcategory),,included,,193,1,143,wacci,1488555
 272,YAIBA,J-Pop / J-Rock (Subcategory),,included,,144,3,142,Yaiba,9175302
-273,Yasuharu Takanashi,J-Pop / J-Rock (Subcategory),,included,,168,7,168,Yasuharu Takanashi,1648806
+273,Yasuharu Takanashi,J-Pop / J-Rock (Subcategory),,included,,169,7,169,Yasuharu Takanashi,1648806
 274,Yourness,J-Pop / J-Rock (Subcategory),,included,,54,0,51,YOURNESS,14306921
 275,Yuka,J-Pop / J-Rock (Subcategory),,included,,74,2,61,YUKA,9020
 276,Yuly,J-Pop / J-Rock (Subcategory),,included,,34,0,34,Yuly,3961981
@@ -326,7 +326,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 325,Cinema Sleep,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,15,0,15,Cinema Sleep,4469437
 326,Codeine Velvet Club,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,excluded,itunes_no_tracks;no_tracks_after_merge,0,0,0,Codeine Velvet Club,310636
 327,COTERIE,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,172,0,159,Coterie,4736056
-328,Counting Crows,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,199,21,144,Counting Crows,321
+328,Counting Crows,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,198,21,143,Counting Crows,321
 329,Crashing Atlas,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,32,0,27,Crashing Atlas,11609157
 330,Cult to Follow,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,23,1,23,Cult To Follow,417515
 331,Daedric,"Pop Punk, Emo, and Alternative Rock (Subcategory)",,included,,171,3,136,Daedric,135094972
@@ -598,7 +598,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 597,Savage Garden,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,122,24,64,Savage Garden,398
 598,Selena Gomez & The Scene,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,154,16,104,Selena Gomez & The Scene,294631
 599,Shane Filan,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,58,2,41,Shane Filan,5053980
-600,Shania Twain,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,187,23,136,Shania Twain,3134
+600,Shania Twain,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,185,23,136,Shania Twain,3134
 601,teeareem,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,5,0,5,teeareem,331874861
 602,The Lumineers,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,178,40,138,The Lumineers,793825
 603,Walk Off The Earth,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",,included,,188,1,159,Walk Off The Earth,282723301
@@ -810,7 +810,7 @@ order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,
 809,BONNIE X CLYDE,"Electronic, Dance, and EDM (Subcategory)",,included,,100,2,77,Bonnie X Clyde,9927892
 810,Bonobo,"Electronic, Dance, and EDM (Subcategory)",,included,,169,66,173,Bonobo,2108
 811,Bruno Martini,"Electronic, Dance, and EDM (Subcategory)",,included,,172,11,136,Bruno Martini,1545148
-812,Calvin Harris,"Electronic, Dance, and EDM (Subcategory)",,included,,185,73,171,Calvin Harris,12178
+812,Calvin Harris,"Electronic, Dance, and EDM (Subcategory)",,included,,186,73,171,Calvin Harris,12178
 813,Claire Ridgely,"Electronic, Dance, and EDM (Subcategory)",,included,deezer_artist_not_found,6,0,5,,
 814,Crash Adams,"Electronic, Dance, and EDM (Subcategory)",,included,,198,16,36,Crash Adams,62769902
 815,Danger,"Electronic, Dance, and EDM (Subcategory)",,included,,2,0,2,Danger,72134792

@@ -4,13 +4,14 @@
 import argparse
 import csv
 import json
+import math
 import os
 import re
 import time
 import unicodedata
 import urllib.parse
 import urllib.request
-from typing import Dict, List, Optional, Set
+from typing import Dict, List, Optional, Set, Tuple
 
 
 ITEM_RE = re.compile(r"^\s*\d+\.\s*(.*?)\s*$")
@@ -39,6 +40,136 @@ def normalize_compare(value: str) -> str:
 
 def normalize_artist_key(value: str) -> str:
     return " ".join(unicodedata.normalize("NFKC", value).casefold().split())
+
+
+def parse_int(value: object, default: int = 0) -> int:
+    try:
+        return int(value)
+    except Exception:
+        return default
+
+
+def parse_float(value: object, default: float = 0.0) -> float:
+    try:
+        return float(value)
+    except Exception:
+        return default
+
+
+def source_confidence(source_platform: str) -> float:
+    source = source_platform.strip().lower()
+    if source == "deezer":
+        return 1.0
+    if source == "itunes":
+        return 0.7
+    return 0.8
+
+
+def clamp_01(value: float) -> float:
+    return max(0.0, min(1.0, value))
+
+
+def compute_normalized_popularity(rows: List[Dict[str, object]]) -> None:
+    grouped: Dict[tuple[str, str], List[Dict[str, object]]] = {}
+    for row in rows:
+        artist_key = normalize_artist_key(str(row.get("artist") or ""))
+        source_key = str(row.get("source_platform") or "").strip().lower()
+        grouped.setdefault((artist_key, source_key), []).append(row)
+
+    for (_, source_key), group in grouped.items():
+        raw_values = [parse_int(item.get("popularity_score"), 0) for item in group]
+        if not raw_values:
+            continue
+        min_raw = min(raw_values)
+        max_raw = max(raw_values)
+        confidence = source_confidence(source_key)
+
+        for item in group:
+            raw = parse_int(item.get("popularity_score"), 0)
+            if max_raw > min_raw:
+                base_norm = (raw - min_raw) / float(max_raw - min_raw)
+            else:
+                base_norm = 0.5
+            weighted_norm = clamp_01(base_norm * confidence)
+            item["popularity_score_normalized"] = weighted_norm
+            item["popularity_confidence"] = confidence
+
+
+def mean_or_zero(values: List[float]) -> float:
+    if not values:
+        return 0.0
+    return sum(values) / float(len(values))
+
+
+def normalize_metric_map(metric: Dict[str, float]) -> Dict[str, float]:
+    if not metric:
+        return {}
+    values = list(metric.values())
+    min_value = min(values)
+    max_value = max(values)
+    if max_value <= min_value:
+        return {key: 0.5 for key in metric}
+    return {
+        key: (value - min_value) / float(max_value - min_value)
+        for key, value in metric.items()
+    }
+
+
+def compute_artist_rank_fields(
+    artists: List[Dict[str, object]],
+    source_rows_by_artist: Dict[str, Dict[str, List[Dict[str, object]]]],
+    merged_counts_by_artist: Dict[str, int],
+) -> None:
+    deezer_metric: Dict[str, float] = {}
+    itunes_metric: Dict[str, float] = {}
+    coverage_metric: Dict[str, float] = {}
+
+    for entry in artists:
+        artist = str(entry.get("artist") or "").strip()
+        key = normalize_artist_key(artist)
+        source_rows = source_rows_by_artist.get(key, {})
+
+        deezer_rows = source_rows.get("deezer", [])
+        deezer_scores = sorted(
+            [parse_int(row.get("popularity_score"), 0) for row in deezer_rows],
+            reverse=True,
+        )
+        deezer_top3_mean = mean_or_zero([float(v) for v in deezer_scores[:3]])
+
+        itunes_rows = source_rows.get("itunes", [])
+        itunes_ranks = sorted(
+            [parse_int(row.get("search_rank"), 9999) for row in itunes_rows]
+        )
+        itunes_top10 = itunes_ranks[:10]
+        if itunes_top10:
+            mean_rank = mean_or_zero([float(v) for v in itunes_top10])
+            itunes_inverse_rank = 1.0 / (1.0 + mean_rank)
+        else:
+            itunes_inverse_rank = 0.0
+
+        coverage_metric[key] = math.log1p(float(merged_counts_by_artist.get(key, 0)))
+        deezer_metric[key] = deezer_top3_mean
+        itunes_metric[key] = itunes_inverse_rank
+
+    deezer_norm = normalize_metric_map(deezer_metric)
+    itunes_norm = normalize_metric_map(itunes_metric)
+    coverage_norm = normalize_metric_map(coverage_metric)
+
+    rank_items: List[Tuple[float, int, int]] = []
+    for idx, entry in enumerate(artists):
+        artist = str(entry.get("artist") or "").strip()
+        key = normalize_artist_key(artist)
+        score = (
+            (0.7 * deezer_norm.get(key, 0.5))
+            + (0.2 * itunes_norm.get(key, 0.5))
+            + (0.1 * coverage_norm.get(key, 0.5))
+        )
+        entry["artist_rank_score"] = round(score, 6)
+        rank_items.append((-score, int(entry.get("order") or (idx + 1)), idx))
+
+    rank_items.sort()
+    for rank_value, (_, _, idx) in enumerate(rank_items, start=1):
+        artists[idx]["artist_rank"] = rank_value
 
 
 def unescape_markdown(value: str) -> str:
@@ -411,8 +542,19 @@ def fetch_deezer_top_tracks(artist: str, limit: int) -> Dict[str, object]:
 
 
 def merge_tracks(itunes_rows: List[Dict[str, object]], deezer_rows: List[Dict[str, object]]) -> List[Dict[str, object]]:
+    candidates = itunes_rows + deezer_rows
+    compute_normalized_popularity(candidates)
+
+    def merge_preference_key(row: Dict[str, object]) -> tuple[float, int, int, str]:
+        return (
+            parse_float(row.get("popularity_score_normalized"), 0.0),
+            parse_int(row.get("popularity_score"), 0),
+            -parse_int(row.get("search_rank"), 9999),
+            normalize_compare(str(row.get("title") or "")),
+        )
+
     merged: Dict[str, Dict[str, object]] = {}
-    for row in itunes_rows + deezer_rows:
+    for row in candidates:
         key = normalize_compare(str(row.get("title") or ""))
         if not key:
             continue
@@ -421,9 +563,7 @@ def merge_tracks(itunes_rows: List[Dict[str, object]], deezer_rows: List[Dict[st
             merged[key] = dict(row)
             continue
 
-        existing_pop = int(existing.get("popularity_score") or 0)
-        row_pop = int(row.get("popularity_score") or 0)
-        if row_pop > existing_pop:
+        if merge_preference_key(row) > merge_preference_key(existing):
             base = dict(row)
             if not base.get("duration_seconds") and existing.get("duration_seconds"):
                 base["duration_seconds"] = existing["duration_seconds"]
@@ -443,8 +583,9 @@ def merge_tracks(itunes_rows: List[Dict[str, object]], deezer_rows: List[Dict[st
     rows.sort(
         key=lambda r: (
             TYPE_PRIORITY.get(str(r.get("type") or "album"), 9),
-            -int(r.get("popularity_score") or 0),
-            int(r.get("search_rank") or 9999),
+            -parse_float(r.get("popularity_score_normalized"), 0.0),
+            -parse_int(r.get("popularity_score"), 0),
+            parse_int(r.get("search_rank"), 9999),
             normalize_compare(str(r.get("title") or "")),
         )
     )
@@ -469,6 +610,8 @@ def write_tracks_csv(rows: List[Dict[str, object]], output_path: str) -> None:
         "source_artist",
         "search_rank",
         "popularity_score",
+        "popularity_score_normalized",
+        "popularity_confidence",
         "popularity_source",
         "source_platform",
     ]
@@ -544,9 +687,12 @@ def main() -> None:
     all_tracks: List[Dict[str, object]] = []
     fetch_logs: List[Dict[str, object]] = []
     missing_artists: List[str] = []
+    source_rows_by_artist: Dict[str, Dict[str, List[Dict[str, object]]]] = {}
+    merged_counts_by_artist: Dict[str, int] = {}
 
     for idx, entry in enumerate(artists, start=1):
         artist = str(entry["artist"])
+        artist_key = normalize_artist_key(artist)
         reasons: List[str] = []
 
         deezer_result = fetch_deezer_top_tracks(artist=artist, limit=args.deezer_limit)
@@ -565,7 +711,13 @@ def main() -> None:
         if not itunes_tracks:
             reasons.append("itunes_no_tracks")
 
+        source_rows_by_artist[artist_key] = {
+            "itunes": list(itunes_tracks),
+            "deezer": list(deezer_tracks),
+        }
+
         merged = merge_tracks(itunes_tracks, deezer_tracks)
+        merged_counts_by_artist[artist_key] = len(merged)
         if not merged:
             reasons.append("no_tracks_after_merge")
             missing_artists.append(artist)
@@ -594,6 +746,12 @@ def main() -> None:
                 f"tracks={len(all_tracks)}; excluded={len(missing_artists)}"
             )
         time.sleep(args.pause_seconds)
+
+    compute_artist_rank_fields(
+        artists=artists,
+        source_rows_by_artist=source_rows_by_artist,
+        merged_counts_by_artist=merged_counts_by_artist,
+    )
 
     write_artists_json(artists, args.artists_output)
     write_tracks_csv(all_tracks, args.tracks_output)

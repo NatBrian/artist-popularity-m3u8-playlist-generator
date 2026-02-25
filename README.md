@@ -214,6 +214,8 @@ See full usage in `ytmusic_transfer/README.md`, including a non-OAuth step-by-st
 
 - Popularity is primarily from Deezer track rank where available.
 - iTunes results are used to expand coverage and fill metadata.
+- `artists_manifest.json` includes `artist_rank_score` and `artist_rank` (global artist-level ranking signal).
+- Playlist quota ordering uses `artist_rank` when present, and falls back to taxonomy order otherwise.
 - Track type labels (`hit`, `single`, `album`, `collab`, `alt`) are used in ranking logic.
 - URI uses preview links when available; otherwise placeholder URI is generated.
 

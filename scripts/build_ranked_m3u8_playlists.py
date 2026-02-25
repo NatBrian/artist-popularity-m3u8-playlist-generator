@@ -68,6 +68,16 @@ def parse_int(value: str) -> int:
         return 0
 
 
+def parse_float(value: str) -> Optional[float]:
+    text = (value or "").strip()
+    if not text:
+        return None
+    try:
+        return float(text)
+    except Exception:
+        return None
+
+
 def load_artists(path: str) -> List[Dict[str, object]]:
     with open(path, "r", encoding="utf-8") as f:
         artists = json.load(f)
@@ -95,6 +105,12 @@ def load_tracks(path: str) -> List[Dict[str, object]]:
                     "uri": (row.get("uri") or "").strip(),
                     "search_rank": parse_int(row.get("search_rank") or "9999"),
                     "popularity_score": parse_int(row.get("popularity_score") or "0"),
+                    "popularity_score_normalized": parse_float(
+                        row.get("popularity_score_normalized") or ""
+                    ),
+                    "popularity_confidence": parse_float(
+                        row.get("popularity_confidence") or ""
+                    ),
                 }
             )
     return tracks
@@ -135,6 +151,8 @@ def prepare_track(track: Dict[str, object], artist_override: Optional[str] = Non
         "uri": uri,
         "search_rank": int(track.get("search_rank") or 9999),
         "popularity_score": int(track.get("popularity_score") or 0),
+        "popularity_score_normalized": track.get("popularity_score_normalized"),
+        "popularity_confidence": track.get("popularity_confidence"),
     }
 
 
@@ -142,8 +160,12 @@ def sort_key(
     track: Dict[str, object],
     priority: Dict[str, int],
     prefer_popular: bool,
-) -> Tuple[int, int, int, str]:
-    popularity = int(track.get("popularity_score") or 0)
+) -> Tuple[int, float, int, str]:
+    normalized_popularity = track.get("popularity_score_normalized")
+    if isinstance(normalized_popularity, (int, float)):
+        popularity = float(normalized_popularity)
+    else:
+        popularity = float(int(track.get("popularity_score") or 0))
     popularity_key = -popularity if prefer_popular else popularity
     return (
         priority.get(str(track.get("type") or "album"), 9),
@@ -162,7 +184,25 @@ def group_tracks_by_artist(tracks: List[Dict[str, object]]) -> Dict[str, List[Di
 
 
 def artist_order_keys(artists: List[Dict[str, object]]) -> List[str]:
-    return [normalize_artist(str(entry["artist"])) for entry in artists]
+    ranked: List[Tuple[int, int, int, str]] = []
+    has_rank = False
+    for idx, entry in enumerate(artists):
+        artist_name = str(entry.get("artist") or "")
+        rank = parse_int(str(entry.get("artist_rank") or "0"))
+        if rank > 0:
+            has_rank = True
+        else:
+            rank = 10**9
+        order = parse_int(str(entry.get("order") or str(idx + 1)))
+        if order <= 0:
+            order = idx + 1
+        ranked.append((rank, order, idx, normalize_artist(artist_name)))
+
+    if not has_rank:
+        return [item[3] for item in ranked]
+
+    ranked.sort(key=lambda item: (item[0], item[1], item[2]))
+    return [item[3] for item in ranked]
 
 
 def min_count_for_artist(entry: Dict[str, object]) -> int:
