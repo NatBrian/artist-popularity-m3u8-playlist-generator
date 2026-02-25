@@ -1,0 +1,129 @@
+order,artist,category,requested_count,status,reason,itunes_tracks,deezer_tracks,merged_tracks,deezer_artist_name,deezer_artist_id
+1,Simple Plan,"Pop Punk, Emo, and Alternative",,included,,173,73,107,Simple Plan,87
+2,Green Day,"Pop Punk, Emo, and Alternative",,included,,194,82,163,Green Day,52
+3,My Chemical Romance,"Pop Punk, Emo, and Alternative",,included,,194,61,113,My Chemical Romance,599
+4,Avril Lavigne,"Pop Punk, Emo, and Alternative",,included,,175,74,144,Avril Lavigne,35
+5,Paramore,"Pop Punk, Emo, and Alternative",,included,,196,68,123,Paramore,10977
+6,Panic! At The Disco,"Pop Punk, Emo, and Alternative",,included,,189,43,141,Panic! At the Disco,402
+7,The Offspring,"Pop Punk, Emo, and Alternative",,included,,186,63,141,The Offspring,882
+8,We the Kings,"Pop Punk, Emo, and Alternative",,included,,196,10,108,We The Kings,215430
+9,Hoobastank,"Pop Punk, Emo, and Alternative",,included,,173,19,113,Hoobastank,490
+10,Nirvana,"Pop Punk, Emo, and Alternative",,included,,63,73,103,Nirvana,415
+11,blink-182,"Pop Punk, Emo, and Alternative",,included,,189,85,149,blink-182,409
+12,Boys Like Girls,"Pop Punk, Emo, and Alternative",,included,,132,10,100,Boys Like Girls,12065
+13,All Time Low,"Pop Punk, Emo, and Alternative",,included,,84,69,122,All Time Low,13191
+14,Fall Out Boy,"Pop Punk, Emo, and Alternative",,included,,196,60,160,Fall Out Boy,404
+15,Sum 41,"Pop Punk, Emo, and Alternative",,included,,194,86,148,Sum 41,459
+16,Linkin Park,"Hard Rock, Arena Rock, and Post-Grunge",,included,,198,98,146,Linkin Park,92
+17,STARSET,"Hard Rock, Arena Rock, and Post-Grunge",,included,,156,10,95,Starset,5084069
+18,Skillet,"Hard Rock, Arena Rock, and Post-Grunge",,included,,181,29,125,Skillet,9315
+19,Thousand Foot Krutch,"Hard Rock, Arena Rock, and Post-Grunge",,included,,199,10,148,Thousand Foot Krutch,5722
+20,Queen,"Hard Rock, Arena Rock, and Post-Grunge",,included,,119,84,143,Queen,412
+21,3 Doors Down,"Hard Rock, Arena Rock, and Post-Grunge",,included,,195,28,139,3 Doors Down,340
+22,Evanescence,"Hard Rock, Arena Rock, and Post-Grunge",,included,,144,43,111,Evanescence,98
+23,Bon Jovi,"Hard Rock, Arena Rock, and Post-Grunge",,included,,186,56,125,Bon Jovi,637
+24,System Of A Down,"Hard Rock, Arena Rock, and Post-Grunge",,included,,119,71,95,System of a Down,458
+25,Papa Roach,"Hard Rock, Arena Rock, and Post-Grunge",,included,,196,39,141,Papa Roach,89
+26,Three Days Grace,"Hard Rock, Arena Rock, and Post-Grunge",,included,,167,34,107,Three Days Grace,2978
+27,Aerosmith,"Hard Rock, Arena Rock, and Post-Grunge",,included,,192,39,130,Aerosmith,1005
+28,Avenged Sevenfold,"Hard Rock, Arena Rock, and Post-Grunge",,included,,192,70,139,Avenged Sevenfold,406
+29,All Good Things,"Hard Rock, Arena Rock, and Post-Grunge",,included,,14,3,14,All Good Things,997498
+30,Creed,"Hard Rock, Arena Rock, and Post-Grunge",,included,,106,34,86,Creed,1783
+31,The Calling,"Hard Rock, Arena Rock, and Post-Grunge",,included,,3,13,13,The Calling,454
+32,Hinder,"Hard Rock, Arena Rock, and Post-Grunge",,included,,168,15,97,Hinder,5762
+33,Nickelback,"Hard Rock, Arena Rock, and Post-Grunge",,included,,195,45,131,Nickelback,338
+34,Thirty Seconds to Mars,"Hard Rock, Arena Rock, and Post-Grunge",,included,,175,38,98,Thirty Seconds to Mars,390183
+35,Taylor Swift,"Pop, Pop Rock, and Singer-Songwriter",,included,,196,99,191,Taylor Swift,12246
+36,OneRepublic,"Pop, Pop Rock, and Singer-Songwriter",,included,,182,79,134,OneRepublic,74398
+37,Coldplay,"Pop, Pop Rock, and Singer-Songwriter",,included,,166,98,155,Coldplay,892
+38,Imagine Dragons,"Pop, Pop Rock, and Singer-Songwriter",,included,,197,90,147,Imagine Dragons,416239
+39,Maroon 5,"Pop, Pop Rock, and Singer-Songwriter",,included,,195,80,148,Maroon 5,1188
+40,Backstreet Boys,"Pop, Pop Rock, and Singer-Songwriter",,included,,193,44,142,Backstreet Boys,330
+41,Bruno Mars,"Pop, Pop Rock, and Singer-Songwriter",,included,,156,61,87,Bruno Mars,429675
+42,The Script,"Pop, Pop Rock, and Singer-Songwriter",,included,,171,34,97,The Script,71569
+43,Ed Sheeran,"Pop, Pop Rock, and Singer-Songwriter",,included,,169,95,167,Ed Sheeran,384236
+44,Westlife,"Pop, Pop Rock, and Singer-Songwriter",,included,,192,62,146,Westlife,274
+45,Charlie Puth,"Pop, Pop Rock, and Singer-Songwriter",,included,,146,53,104,Charlie Puth,1362735
+46,Carly Rae Jepsen,"Pop, Pop Rock, and Singer-Songwriter",,included,,191,37,147,Carly Rae Jepsen,1002521
+47,One Direction,"Pop, Pop Rock, and Singer-Songwriter",,included,,192,89,102,One Direction,1007876
+48,James Blunt,"Pop, Pop Rock, and Singer-Songwriter",,included,,185,52,133,James Blunt,287
+49,Passenger,"Pop, Pop Rock, and Singer-Songwriter",,included,,20,62,70,Passenger,16398
+50,The Chainsmokers,"Electronic, Dance, and EDM",,included,,198,69,181,The Chainsmokers,4104927
+51,Alan Walker,"Electronic, Dance, and EDM",,included,,194,84,185,Alan Walker,4999707
+52,Avicii,"Electronic, Dance, and EDM",,included,,176,62,154,Avicii,293585
+53,Kana Nishino,J-Pop / J-Rock,,included,,198,7,121,Kana Nishino,4898333
+54,YOASOBI,J-Pop / J-Rock,,included,,110,29,85,YOASOBI,108153772
+55,Kenshi Yonezu,J-Pop / J-Rock,,included,,142,29,114,Kenshi Yonezu,5289039
+56,Aimer,J-Pop / J-Rock,,included,,104,29,85,Aimer,8623006
+57,LiSA,J-Pop / J-Rock,,included,,23,21,32,LISA,145068682
+58,あいみょん (Aimyon),J-Pop / J-Rock,,included,,165,17,144,aimyon,12003534
+59,ONE OK ROCK,J-Pop / J-Rock,,included,,197,82,155,ONE OK ROCK,469713
+60,OFFICIAL HIGE DANDISM,J-Pop / J-Rock,,included,,194,15,154,OFFICIAL HIGE DANDISM,7579730
+61,Hiroyuki SAWANO,J-Pop / J-Rock,,included,,185,24,185,Hiroyuki Sawano,1315147
+62,Lilas Ikuta,J-Pop / J-Rock,,included,,63,8,47,Lilas Ikuta,106606492
+63,Uru,J-Pop / J-Rock,,included,,155,9,90,Uru,104800
+64,RADWIMPS,J-Pop / J-Rock,,included,,199,27,175,RADWIMPS,211087
+65,ReoNa,J-Pop / J-Rock,,included,,193,5,160,ReoNa,4918255
+66,King Gnu,J-Pop / J-Rock,,included,,108,9,96,King Gnu,12944623
+67,milet,J-Pop / J-Rock,,included,,149,40,118,milet,5879939
+68,Yorushika,J-Pop / J-Rock,,included,,174,23,100,Yorushika,67898492
+69,back number,J-Pop / J-Rock,,included,,197,5,129,Back Number,1312009
+70,kobasolo,J-Pop / J-Rock,,included,,114,2,101,kobasolo,14094975
+71,Mrs. GREEN APPLE,J-Pop / J-Rock,,included,,198,10,130,Mrs. Green Apple,8152202
+72,Shiro SAGISU,J-Pop / J-Rock,,included,,199,22,204,Shiro Sagisu,4663521
+73,Ikimonogakari,J-Pop / J-Rock,,included,,200,4,132,Ikimonogakari,5960768
+74,Masaki Suda,J-Pop / J-Rock,,included,,118,12,73,Masaki Suda,12581468
+75,BTS,K-Pop,,included,,182,98,158,BTS,6982223
+76,Breaking Benjamin,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,199,24,99,Breaking Benjamin,5286
+77,Ashes Remain,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,63,3,60,Ashes Remain,522275
+78,AC/DC,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,187,65,161,AC/DC,115
+79,Guns N' Roses,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,183,53,135,Guns N' Roses,663
+80,Led Zeppelin,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,199,64,146,Led Zeppelin,848
+81,Red Hot Chili Peppers,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,198,94,153,Red Hot Chili Peppers,182
+82,Pink Floyd,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,196,74,179,Pink Floyd,860
+83,The Police,"Hard Rock, Arena Rock, Heavy Metal, and Post-Grunge (Subcategory)",1,included,,179,27,137,The Police,1981
+84,Escape The Fate,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,162,41,122,Escape the Fate,12882
+85,Muse,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,53,86,91,Muse,705
+86,twenty one pilots,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,191,71,133,Twenty One Pilots,647650
+87,5 Seconds of Summer,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,199,56,145,5 Seconds Of Summer,4103408
+88,The Cab,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,121,13,48,The Cab,73413
+89,The Cranberries,"Pop Punk, Emo, and Alternative Rock (Subcategory)",1,included,,199,69,120,The Cranberries,196
+90,Rixton,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,91,3,34,Rixton,5584622
+91,Robbie Williams,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,187,55,165,Robbie Williams,212
+92,The Vamp,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,157,30,103,The Vamps,5171069
+93,Train,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,32,22,31,Train,685
+94,Christina Aguilera,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,185,57,169,Christina Aguilera,116
+95,John Legend,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,163,52,160,John Legend,313
+96,Michael Learns To Rock,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,197,26,137,Michael Learns to Rock,497
+97,Owl City,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,182,27,137,Owl City,183201
+98,Bryan Adams,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,184,51,155,Bryan Adams,170
+99,The Beatles,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,196,95,253,The Beatles,1
+100,The Black Eyed Peas,"Pop, Pop Rock, and Singer-Songwriter (Subcategory)",1,included,,135,76,135,Black Eyed Peas,1020109
+101,Eminem,Hip Hop and Rap (Subcategory),1,included,,163,93,190,Eminem,13
+102,Eve,J-Pop / J-Rock (Subcategory),1,included,,26,11,32,Eve,837
+103,yama,J-Pop / J-Rock (Subcategory),1,included,,17,14,20,yama,98064702
+104,Ayaka,J-Pop / J-Rock (Subcategory),1,included,,154,0,133,ayaka.,85857632
+105,Galileo Galilei,J-Pop / J-Rock (Subcategory),1,included,,176,1,133,Galileo Galilei,4766237
+106,KANA-BOON,J-Pop / J-Rock (Subcategory),1,included,,200,11,150,KANA-BOON,4726033
+107,miwa,J-Pop / J-Rock (Subcategory),1,included,,156,4,104,miwa,1118254
+108,Mr.Children,J-Pop / J-Rock (Subcategory),1,included,,195,0,151,Mr. Children,14071711
+109,Novelbright,J-Pop / J-Rock (Subcategory),1,included,,155,6,84,Novelbright,54689622
+110,Rokudenashi,J-Pop / J-Rock (Subcategory),1,included,,92,3,56,Rokudenashi,136808522
+111,Ryokuoushoku Shakai,J-Pop / J-Rock (Subcategory),1,included,,176,2,144,Ryokuoushoku Shakai,72120942
+112,Shihoko Hirata,J-Pop / J-Rock (Subcategory),1,included,,134,1,107,Shihoko Hirata,5233283
+113,Tani Yuuki,J-Pop / J-Rock (Subcategory),1,included,,76,6,58,Tani Yuuki,99413342
+114,Yoshihisa Hirano,J-Pop / J-Rock (Subcategory),1,included,,200,1,183,Yoshihisa Hirano,6055318
+115,Azumi Takahashi,J-Pop / J-Rock (Subcategory),1,included,,55,3,54,Azumi Takahashi,52878842
+116,BUMP OF CHICKEN,J-Pop / J-Rock (Subcategory),1,included,,200,6,144,BUMP OF CHICKEN,6847
+117,Daoko,J-Pop / J-Rock (Subcategory),1,included,,182,0,155,Daoko,283473471
+118,Gen Hoshino,J-Pop / J-Rock (Subcategory),1,included,,161,2,134,Gen Hoshino,4800610
+119,KOBUKURO,J-Pop / J-Rock (Subcategory),1,included,,190,2,95,KOBUKURO,266765
+120,Little Glee Monster,J-Pop / J-Rock (Subcategory),1,included,,200,3,135,Little Glee Monster,8002186
+121,Mika Nakashima,J-Pop / J-Rock (Subcategory),1,included,,196,5,134,Mika Nakashima,4018276
+122,SEKAI NO OWARI,J-Pop / J-Rock (Subcategory),1,included,,181,4,110,Sekai No Owari,5602556
+123,Vaundy,J-Pop / J-Rock (Subcategory),1,included,,98,19,70,Vaundy,78505502
+124,Inhwa,J-Pop / J-Rock (Subcategory),1,included,,7,0,7,INHWA,161061572
+125,Aqua Timez,J-Pop / J-Rock (Subcategory),1,included,,200,3,130,Aqua Timez,4230111
+126,GReeeeN,J-Pop / J-Rock (Subcategory),1,included,,196,1,148,Greeeen,1823771
+127,ASIAN KUNG-FU GENERATION,J-Pop / J-Rock (Subcategory),1,included,,198,18,148,ASIAN KUNG-FU GENERATION,831
+128,BURNOUT SYNDROMES,J-Pop / J-Rock (Subcategory),1,included,,150,2,115,BURNOUT SYNDROMES,9962448
